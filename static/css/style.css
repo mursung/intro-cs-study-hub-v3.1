@@ -1,0 +1,303 @@
+:root {
+  color-scheme: light;
+  --ink: #303237;
+  --muted: #5a6169;
+  --clay: #ac5035;
+  --paper: #faf9f5;
+  --cool-light: #c8dfed;
+  --warm-light: #efddcb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Geist", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 5px;
+}
+
+.site-shell {
+  --light-shift-x: 0px;
+  --light-shift-y: 0px;
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  padding: 34px 46px 48px;
+  background: var(--paper);
+}
+
+.site-shell::before {
+  content: "";
+  position: absolute;
+  inset: -15%;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 12% 0%, var(--cool-light), transparent 50%),
+    radial-gradient(ellipse at 92% 12%, color-mix(in srgb, var(--cool-light) 65%, var(--paper)), transparent 51%),
+    radial-gradient(ellipse at 18% 86%, var(--warm-light), transparent 50%),
+    radial-gradient(ellipse at 90% 88%, var(--cool-light), transparent 52%);
+  transform: translate(var(--light-shift-x), var(--light-shift-y));
+  pointer-events: none;
+}
+
+.site-shell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 290px;
+  left: -20%;
+  width: 140%;
+  height: 440px;
+  border-radius: 50%;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--paper) 6%, transparent),
+    color-mix(in srgb, var(--paper) 88%, transparent)
+  );
+  transform: rotate(-11deg);
+  box-shadow: 0 -24px 85px color-mix(in srgb, var(--paper) 65%, transparent);
+  pointer-events: none;
+}
+
+.site-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 940px;
+  min-height: 70px;
+  margin: 0 auto;
+  padding: 0 25px;
+  border: 1px solid color-mix(in srgb, var(--paper) 75%, transparent);
+  border-radius: 40px;
+  background: color-mix(in srgb, var(--paper) 48%, transparent);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 7px 35px color-mix(in srgb, var(--ink) 3%, transparent);
+}
+
+.site-brand {
+  flex-shrink: 0;
+  font-size: 1.375rem;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-brand span {
+  color: var(--clay);
+}
+
+.site-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 27px;
+}
+
+.site-navigation a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.site-navigation a:hover,
+.site-navigation a[aria-current="page"] {
+  color: var(--clay);
+}
+
+.site-navigation a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 120px auto 0;
+  text-align: center;
+}
+
+.home-content h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6.2vw, 4rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 2px;
+}
+
+.course-name {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  letter-spacing: 0.4px;
+}
+
+.learning-entries {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 800px;
+  margin: 58px auto 0;
+}
+
+.entry-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 82px;
+  padding: 24px;
+  border: 1px solid color-mix(in srgb, var(--paper) 90%, transparent);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--paper) 62%, transparent);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  box-shadow:
+    0 9px 22px color-mix(in srgb, var(--ink) 4%, transparent),
+    inset 0 1px 0 var(--paper);
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.entry-arrow {
+  flex-shrink: 0;
+  color: var(--clay);
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.entry-link:hover,
+.entry-link:focus-visible {
+  transform: translateY(-5px);
+  background: var(--paper);
+  box-shadow: 0 15px 30px color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+.entry-detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+  min-height: 52px;
+  margin: 26px 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.entry-detail-title {
+  color: var(--clay);
+}
+
+.module-content {
+  position: relative;
+  z-index: 1;
+  max-width: 940px;
+  margin: 100px auto 0;
+}
+
+.module-content h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.module-content p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.light-sweep {
+  position: absolute;
+  bottom: -125px;
+  left: -10%;
+  z-index: 0;
+  width: 120%;
+  height: 220px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--paper) 85%, transparent);
+  transform: rotate(4deg);
+  box-shadow: 0 -22px 100px color-mix(in srgb, var(--paper) 75%, transparent);
+  pointer-events: none;
+}
+
+@media (max-width: 650px) {
+  .site-shell {
+    padding: 22px 20px 40px;
+  }
+
+  .site-header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 18px;
+    border-radius: 22px;
+  }
+
+  .site-navigation {
+    gap: 4px 16px;
+  }
+
+  .home-content {
+    margin-top: 80px;
+  }
+
+  .home-content h1 {
+    letter-spacing: 0;
+  }
+
+  .course-name {
+    margin-top: 14px;
+    font-size: 0.875rem;
+  }
+
+  .learning-entries {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 38px;
+  }
+
+  .entry-link {
+    min-height: 70px;
+    padding: 18px 22px;
+  }
+
+  .entry-detail {
+    margin-top: 24px;
+  }
+
+  .module-content {
+    margin-top: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entry-link {
+    transition: none;
+  }
+}

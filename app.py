@@ -6,3 +6,18 @@ app = Flask(__name__)
 @app.get("/")
 def home():
     return render_template("index.html")
+
+
+@app.get("/chapters")
+def chapters():
+    return render_template("chapters.html")
+
+
+@app.get("/slides")
+def slides():
+    return render_template("slides.html")
+
+
+@app.get("/quiz")
+def quiz():
+    return render_template("quiz.html")
