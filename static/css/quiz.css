@@ -1,0 +1,137 @@
+.quiz-page {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.quiz-panel {
+  margin-top: 24px;
+  padding: clamp(16px, 4vw, 30px);
+  border: 1px solid var(--paper);
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--paper) 73%, transparent);
+  box-shadow: 0 9px 24px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+.quiz-page h2,
+.quiz-page h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.quiz-page button,
+.quiz-options label {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid color-mix(in srgb, var(--ink) 24%, var(--paper));
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.quiz-options button {
+  text-align: left;
+}
+
+.quiz-page button:disabled {
+  opacity: .56;
+  cursor: default;
+}
+
+.quiz-page button:focus-visible,
+.quiz-options input:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 2px;
+}
+
+.quiz-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quiz-options input,
+.quiz-page progress {
+  accent-color: var(--clay);
+}
+
+.quiz-options label:has(:checked),
+.quiz-page button[data-answered="true"] {
+  border-color: var(--clay);
+  background: color-mix(in srgb, var(--warm-light) 58%, var(--paper));
+}
+
+.quiz-page button[aria-current="step"] {
+  box-shadow: inset 0 -3px var(--clay);
+}
+
+.quiz-page progress {
+  width: 100%;
+  margin: 4px 0 12px;
+}
+
+.quiz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.quiz-row h2 {
+  margin-inline-end: auto;
+}
+
+.quiz-actions {
+  margin-top: 16px;
+}
+
+.quiz-page fieldset {
+  min-width: 0;
+  margin: 20px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.quiz-page legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.quiz-page .quiz-primary {
+  margin-inline-start: auto;
+  border-color: var(--clay);
+  background: var(--clay);
+  color: white;
+}
+
+.quiz-page .quiz-message:not(:empty) {
+  margin-top: 12px;
+  color: #873722;
+}
+
+.quiz-page .quiz-score {
+  margin-top: 8px;
+  color: var(--clay);
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.quiz-review {
+  padding-inline-start: 24px;
+}
+
+.quiz-review li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--warm-light);
+}
+
+.quiz-review h3 {
+  font-size: 1rem;
+}
