@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="计算机科学导论课程学习站，汇集知识点学习、课程课件与题库刷题入口。">
+  <title>{% block title %}计算机科学导论学习站{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/site.js') }}" defer></script>
+</head>
+<body>
+  <div class="site-shell" data-light-background>
+    <header class="site-header">
+      <a class="site-brand" href="{{ url_for('home') }}" aria-label="CS Study 首页">CS Study<span>.</span></a>
+      <nav class="site-navigation" aria-label="学习功能导航">
+        <a href="{{ url_for('chapters') }}"{% if request.endpoint == 'chapters' %} aria-current="page"{% endif %}>知识点学习</a>
+        <a href="{{ url_for('slides') }}"{% if request.endpoint == 'slides' %} aria-current="page"{% endif %}>课程课件</a>
+        <a href="{{ url_for('quiz') }}"{% if request.endpoint == 'quiz' %} aria-current="page"{% endif %}>题库刷题</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="{% block main_class %}module-content{% endblock %}">
+      {% block content %}{% endblock %}
+    </main>
+
+    <div class="light-sweep" aria-hidden="true"></div>
+  </div>
+</body>
+</html>
