@@ -2,6 +2,10 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
+# 挂载刷题后端蓝图：/quiz/api/* 接口由它提供
+from quiz import quiz_bp
+app.register_blueprint(quiz_bp)
+
 
 @app.get("/")
 def home():

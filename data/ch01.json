@@ -1,0 +1,65 @@
+{
+  "chapter": {
+    "code": "ch01",
+    "title": "计算机系统基础",
+    "order_no": 1
+  },
+  "knowledge_points": [
+    {
+      "code": "kp01-01",
+      "title": "数制与编码",
+      "summary": "二进制、十进制等数制之间的转换规则。"
+    },
+    {
+      "code": "kp01-02",
+      "title": "计算机系统组成",
+      "summary": "冯·诺依曼体系结构的五大部件及其功能。"
+    },
+    {
+      "code": "kp01-03",
+      "title": "基本数据结构",
+      "summary": "栈、队列等线性结构的特点与基本操作。"
+    }
+  ],
+  "questions": [
+    {
+      "ext_id": "ch01-q001",
+      "stem": "二进制数 1101 转换为十进制是多少？",
+      "options": [
+        {"label": "A", "text": "11"},
+        {"label": "B", "text": "12"},
+        {"label": "C", "text": "13", "is_correct": true},
+        {"label": "D", "text": "14"}
+      ],
+      "explanation": "1101₂ = 1×8 + 1×4 + 0×2 + 1×1 = 13。",
+      "knowledge_point": {"code": "kp01-01"},
+      "source_page": "教材 第 1 章 数制转换"
+    },
+    {
+      "ext_id": "ch01-q002",
+      "stem": "冯·诺依曼体系结构中，运算器与控制器合称为？",
+      "options": [
+        {"label": "A", "text": "存储器"},
+        {"label": "B", "text": "中央处理器", "is_correct": true},
+        {"label": "C", "text": "输入设备"},
+        {"label": "D", "text": "输出设备"}
+      ],
+      "explanation": "运算器（ALU）与控制器（CU）合称为中央处理器（CPU）。",
+      "knowledge_point": {"code": "kp01-02"},
+      "source_page": "教材 第 1 章 冯·诺依曼体系"
+    },
+    {
+      "ext_id": "ch01-q003",
+      "stem": "栈（Stack）这种数据结构的典型特点是？",
+      "options": [
+        {"label": "A", "text": "后进先出（LIFO）", "is_correct": true},
+        {"label": "B", "text": "先进先出（FIFO）"},
+        {"label": "C", "text": "随机访问"},
+        {"label": "D", "text": "双端进出"}
+      ],
+      "explanation": "栈只允许在栈顶进行插入与删除，遵循后进先出（Last In First Out）。",
+      "knowledge_point": {"code": "kp01-03"},
+      "source_page": "教材 第 1 章 栈与队列"
+    }
+  ]
+}
