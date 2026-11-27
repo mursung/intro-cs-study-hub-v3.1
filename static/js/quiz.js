@@ -1,57 +1,50 @@
 (() => {
-  // Demo fixtures only. Real question responses must exclude answers and explanations.
-  const mockQuestions = [
-    {
-      stem: "二进制数 101 对应的十进制数是多少？",
-      options: ["4", "5", "6"], correct: 1,
-      explanation: "101₂ = 1 × 2² + 0 × 2¹ + 1 × 2⁰ = 5。", topic: "二进制转十进制",
-    },
-    {
-      stem: "十进制数 8 对应的二进制数是什么？",
-      options: ["1000", "100", "1010"], correct: 0,
-      explanation: "8 = 2³，只有从右数第 4 位为 1。", topic: "十进制转二进制",
-    },
-    {
-      stem: "一个字节通常包含多少位？",
-      options: ["4 位", "16 位", "8 位"], correct: 2,
-      explanation: "本课程采用 1 字节等于 8 位的定义。", topic: "位与字节",
-    },
-    {
-      stem: "十六进制数字 F 对应的十进制数是多少？",
-      options: ["10", "15", "16"], correct: 1,
-      explanation: "十六进制用 A 至 F 表示十进制的 10 至 15。", topic: "十六进制",
-    },
-    {
-      stem: "4 位无符号二进制数能表示的最大值是多少？",
-      options: ["15", "16", "31"], correct: 0,
-      explanation: "最大值为 1111₂，即 2⁴ − 1 = 15。", topic: "无符号整数的范围",
-    },
-  ];
-  const chapters = new Map([["0", []], ["1", mockQuestions]]);
+  const page = document.querySelector(".quiz-page");
   const find = (id) => document.getElementById(`quiz-${id}`);
-  const panels = [find("chapters"), find("practice"), find("results")];
-  const empty = find("empty");
-  const error = find("error");
-  const options = find("options");
-  const numbers = find("numbers");
-  const previous = find("previous");
-  const next = find("next");
-  const progress = find("progress");
+  const panels = ["chapters", "practice", "results"];
   let questions = [];
   let answers = [];
+  let results = [];
   let current = 0;
+  let busy = false;
+  let locked = false;
 
-  function show(panel, moveFocus = true) {
-    for (const section of panels) section.hidden = section.id !== `quiz-${panel}`;
-    if (moveFocus) find(`${panel}-title`).focus();
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  async function request(url, options = {}) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const response = await fetch(url, { ...options, signal: controller.signal });
+      const data = await response.json().catch(() => null);
+      if (!response.ok) throw new Error(data?.error?.message || `服务暂时不可用（${response.status}），请稍后重试。`);
+      if (!data || typeof data !== "object") throw new Error("收到的数据格式异常，请联系组员检查接口。");
+      return data;
+    } catch (error) {
+      if (error.name === "AbortError") throw new Error("请求超时，请检查网络后重试。");
+      if (error instanceof TypeError) throw new Error("连接失败，请检查网络和服务是否已启动。");
+      throw error;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function show(panel, focus = true) {
+    for (const name of panels) find(name).hidden = name !== panel;
+    if (focus) find(`${panel}-title`).focus();
   }
 
   function updateProgress() {
-    const answered = answers.filter((answer) => answer !== null).length;
-    progress.max = questions.length;
-    progress.value = answered;
-    find("progress-text").textContent = `已答 ${answered} / ${questions.length} 题`;
-    [...numbers.children].forEach((button, index) => {
+    const count = answers.filter((answer) => answer !== null).length;
+    find("progress").max = questions.length;
+    find("progress").value = count;
+    find("progress-text").textContent = `已答 ${count} / ${questions.length} 题`;
+    [...find("numbers").children].forEach((button, index) => {
       const done = answers[index] !== null;
       button.dataset.answered = String(done);
       button.setAttribute("aria-label", `第 ${index + 1} 题，${done ? "已答" : "未答"}`);
@@ -60,95 +53,184 @@
     });
   }
 
-  function openQuestion(index, moveFocus = true) {
+  function openQuestion(index, focus = true) {
     current = index;
     const question = questions[index];
-    const stem = find("stem");
-    stem.textContent = `第 ${index + 1} 题 · ${question.stem}`;
-    options.replaceChildren(...question.options.map((text, optionIndex) => {
-      const label = document.createElement("label");
+    find("position").textContent = `第 ${index + 1} / ${questions.length} 题`;
+    find("stem").textContent = question.stem;
+    find("options").replaceChildren(...question.options.map((option) => {
+      const label = element("label", "", "quiz-option");
       const radio = document.createElement("input");
       radio.type = "radio";
       radio.name = "quiz-option";
-      radio.value = optionIndex;
-      radio.checked = answers[index] === optionIndex;
-      label.append(radio, text);
+      radio.value = option.label;
+      radio.checked = answers[index] === option.label;
+      radio.disabled = locked;
+      label.append(radio, element("span", option.label, "quiz-option-letter"), element("span", option.text));
       return label;
     }));
-    previous.disabled = index === 0;
-    next.disabled = index === questions.length - 1;
-    error.textContent = "";
+    find("previous").disabled = busy || index === 0;
+    find("next").disabled = busy || index === questions.length - 1;
     updateProgress();
-    if (moveFocus) stem.focus();
+    if (focus) find("stem").focus();
   }
 
-  function openChapter(id) {
-    const items = chapters.get(id);
-    if (!items?.length) {
-      empty.textContent = items ? "本章暂无练习题，请选择其他章节。" : "找不到这个章节，请重新选择。";
-      return;
+  async function openChapter(chapter) {
+    if (busy) return;
+    busy = true;
+    find("chapters").setAttribute("aria-busy", "true");
+    find("empty").textContent = "正在加载题目…";
+    try {
+      const url = `${page.dataset.chaptersUrl}/${encodeURIComponent(chapter.code)}/questions`;
+      const data = await request(url);
+      if (!Array.isArray(data.questions) || !data.chapter) throw new Error("题目格式异常，请重新加载。");
+      if (!data.questions.length) {
+        find("empty").textContent = "本章暂无题目，请选择其他章节。";
+        return;
+      }
+      questions = data.questions;
+      answers = questions.map(() => null);
+      results = questions.map(() => null);
+      locked = false;
+      find("practice-title").textContent = data.chapter.title;
+      find("numbers").replaceChildren(...questions.map((_, index) => {
+        const button = element("button", index + 1);
+        button.type = "button";
+        button.addEventListener("click", () => { if (!busy) openQuestion(index); });
+        return button;
+      }));
+      find("empty").textContent = "";
+      find("error").textContent = "";
+      find("submit").textContent = "提交练习";
+      busy = false;
+      openQuestion(0, false);
+      show("practice");
+    } catch (error) {
+      find("empty").textContent = error.message;
+    } finally {
+      busy = false;
+      find("chapters").removeAttribute("aria-busy");
     }
-    empty.textContent = "";
-    questions = items;
-    answers = items.map(() => null);
-    numbers.replaceChildren(...items.map((_, index) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = index + 1;
-      button.addEventListener("click", () => openQuestion(index));
-      return button;
-    }));
-    openQuestion(0, false);
-    show("practice");
+  }
+
+  async function loadChapters() {
+    if (busy) return;
+    busy = true;
+    find("reload").hidden = true;
+    find("empty").textContent = "正在加载章节…";
+    try {
+      const data = await request(page.dataset.chaptersUrl);
+      if (!Array.isArray(data.chapters)) throw new Error("章节格式异常，请重新加载。");
+      const total = data.chapters.reduce((sum, chapter) => sum + chapter.question_count, 0);
+      find("bank-count").textContent = `${data.chapters.length} 个章节 · ${total} 道题`;
+      find("chapter-list").replaceChildren(...data.chapters.map((chapter) => {
+        const button = element("button", "", "quiz-chapter");
+        button.type = "button";
+        button.append(element("span", chapter.title, "quiz-chapter-title"),
+          element("span", `${chapter.question_count} 道单选题`, "quiz-chapter-meta"),
+          element("span", "开始练习 →", "quiz-chapter-action"));
+        button.addEventListener("click", () => openChapter(chapter));
+        return button;
+      }));
+      find("empty").textContent = data.chapters.length ? "" : "题库正在整理，稍后再来看看。";
+    } catch (error) {
+      find("empty").textContent = error.message;
+      find("reload").hidden = false;
+    } finally {
+      busy = false;
+    }
   }
 
   function showResults() {
-    const correctCount = questions.filter((question, index) => question.correct === answers[index]).length;
-    find("score").textContent = `答对 ${correctCount} / ${questions.length} 题`;
+    const correct = results.filter((result) => result.correct).length;
+    find("score").textContent = `共 ${questions.length} 题，答对 ${correct} 题。回看解析，巩固还不熟悉的知识。 `;
+    find("percent").textContent = `${Math.round(correct / questions.length * 100)}%`;
     find("review").replaceChildren(...questions.map((question, index) => {
-      const item = document.createElement("li");
-      const title = document.createElement("h3");
-      const details = document.createElement("p");
-      const explanation = document.createElement("p");
-      const topic = document.createElement("p");
-      const correct = question.correct === answers[index];
-      title.textContent = `${correct ? "正确" : "错误"} · ${question.stem}`;
-      details.textContent = `你的答案：${question.options[answers[index]]}。正确答案：${question.options[question.correct]}。`;
-      explanation.textContent = question.explanation;
-      topic.textContent = `知识点：${question.topic}`;
-      item.append(title, details, explanation, topic);
+      const result = results[index];
+      const item = element("li", "", "quiz-review-item");
+      item.append(element("span", result.correct ? "回答正确" : "需要巩固", result.correct ? "quiz-correct" : "quiz-incorrect"),
+        element("h3", `${index + 1}. ${question.stem}`));
+      const choiceText = (value) => {
+        const option = question.options.find((candidate) => candidate.label === value);
+        return option ? `${value} · ${option.text}` : value;
+      };
+      item.append(element("p", `你的答案　${choiceText(answers[index])}`),
+        element("p", `正确答案　${choiceText(result.correct_option)}`),
+        element("p", result.explanation || "本题解析待补充。", "quiz-explanation"));
+      if (result.knowledge_point) item.append(element("p", `知识点　${result.knowledge_point.title}`));
+      if (result.source_page) item.append(element("p", `题目来源　${result.source_page}`, "quiz-source"));
       return item;
     }));
     show("results");
   }
 
-  find("chapters").querySelectorAll("[data-chapter]").forEach((button) => {
-    button.addEventListener("click", () => openChapter(button.dataset.chapter));
+  async function submit() {
+    busy = true;
+    locked = true;
+    find("practice").setAttribute("aria-busy", "true");
+    find("submit").disabled = true;
+    document.querySelectorAll(".quiz-page [data-quiz-back]").forEach((button) => { button.disabled = true; });
+    openQuestion(current, false);
+    try {
+      for (let index = 0; index < questions.length; index += 1) {
+        if (results[index]) continue;
+        find("error").textContent = `正在判分 ${index + 1} / ${questions.length}…`;
+        const result = await request(page.dataset.submitUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question_id: questions[index].id, option: answers[index] }),
+        });
+        if (result.question_id !== questions[index].id || typeof result.correct !== "boolean"
+            || !questions[index].options.some((option) => option.label === result.correct_option)) {
+          throw new Error("判分数据异常，请联系组员检查接口。");
+        }
+        results[index] = result;
+      }
+      find("error").textContent = "";
+      showResults();
+    } catch (error) {
+      find("error").textContent = `${error.message} 已保留答案与成功结果，点击“重试未完成判分”继续。`;
+      find("submit").textContent = "重试未完成判分";
+    } finally {
+      busy = false;
+      find("submit").disabled = false;
+      find("practice").removeAttribute("aria-busy");
+      document.querySelectorAll(".quiz-page [data-quiz-back]").forEach((button) => { button.disabled = false; });
+      openQuestion(current, false);
+    }
+  }
+
+  find("form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (busy) return;
+    if (locked) { submit(); return; }
+    const missing = answers.indexOf(null);
+    if (missing !== -1) {
+      openQuestion(missing);
+      find("error").textContent = `还有 ${answers.filter((answer) => answer === null).length} 题未答，请完成后提交。`;
+      return;
+    }
+    find("confirm").showModal();
+  });
+  find("confirm").addEventListener("close", () => {
+    if (find("confirm").returnValue === "submit") submit();
+  });
+  find("previous").addEventListener("click", () => openQuestion(current - 1));
+  find("next").addEventListener("click", () => openQuestion(current + 1));
+  find("options").addEventListener("change", (event) => {
+    if (locked) return;
+    answers[current] = event.target.value;
+    find("error").textContent = "";
+    updateProgress();
   });
   document.querySelectorAll(".quiz-page [data-quiz-back]").forEach((button) => {
     button.addEventListener("click", () => {
+      if (busy) return;
       if (!find("practice").hidden && answers.some((answer) => answer !== null)
-          && !window.confirm("返回章节选择将清除本次作答。确定返回吗？")) return;
+          && !window.confirm("返回章节将结束本次练习，确定继续吗？")) return;
       show("chapters");
     });
   });
-  previous.addEventListener("click", () => openQuestion(current - 1));
-  next.addEventListener("click", () => openQuestion(current + 1));
-  options.addEventListener("change", (event) => {
-    answers[current] = Number(event.target.value);
-    error.textContent = "";
-    updateProgress();
-  });
-  find("form").addEventListener("submit", (event) => {
-    event.preventDefault();
-    const firstUnanswered = answers.indexOf(null);
-    if (firstUnanswered !== -1) {
-      const remaining = answers.filter((answer) => answer === null).length;
-      openQuestion(firstUnanswered);
-      error.textContent = `还有 ${remaining} 题未作答，请完成后再提交。`;
-      return;
-    }
-    if (window.confirm("确定提交本次模拟练习吗？")) showResults();
-  });
-  show("chapters", false);
+  find("reload").addEventListener("click", loadChapters);
+  loadChapters();
 })();
