@@ -3,47 +3,46 @@
 {% block content %}
 <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
 <script src="{{ url_for('static', filename='js/quiz.js') }}" defer></script>
-<section class="quiz-page" aria-labelledby="quiz-title">
-  <h1 id="quiz-title">题库刷题</h1>
-  <p>模拟练习 · 题目与判分仅用于演示，作答记录不会保存。</p>
-  <noscript><p>请启用 JavaScript 后刷新页面，开始模拟练习。</p></noscript>
-  <section id="quiz-chapters" class="quiz-panel" aria-labelledby="quiz-chapters-title" hidden>
-    <h2 id="quiz-chapters-title" tabindex="-1">选择章节</h2>
-    <div class="quiz-options">
-      <button type="button" data-chapter="1">数据的表示 · 5 道模拟单选题</button>
-      <button type="button" data-chapter="0">课程导论 · 暂无模拟题</button>
-    </div>
-    <p id="quiz-empty" class="quiz-message" role="status"></p>
+<section class="quiz-page" data-chapters-url="{{ url_for('quiz.list_chapters') }}" data-submit-url="{{ url_for('quiz.submit') }}">
+  <header class="quiz-heading">
+    <div><p class="quiz-eyebrow">章节练习</p><h1>让知识，真正被掌握。</h1><p>选择一章开始练习，完成作答后回看解析。</p></div>
+    <a class="quiz-text-link" href="{{ url_for('chapters') }}">知识点学习 ↗</a>
+  </header>
+  <noscript><p>请启用 JavaScript 后刷新页面。</p></noscript>
+  <section id="quiz-chapters" class="quiz-panel" aria-labelledby="quiz-chapters-title">
+    <div class="quiz-section-head"><h2 id="quiz-chapters-title" tabindex="-1">选择章节</h2><span id="quiz-bank-count"></span></div>
+    <p id="quiz-empty" class="quiz-message" role="status">正在加载章节…</p>
+    <div id="quiz-chapter-list" class="quiz-chapter-list"></div>
+    <button id="quiz-reload" type="button" hidden>重新加载章节</button>
   </section>
-  <section id="quiz-practice" class="quiz-panel" aria-labelledby="quiz-practice-title" hidden>
-    <div class="quiz-row">
-      <h2 id="quiz-practice-title" tabindex="-1">数据的表示</h2>
-      <button type="button" data-quiz-back>返回章节选择</button>
-    </div>
-    <p id="quiz-progress-text" role="status"></p>
-    <progress id="quiz-progress" aria-label="作答进度" value="0" max="1"></progress>
-    <nav id="quiz-numbers" class="quiz-row" aria-label="题号导航"></nav>
-    <form id="quiz-form">
-      <fieldset>
-        <legend id="quiz-stem" tabindex="-1"></legend>
-        <div id="quiz-options" class="quiz-options"></div>
-      </fieldset>
-      <p id="quiz-error" class="quiz-message" role="alert"></p>
-      <div class="quiz-row quiz-actions">
-        <button type="button" id="quiz-previous">上一题</button>
-        <button type="button" id="quiz-next">下一题</button>
-        <button type="submit" class="quiz-primary">提交练习</button>
+  <section id="quiz-practice" aria-labelledby="quiz-practice-title" hidden>
+    <div class="quiz-workspace">
+      <aside class="quiz-panel quiz-sidebar">
+        <p class="quiz-eyebrow">本章练习</p><h2 id="quiz-practice-title" tabindex="-1"></h2>
+        <p id="quiz-progress-text" role="status"></p>
+        <progress id="quiz-progress" aria-label="作答进度" value="0" max="1"></progress>
+        <nav id="quiz-numbers" class="quiz-numbers" aria-label="题号导航"></nav>
+        <p class="quiz-hint">点击题号可跳转，已答题目以暖色标记。</p>
+        <button type="button" data-quiz-back>返回章节选择</button>
+      </aside>
+      <div class="quiz-panel quiz-question-panel">
+        <div class="quiz-section-head"><span id="quiz-position" class="quiz-eyebrow"></span><span>单选题</span></div>
+        <form id="quiz-form">
+          <fieldset><legend id="quiz-stem" tabindex="-1"></legend><div id="quiz-options" class="quiz-options"></div></fieldset>
+          <p id="quiz-error" class="quiz-message" role="alert"></p>
+          <div class="quiz-actions"><button type="button" id="quiz-previous">← 上一题</button><button type="button" id="quiz-next">下一题 →</button><button type="submit" class="quiz-primary" id="quiz-submit">提交练习</button></div>
+        </form>
       </div>
-    </form>
+    </div>
   </section>
   <section id="quiz-results" class="quiz-panel" aria-labelledby="quiz-results-title" hidden>
-    <h2 id="quiz-results-title" tabindex="-1">练习结果</h2>
-    <p id="quiz-score" class="quiz-score"></p>
+    <div class="quiz-result-header"><div><p class="quiz-eyebrow">本次练习</p><h2 id="quiz-results-title" tabindex="-1">每一道题，都是一次进步。</h2><p id="quiz-score"></p></div><div id="quiz-percent" aria-label="正确率"></div></div>
     <ol id="quiz-review" class="quiz-review"></ol>
-    <div class="quiz-row">
-      <button type="button" data-quiz-back>返回章节选择</button>
-      <a href="{{ url_for('chapters') }}">返回知识点学习</a>
-    </div>
+    <div class="quiz-actions"><button type="button" data-quiz-back>选择其他章节</button><a class="quiz-text-link" href="{{ url_for('chapters') }}">返回知识点学习 ↗</a></div>
   </section>
+  <dialog id="quiz-confirm" class="quiz-dialog" aria-labelledby="quiz-confirm-title">
+    <h2 id="quiz-confirm-title">提交本次练习？</h2><p>提交后由题库判分，完成后可查看逐题解析。</p>
+    <form method="dialog" class="quiz-actions"><button value="cancel" autofocus>继续检查</button><button class="quiz-primary" value="submit">确认提交</button></form>
+  </dialog>
 </section>
 {% endblock %}
