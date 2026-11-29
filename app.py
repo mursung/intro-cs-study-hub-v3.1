@@ -1,10 +1,14 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, redirect, url_for
+from quiz import quiz_bp
+from learning import learning
 
 app = Flask(__name__)
 
-# 挂载刷题后端蓝图：/quiz/api/* 接口由它提供
-from quiz import quiz_bp
+# 刷题后端
 app.register_blueprint(quiz_bp)
+
+# 章节知识点与课件模块
+app.register_blueprint(learning)
 
 
 @app.get("/")
@@ -12,16 +16,21 @@ def home():
     return render_template("index.html")
 
 
-@app.get("/chapters")
+# 保留原有端点名称，兼容首页已有链接
+@app.get("/chapters-entry")
 def chapters():
-    return render_template("chapters.html")
+    return redirect(url_for("learning.chapters"))
 
 
-@app.get("/slides")
+@app.get("/slides-entry")
 def slides():
-    return render_template("slides.html")
+    return redirect(url_for("learning.slides"))
 
 
 @app.get("/quiz")
 def quiz():
     return render_template("quiz.html")
+
+
+if __name__ == "__main__":
+    app.run(port=5000)
