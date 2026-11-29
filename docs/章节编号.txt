@@ -1,0 +1,26 @@
+章节与知识点编号提案（待团队确认）
+编号是稳定字符串，不要把数据库自增ID直接当作本站编号。数据库已有编号时，建立映射，不修改队友题库主键。
+
+ch00 绪论 | Chapter0_Introduction1.pdf
+ch01 数据表示与存储 | Chaptor1_data_representation1.pdf
+  ch01-k01 位、字节与主存
+  ch01-k02 布尔运算
+  ch01-k03 进制与二进制小数
+  ch01-k04 补码与溢出
+  ch01-k05 浮点数与表示误差
+  ch01-k06 信息编码与压缩
+  ch01-k07 通信差错与奇偶校验
+ch02 数据操作 | Chaptor2_data_manipulation.pdf
+ch03 操作系统 | Chaptor3_operating_system.pdf
+ch04 网络与互联网 | Chaptor4_network_internet.pdf
+ch05 算法 | Chaptor5_algorithm.pdf
+ch06 程序设计语言 | Chaptor6_programing_language.pdf
+ch07 软件工程 | Chaptor7_softwareEng.pdf
+ch08 数据抽象 | Chaptor8_Data_Abstractions.pdf
+ch09 数据库 | CS10070901_Database.pdf
+ch10 计算机图形学 | CS100709_comptuer_graphics.pdf
+ch11 人工智能 | CS10070903_Artificial Intelligence1.pdf
+ch12 从监督学习到强化学习 | Behavior Learning from Surperivsed to Reinforcement Learning.pdf
+
+ch00至ch08沿用文件章节顺序。ch09至ch12为本站扩展编号，不代表官方章节号。
+本次正文范围为ch01，其余章节先给目录。

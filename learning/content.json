@@ -1,0 +1,179 @@
+[
+  {
+    "id": "ch00",
+    "title": "绪论",
+    "file": "Chapter0_Introduction1.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch01",
+    "title": "数据表示与存储",
+    "file": "Chaptor1_data_representation1.pdf",
+    "status": "首版完整章节，待队友复核",
+    "points": [
+      {
+        "id": "ch01-k01",
+        "title": "位、字节与主存",
+        "concept": "位是0或1；一个字节由8位组成。主存按地址定位存储单元，地址用于定位，内容是该位置保存的位模式。",
+        "pitfall": "地址和内容不同；同一个位模式需要结合编码规则解释。",
+        "example": "8位可表示256种不同位模式，而不是只能表示8个值。",
+        "pages": [
+          5,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "ch01-k02",
+        "title": "布尔运算",
+        "concept": "AND仅在两输入都为1时为1；OR在至少一个输入为1时为1；XOR在两输入不同时为1；NOT反转输入。",
+        "pitfall": "OR与XOR在输入均为1时结果不同。",
+        "example": "输入11：AND=1、OR=1、XOR=0。",
+        "pages": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "id": "ch01-k03",
+        "title": "进制与二进制小数",
+        "concept": "二进制整数各位权重为2的非负整数次幂；小数点后依次为1/2、1/4、1/8。十六进制一位对应四个二进制位。",
+        "pitfall": "不足四位可在整数左侧补0，不能因此认定位模式无法写成十六进制。",
+        "example": "100.101₂=4+1/2+1/8=4.625；110011₂=33₁₆。",
+        "pages": [
+          3,
+          4,
+          29,
+          49
+        ]
+      },
+      {
+        "id": "ch01-k04",
+        "title": "补码与溢出",
+        "concept": "n位补码范围为−2^(n−1)至2^(n−1)−1。负数可由其正数位模式逐位取反再加1得到；运算限于固定字长。",
+        "pitfall": "进位不等于有符号溢出；同号相加得到异号结果才表明补码加法溢出。",
+        "example": "8位−5：00000101取反加1得到11111011。4位0100+0100=1000，发生溢出。",
+        "pages": [
+          52
+        ]
+      },
+      {
+        "id": "ch01-k05",
+        "title": "浮点数与表示误差",
+        "concept": "浮点表示使用符号、指数和有效数。有限位数无法精确表示所有实数；IEEE单精度由1位符号、8位指数、23位小数组成。",
+        "pitfall": "课件或题库中的教学浮点格式不一定是IEEE格式，计算前先检查题目定义。",
+        "example": "0.1在二进制中为无限循环小数，有限精度保存时通常需要舍入。",
+        "pages": [
+          54
+        ]
+      },
+      {
+        "id": "ch01-k06",
+        "title": "信息编码与压缩",
+        "concept": "文本、图像与声音最终都可编码为位模式；编码规则决定含义。无损压缩可恢复原数据，有损压缩允许部分信息丢失。",
+        "pitfall": "压缩并非总是无损；字符数量也不能直接等于字节数量。",
+        "example": "文本通常要求无损；照片可按用途采用有损压缩。",
+        "pages": [
+          3,
+          49,
+          60,
+          62
+        ]
+      },
+      {
+        "id": "ch01-k07",
+        "title": "通信差错与奇偶校验",
+        "concept": "增加冗余位可帮助发现传输差错。偶校验要求包含校验位后1的总数为偶数。",
+        "pitfall": "单个奇偶校验位能发现奇数个位翻转，不能保证发现偶数个位翻转，也不能独立定位错误位。",
+        "example": "数据1011含3个1，偶校验位应取1。",
+        "pages": [
+          3,
+          49,
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch02",
+    "title": "数据操作",
+    "file": "Chaptor2_data_manipulation.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch03",
+    "title": "操作系统",
+    "file": "Chaptor3_operating_system.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch04",
+    "title": "网络与互联网",
+    "file": "Chaptor4_network_internet.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch05",
+    "title": "算法",
+    "file": "Chaptor5_algorithm.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch06",
+    "title": "程序设计语言",
+    "file": "Chaptor6_programing_language.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch07",
+    "title": "软件工程",
+    "file": "Chaptor7_softwareEng.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch08",
+    "title": "数据抽象",
+    "file": "Chaptor8_Data_Abstractions.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch09",
+    "title": "数据库",
+    "file": "CS10070901_Database.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch10",
+    "title": "计算机图形学",
+    "file": "CS100709_comptuer_graphics.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch11",
+    "title": "人工智能",
+    "file": "CS10070903_Artificial Intelligence1.pdf",
+    "status": "目录初稿",
+    "points": []
+  },
+  {
+    "id": "ch12",
+    "title": "从监督学习到强化学习",
+    "file": "Behavior Learning from Surperivsed to Reinforcement Learning.pdf",
+    "status": "目录初稿",
+    "points": []
+  }
+]
