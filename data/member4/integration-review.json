@@ -1,0 +1,37 @@
+[
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "review_notes": "官方答案为 B，但所给解析不能说明标准 LZW 词典构建过程，需确认教材约定。",
+    "sample": false,
+    "question_id": "q-ch01-009",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-compression"
+    ],
+    "stem": "Which of the following is a possible LZW compression of the message \"xyz xyz xyz\"?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "1234"
+      },
+      {
+        "option_id": "B",
+        "text": "1234545"
+      },
+      {
+        "option_id": "C",
+        "text": "232"
+      },
+      {
+        "option_id": "D",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "把 x、y、z、空格分别记为 1、2、3、4 之后，词典里会出现 “xyz” 这样的组合，可用新码 5 表示。于是 “xyz xyz xyz” 可以压成 1234545（即 1 2 3 4 5 4 5）。",
+    "source_page": 3,
+    "source_question_number": 18
+  }
+]

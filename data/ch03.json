@@ -1,0 +1,373 @@
+{
+  "chapter": {
+    "code": "ch03",
+    "title": "操作系统",
+    "order_no": 3
+  },
+  "knowledge_points": [
+    {
+      "code": "kp-ch03-components",
+      "title": "操作系统组成与内核"
+    },
+    {
+      "code": "kp-ch03-processes",
+      "title": "进程、时间片与上下文切换"
+    },
+    {
+      "code": "kp-ch03-sync",
+      "title": "临界区、信号量与死锁"
+    },
+    {
+      "code": "kp-ch03-bootstrap",
+      "title": "引导过程"
+    },
+    {
+      "code": "kp-ch03-files",
+      "title": "文件与目录管理"
+    }
+  ],
+  "questions": [
+    {
+      "ext_id": "q-ch03-001",
+      "stem": "Which of the following components of an operating system maintains the directory system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Device drivers",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "File manager",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Memory manager",
+          "is_correct": false
+        }
+      ],
+      "explanation": "目录系统记录文件的名称、位置等信息，由文件管理器（file manager）维护。设备驱动负责具体外设，内存管理器负责主存分配。",
+      "knowledge_point": {
+        "code": "kp-ch03-files"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-files",
+        "kp-ch03-components"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 1",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch03-002",
+      "stem": "Which of the following components of an operating system is not part of the kernel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shell",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "File manager",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Scheduler",
+          "is_correct": false
+        }
+      ],
+      "explanation": "内核通常包含文件管理器、调度器等核心程序。Shell 负责和用户交互，是内核之外的接口，不属于内核。",
+      "knowledge_point": {
+        "code": "kp-ch03-components"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-components"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 3",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-003",
+      "stem": "Multitasking in a computer with only one CPU is accomplished by a technique called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bootstrapping",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Batch processing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Multiprogramming",
+          "is_correct": true
+        }
+      ],
+      "explanation": "只有一颗 CPU 时，操作系统用多道程序设计（multiprogramming）在进程之间快速切换，造成“同时运行”的假象，这就是多任务的实现方式。引导和批处理并不是实现多任务的技术。",
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-processes"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 4",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch03-004",
+      "stem": "Execution of an operating system is initiated by a program called the",
+      "options": [
+        {
+          "label": "A",
+          "text": "Window manager",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Scheduler",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bootstrap",
+          "is_correct": true
+        }
+      ],
+      "explanation": "计算机加电后先运行固化在 ROM 中的引导程序（bootstrap），由它把操作系统装入主存并交出控制权。窗口管理器和调度器是系统启动之后才工作的部分。",
+      "knowledge_point": {
+        "code": "kp-ch03-bootstrap"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-bootstrap"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 5",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-005",
+      "stem": "A section of a program that should be executed by at most one process at a time is called a",
+      "options": [
+        {
+          "label": "A",
+          "text": "Utility",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Critical region",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Privileged instruction",
+          "is_correct": false
+        }
+      ],
+      "explanation": "临界区（critical region）是同一时刻最多只允许一个进程执行的程序片段，用来保护共享资源。实用程序和特权指令不是这个含义。",
+      "knowledge_point": {
+        "code": "kp-ch03-sync"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-sync"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 7",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-006",
+      "stem": "Which of the following items of information would not be contained in an operating system's process table?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The location of the memory area assigned to the process",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The priority of each process",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Whether the process is ready or waiting",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "The machine language instructions being executed by the process",
+          "is_correct": true
+        }
+      ],
+      "explanation": "进程表记录进程的内存位置、优先级、就绪或等待等调度信息，并不存放该进程正在执行的机器指令本身。指令在进程自己的内存空间里。",
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-processes"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 9",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-007",
+      "stem": "Which of the following is a technique for controlling access to a critical region?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Spooling",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Semaphore",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Booting",
+          "is_correct": false
+        }
+      ],
+      "explanation": "信号量（semaphore）是控制进程进入临界区的经典手段。假脱机、分时和引导都不承担这种互斥控制功能。",
+      "knowledge_point": {
+        "code": "kp-ch03-sync"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-sync"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 11",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-008",
+      "stem": "Which of the following is not involved in a context switch?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Process table",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Dispatcher",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Shell",
+          "is_correct": true
+        }
+      ],
+      "explanation": "上下文切换通常由中断触发，分派器借助进程表保存和恢复现场。Shell 只负责和用户交互，不参与这次切换。",
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-processes"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 12",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-009",
+      "stem": "Which of the following is a task that is not performed by the kernel of an operating system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Communicate with the user",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Schedule processes",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Allocate resources",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Avoid deadlock",
+          "is_correct": false
+        }
+      ],
+      "explanation": "进程调度、资源分配和避免死锁都是内核的职责。和用户对话由 Shell 完成，Shell 不属于内核。",
+      "knowledge_point": {
+        "code": "kp-ch03-components"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-components"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 15",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch03-010",
+      "stem": "Which of the following components of an operating system is executed as the result of an interrupt signal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dispatcher",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Memory manager",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "File manager",
+          "is_correct": false
+        }
+      ],
+      "explanation": "时间片结束等中断到来后，需要由分派器（dispatcher）选择下一个进程并完成切换。内存管理器和文件管理器不负责响应这类调度中断。",
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      },
+      "knowledge_point_ids": [
+        "kp-ch03-processes",
+        "kp-ch03-components"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 24 页 · 原题 17",
+      "review_status": "ok",
+      "sample": false
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "chapter": {
+    "code": "ch02",
+    "title": "数据操作",
+    "order_no": 2
+  },
+  "knowledge_points": [
+    {
+      "code": "kp-ch02-cpu",
+      "title": "CPU 组成与寄存器"
+    },
+    {
+      "code": "kp-ch02-machine-lang",
+      "title": "机器语言与指令格式"
+    },
+    {
+      "code": "kp-ch02-data-transfer",
+      "title": "数据传送指令"
+    },
+    {
+      "code": "kp-ch02-alu-ops",
+      "title": "算术与逻辑运算"
+    },
+    {
+      "code": "kp-ch02-control-flow",
+      "title": "控制流指令"
+    },
+    {
+      "code": "kp-ch02-architecture",
+      "title": "计算机结构与并行处理"
+    }
+  ],
+  "questions": [
+    {
+      "ext_id": "q-ch02-001",
+      "stem": "Which of the following is not contained in a CPU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Instruction register",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Program counter",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "General-purpose register",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Memory cell",
+          "is_correct": true
+        }
+      ],
+      "explanation": "指令寄存器、程序计数器和通用寄存器都在 CPU 内部。内存单元属于主存，不在 CPU 中。",
+      "knowledge_point": {
+        "code": "kp-ch02-cpu"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-cpu"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 1",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch02-002",
+      "stem": "Which of the following instructions (as described in the language description table) changes the contents of a memory cell?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "10AB",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "20AB",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "30AB",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "40AB",
+          "is_correct": false
+        }
+      ],
+      "explanation": "30AB 的操作码是 3，表示 STORE，会把寄存器 0 的内容写入地址 AB 的内存单元。1xxx 和 2xxx 是把内存或立即数装入寄存器，4xxx 是寄存器之间传送，都不会改写内存。",
+      "knowledge_point": {
+        "code": "kp-ch02-data-transfer"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-data-transfer",
+        "kp-ch02-machine-lang"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 2",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch02-003",
+      "stem": "Which of the following instructions (as described in the language description table) places 00000000 in register A?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "1A00",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2A00",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "3A00",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "200A",
+          "is_correct": false
+        }
+      ],
+      "explanation": "2A00 的操作码是 2，表示把立即数 00 装入寄存器 A，所以寄存器 A 变成 00000000。1A00 装入的是内存 00 号单元的内容，不一定是 0；3A00 是写内存；200A 写入的是寄存器 0。",
+      "knowledge_point": {
+        "code": "kp-ch02-data-transfer"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-data-transfer",
+        "kp-ch02-machine-lang"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 3",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-004",
+      "stem": "Which of the following instructions (as described in the language description table) will not change the contents of register 5?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "1508",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2508",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "A503",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "A508",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A508 表示把寄存器 5 循环右移 8 次。寄存器是 8 位，右移整整 8 位后位模式回到原样，所以内容不变。前三条都会改写寄存器 5。",
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-alu-ops",
+        "kp-ch02-machine-lang"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 5",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-005",
+      "stem": "Which of the following instructions (as described in the language description table) is equivalent to requesting that register A be rotated to the left by three bits?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "AA05",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "AA03",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "AA08",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "AA01",
+          "is_correct": false
+        }
+      ],
+      "explanation": "教材里的旋转指令只提供循环右移。8 位寄存器循环左移 3 位，等价于循环右移 5 位，对应指令 AA05。",
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-alu-ops",
+        "kp-ch02-machine-lang"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 6",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-006",
+      "stem": "Which of the following is not a form of parallel processing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SISD",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "MIMD",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "SIMD",
+          "is_correct": false
+        }
+      ],
+      "explanation": "SISD 是单指令单数据，属于传统的串行处理。SIMD 和 MIMD 才是并行处理的常见分类。",
+      "knowledge_point": {
+        "code": "kp-ch02-architecture"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-architecture"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 8",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch02-007",
+      "stem": "The bus in a computer is an example of which form of communication?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Serial",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Parallel",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Neither A nor B",
+          "is_correct": false
+        }
+      ],
+      "explanation": "教材中的计算机总线在同一时刻用多条线路并行传送一个字的各位，因此属于并行通信。",
+      "knowledge_point": {
+        "code": "kp-ch02-architecture"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-architecture"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 10",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-008",
+      "stem": "Which of the following instructions does not fall in the category of arithmetic/logic instructions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ROTATE",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ADD",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "OR",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "JUMP",
+          "is_correct": true
+        }
+      ],
+      "explanation": "ROTATE、ADD、OR 都属于算术或逻辑运算。JUMP 用来改变程序执行顺序，是控制类指令，不是算术/逻辑指令。",
+      "knowledge_point": {
+        "code": "kp-ch02-machine-lang"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-machine-lang",
+        "kp-ch02-control-flow"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 11",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-009",
+      "stem": "Which of the following is not an activity performed entirely within a CPU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fetch instructions",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Perform Boolean operations",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Perform arithmetic operations",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Move data between registers",
+          "is_correct": false
+        }
+      ],
+      "explanation": "做布尔运算、算术运算，以及在寄存器之间搬数据，都可以在 CPU 内部完成。取指令需要访问主存，不能完全在 CPU 内部完成。",
+      "knowledge_point": {
+        "code": "kp-ch02-cpu"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-cpu"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 14",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch02-010",
+      "stem": "Which of the following instructions will not produce the same result as the other two? (Refer to the language description table.)\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "A502",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "A506",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "A50A",
+          "is_correct": false
+        }
+      ],
+      "explanation": "这三条都是对寄存器 5 做循环右移。A502 右移 2 次；A50A 右移 10 次，10 除以 8 余 2，和右移 2 次相同。A506 右移 6 次，结果不同。",
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "knowledge_point_ids": [
+        "kp-ch02-alu-ops",
+        "kp-ch02-machine-lang"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 13 页 · 原题 17",
+      "review_status": "ok",
+      "sample": false
+    }
+  ]
+}

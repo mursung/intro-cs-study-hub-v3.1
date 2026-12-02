@@ -1,0 +1,17 @@
+[
+  {
+    "chapter_id": 1,
+    "title_en": "Data Representation",
+    "title_zh": "数据表示"
+  },
+  {
+    "chapter_id": 2,
+    "title_en": "Data Manipulation",
+    "title_zh": "数据操作"
+  },
+  {
+    "chapter_id": 3,
+    "title_en": "Operating Systems",
+    "title_zh": "操作系统"
+  }
+]

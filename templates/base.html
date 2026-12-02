@@ -13,8 +13,8 @@
     <header class="site-header">
       <a class="site-brand" href="{{ url_for('home') }}" aria-label="CS Study 首页">CS Study<span>.</span></a>
       <nav class="site-navigation" aria-label="学习功能导航">
-        <a href="{{ url_for('chapters') }}"{% if request.endpoint == 'chapters' %} aria-current="page"{% endif %}>知识点学习</a>
-        <a href="{{ url_for('slides') }}"{% if request.endpoint == 'slides' %} aria-current="page"{% endif %}>课程课件</a>
+        <a href="{{ url_for('chapters') }}"{% if request.endpoint in ('chapters', 'learning.chapters', 'learning.chapter') %} aria-current="page"{% endif %}>知识点学习</a>
+        <a href="{{ url_for('slides') }}"{% if request.endpoint in ('slides', 'learning.slides', 'learning.pdf') %} aria-current="page"{% endif %}>课程课件</a>
         <a href="{{ url_for('quiz') }}"{% if request.endpoint == 'quiz' %} aria-current="page"{% endif %}>题库刷题</a>
       </nav>
     </header>

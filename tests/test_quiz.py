@@ -48,7 +48,7 @@ def test_a3_chapters(client):
     codes = [c["code"] for c in data["chapters"]]
     assert "ch01" in codes
     ch = next(c for c in data["chapters"] if c["code"] == "ch01")
-    assert ch["question_count"] == 3
+    assert ch["question_count"] == 9
 
 
 # A4：取题响应不含 is_correct，也不含解析文字

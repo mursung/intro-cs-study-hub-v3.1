@@ -63,3 +63,9 @@
   .quiz-result-header { align-items: start; }
   .quiz-page #quiz-percent { width: 80px; height: 80px; font-size: 1.2rem; border-width: 5px; }
 }
+
+/* Preserve line breaks in imported arithmetic questions and reference notes. */
+.quiz-page legend,
+.quiz-option span:last-child {
+  white-space: pre-line;
+}

@@ -1,0 +1,329 @@
+[
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch01-002",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-boolean"
+    ],
+    "stem": "Which of the following best describes the NOR operation?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "An XOR followed by a NOT"
+      },
+      {
+        "option_id": "B",
+        "text": "An OR followed by a NOT"
+      },
+      {
+        "option_id": "C",
+        "text": "A NOT followed by a NOT"
+      },
+      {
+        "option_id": "C-dup",
+        "text": "An AND followed by a NOT"
+      }
+    ],
+    "correct_option_id": "B",
+    "source_page": 1,
+    "source_question_number": 2,
+    "review_notes": "PDF 第 1 页原题出现两个 C 选项（C. A NOT followed by a NOT 与 C. An AND followed by a NOT），没有 D 选项。官方 ANSWER 为 B（An OR followed by a NOT），与 NOR 的定义一致，但选项编号残缺，未改正前不纳入正式题库。JSON 中第二个 C 暂记为 C-dup，便于保留原文。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch01-005",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-twos-complement"
+    ],
+    "stem": "Which of the following bit patterns represents the value 5 in two's complement notation?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "00011010"
+      },
+      {
+        "option_id": "B",
+        "text": "11111011"
+      },
+      {
+        "option_id": "C",
+        "text": "00000101"
+      },
+      {
+        "option_id": "D",
+        "text": "11111011"
+      }
+    ],
+    "correct_option_id": "C",
+    "source_page": 1,
+    "source_question_number": 5,
+    "review_notes": "PDF 第 1 页选项 B 与 D 均为 11111011，选项重复。官方 ANSWER 为 C（00000101），该模式本身确实表示 +5，但未改正重复选项前不纳入正式题库。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch01-006",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-twos-complement"
+    ],
+    "stem": "Which of the following bit patterns represents the value -5 in two's complement notation?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "00011010"
+      },
+      {
+        "option_id": "B",
+        "text": "11111011"
+      },
+      {
+        "option_id": "C",
+        "text": "00000101"
+      },
+      {
+        "option_id": "D",
+        "text": "11111011"
+      }
+    ],
+    "correct_option_id": "D",
+    "source_page": 1,
+    "source_question_number": 6,
+    "review_notes": "PDF 第 1 页选项 B 与 D 均为 11111011。该模式在 8 位补码中确实表示 -5，因此 B 和 D 都是正确位模式，但官方只标 ANSWER: D。选项重复且无法唯一对应，未改正前不纳入正式题库。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch01-011",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-floating-point"
+    ],
+    "stem": "Which of the following values cannot be stored accurately using a floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "2 1/2B. 3/16"
+      },
+      {
+        "option_id": "C",
+        "text": "7"
+      },
+      {
+        "option_id": "D",
+        "text": "6 1/4"
+      }
+    ],
+    "correct_option_id": "D",
+    "source_page": 2,
+    "source_question_number": 11,
+    "review_notes": "PDF 第 2 页选项 A、B 排版重叠，印成 “A. 2 1/2B. 3/16”，B 没有独立标签。官方 ANSWER 为 D。从教材 8 位浮点格式看，6 1/4 的尾数会超出 4 位，D 很可能是对的，但选项排版丢失，未分拆改正前不纳入正式题库。此处按原页文字转录，不擅自拆开 A/B。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "四项都是正数。C 的阶码 010 用余 4 码表示 -2，尾数 1000 表示 0.1000，值为 0.1 × 2^{-2} = 1/8，小于其余三项。",
+    "question_id": "rq-ch01-012",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-floating-point"
+    ],
+    "stem": "Which of the following bit-patterns represents the smallest value using the floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "01001000"
+      },
+      {
+        "option_id": "B",
+        "text": "01011000"
+      },
+      {
+        "option_id": "C",
+        "text": "00101000"
+      },
+      {
+        "option_id": "D",
+        "text": "01111000"
+      }
+    ],
+    "correct_option_id": "C",
+    "source_page": 2,
+    "source_question_number": 12,
+    "review_notes": "PDF 第 2 页题号印成 “121.”，按前后顺序应为第 12 题。选项与官方答案完整：C（00101000）阶码最小，对应值也最小。仅题号排版有误，复核确认后可升入正式题库。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch02-004",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) places 00000000 in register 5?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "25FFB. 9555"
+      },
+      {
+        "option_id": "C",
+        "text": "15FFD. 8555"
+      }
+    ],
+    "correct_option_id": "B",
+    "source_page": 11,
+    "source_question_number": 4,
+    "review_notes": "PDF 第 11 页选项挤在一起，印成 “A. 25FFB. 9555” 和 “C. 15FFD. 8555”，看不到独立的 B、D 标签，但官方 ANSWER 为 B。按间距推测原意可能是 A. 25FF、B. 9555、C. 15FF、D. 8555（其中 9555 是寄存器 5 自身异或，结果为 0）。未分拆改正前不纳入正式题库，此处按原页文字转录。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch02-009",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-cpu",
+      "kp-ch02-architecture"
+    ],
+    "stem": "In which of the following locations is information most readily available for manipulation by the CPU?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "General-purpose registers"
+      },
+      {
+        "option_id": "B",
+        "text": "Main memoryC. Mass storage"
+      }
+    ],
+    "correct_option_id": "A",
+    "source_page": 12,
+    "source_question_number": 9,
+    "review_notes": "PDF 第 12 页选项 B、C 排版重叠，印成 “B. Main memoryC. Mass storage”。官方 ANSWER 为 A，与“寄存器离 CPU 最近”的判断一致，但选项排版丢失，未分拆改正前不纳入正式题库。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch02-015",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "What mask in register F would cause the instruction 8AAF (refer to the language description table) to put a 0 in the most significant bit of register A without disturbing the other bits?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "11111110"
+      },
+      {
+        "option_id": "B",
+        "text": "00000001"
+      },
+      {
+        "option_id": "C",
+        "text": "10000000"
+      },
+      {
+        "option_id": "D",
+        "text": "011111111"
+      }
+    ],
+    "correct_option_id": "D",
+    "source_page": 12,
+    "source_question_number": 15,
+    "review_notes": "PDF 第 12 页选项 D 印成 011111111（9 位），而其余选项都是 8 位。8AAF 是用寄存器 F 中的掩码与寄存器 A 做 AND，要清掉最高位且不影响其他位，正确掩码应为 8 位的 01111111。官方标 ANSWER: D，与题意相符，但该选项位数错误，未改正前不纳入正式题库。不要擅自改成 8 位后再当正式题使用。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch02-016",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "What mask in register F would cause the instruction 7AAF (refer to the language description table) to put a 1 in the most significant bit of register A without disturbing the other bits?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "11111110"
+      },
+      {
+        "option_id": "B",
+        "text": "00000001"
+      },
+      {
+        "option_id": "C",
+        "text": "10000000"
+      },
+      {
+        "option_id": "D",
+        "text": "011111111"
+      }
+    ],
+    "correct_option_id": "C",
+    "source_page": 12,
+    "source_question_number": 16,
+    "review_notes": "与上一题同一处排版问题：PDF 第 12 页选项 D 为 9 位的 011111111。本题官方 ANSWER 为 C（10000000），与 OR 掩码置最高位的做法一致，但选项组中仍有位数错误的干扰项，未改正前不纳入正式题库。"
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "needs_review",
+    "sample": false,
+    "explanation": "",
+    "question_id": "rq-ch02-020",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-control-flow",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) is essentially an unconditional jump?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "B033"
+      },
+      {
+        "option_id": "B",
+        "text": "B133C. B233D. B333"
+      }
+    ],
+    "correct_option_id": "A",
+    "source_page": 13,
+    "source_question_number": 20,
+    "review_notes": "PDF 第 13 页选项 B、C、D 排版重叠，印成 “B. B133C. B233D. B333”。官方 ANSWER 为 A。B033 比较寄存器 0 与其自身，条件恒成立，相当于无条件跳转，判断本身合理，但选项排版丢失，未分拆改正前不纳入正式题库。"
+  }
+]

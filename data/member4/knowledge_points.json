@@ -1,0 +1,116 @@
+[
+  {
+    "knowledge_point_id": "kp-ch01-boolean",
+    "chapter_id": 1,
+    "title_zh": "布尔运算",
+    "title_en": "Boolean Operations"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-binary",
+    "chapter_id": 1,
+    "title_zh": "二进制与十六进制表示",
+    "title_en": "Binary and Hexadecimal Representation"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-twos-complement",
+    "chapter_id": 1,
+    "title_zh": "补码表示与溢出",
+    "title_en": "Two's Complement and Overflow"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-floating-point",
+    "chapter_id": 1,
+    "title_zh": "浮点表示",
+    "title_en": "Floating-Point Representation"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-storage",
+    "chapter_id": 1,
+    "title_zh": "主存与海量存储",
+    "title_en": "Main Memory and Mass Storage"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-error-control",
+    "chapter_id": 1,
+    "title_zh": "奇偶校验与纠错码",
+    "title_en": "Parity and Error-Correcting Codes"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-compression",
+    "chapter_id": 1,
+    "title_zh": "数据压缩",
+    "title_en": "Data Compression"
+  },
+  {
+    "knowledge_point_id": "kp-ch01-encoding",
+    "chapter_id": 1,
+    "title_zh": "编码系统（ASCII、Unicode、MIDI 等）",
+    "title_en": "Encoding Systems (ASCII, Unicode, MIDI, etc.)"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-cpu",
+    "chapter_id": 2,
+    "title_zh": "CPU 组成与寄存器",
+    "title_en": "CPU Components and Registers"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-machine-lang",
+    "chapter_id": 2,
+    "title_zh": "机器语言与指令格式",
+    "title_en": "Machine Language and Instruction Format"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-data-transfer",
+    "chapter_id": 2,
+    "title_zh": "数据传送指令",
+    "title_en": "Data Transfer Instructions"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-alu-ops",
+    "chapter_id": 2,
+    "title_zh": "算术与逻辑运算",
+    "title_en": "Arithmetic and Logic Operations"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-control-flow",
+    "chapter_id": 2,
+    "title_zh": "控制流指令",
+    "title_en": "Control-Flow Instructions"
+  },
+  {
+    "knowledge_point_id": "kp-ch02-architecture",
+    "chapter_id": 2,
+    "title_zh": "计算机结构与并行处理",
+    "title_en": "Computer Architecture and Parallel Processing"
+  },
+  {
+    "knowledge_point_id": "kp-ch03-components",
+    "chapter_id": 3,
+    "title_zh": "操作系统组成与内核",
+    "title_en": "Operating System Components and the Kernel"
+  },
+  {
+    "knowledge_point_id": "kp-ch03-processes",
+    "chapter_id": 3,
+    "title_zh": "进程、时间片与上下文切换",
+    "title_en": "Processes, Time Slices, and Context Switches"
+  },
+  {
+    "knowledge_point_id": "kp-ch03-sync",
+    "chapter_id": 3,
+    "title_zh": "临界区、信号量与死锁",
+    "title_en": "Critical Regions, Semaphores, and Deadlock"
+  },
+  {
+    "knowledge_point_id": "kp-ch03-bootstrap",
+    "chapter_id": 3,
+    "title_zh": "引导过程",
+    "title_en": "Bootstrapping"
+  },
+  {
+    "knowledge_point_id": "kp-ch03-files",
+    "chapter_id": 3,
+    "title_zh": "文件与目录管理",
+    "title_en": "File and Directory Management"
+  }
+]
