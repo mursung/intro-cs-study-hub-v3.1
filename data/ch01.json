@@ -1,65 +1,361 @@
 {
   "chapter": {
     "code": "ch01",
-    "title": "计算机系统基础",
+    "title": "数据表示",
     "order_no": 1
   },
   "knowledge_points": [
     {
-      "code": "kp01-01",
-      "title": "数制与编码",
-      "summary": "二进制、十进制等数制之间的转换规则。"
+      "code": "kp-ch01-boolean",
+      "title": "布尔运算"
     },
     {
-      "code": "kp01-02",
-      "title": "计算机系统组成",
-      "summary": "冯·诺依曼体系结构的五大部件及其功能。"
+      "code": "kp-ch01-binary",
+      "title": "二进制与十六进制表示"
     },
     {
-      "code": "kp01-03",
-      "title": "基本数据结构",
-      "summary": "栈、队列等线性结构的特点与基本操作。"
+      "code": "kp-ch01-twos-complement",
+      "title": "补码表示与溢出"
+    },
+    {
+      "code": "kp-ch01-floating-point",
+      "title": "浮点表示"
+    },
+    {
+      "code": "kp-ch01-storage",
+      "title": "主存与海量存储"
+    },
+    {
+      "code": "kp-ch01-error-control",
+      "title": "奇偶校验与纠错码"
+    },
+    {
+      "code": "kp-ch01-compression",
+      "title": "数据压缩"
+    },
+    {
+      "code": "kp-ch01-encoding",
+      "title": "编码系统（ASCII、Unicode、MIDI 等）"
     }
   ],
   "questions": [
     {
-      "ext_id": "ch01-q001",
-      "stem": "二进制数 1101 转换为十进制是多少？",
+      "ext_id": "q-ch01-001",
+      "stem": "Which of the following Boolean operations produces the output 1 for the fewest number of input patterns?",
       "options": [
-        {"label": "A", "text": "11"},
-        {"label": "B", "text": "12"},
-        {"label": "C", "text": "13", "is_correct": true},
-        {"label": "D", "text": "14"}
+        {
+          "label": "A",
+          "text": "AND",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "OR",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "XOR",
+          "is_correct": false
+        }
       ],
-      "explanation": "1101₂ = 1×8 + 1×4 + 0×2 + 1×1 = 13。",
-      "knowledge_point": {"code": "kp01-01"},
-      "source_page": "教材 第 1 章 数制转换"
+      "explanation": "两输入时，AND 只在两个输入都为 1 时输出 1，四种组合里只有一种。OR 有三种，XOR 有两种。所以 AND 产生输出 1 的输入组合最少。",
+      "knowledge_point": {
+        "code": "kp-ch01-boolean"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-boolean"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 1",
+      "review_status": "ok",
+      "sample": true
     },
     {
-      "ext_id": "ch01-q002",
-      "stem": "冯·诺依曼体系结构中，运算器与控制器合称为？",
+      "ext_id": "q-ch01-002",
+      "stem": "Which of the following is the binary representation of 4 5/8?",
       "options": [
-        {"label": "A", "text": "存储器"},
-        {"label": "B", "text": "中央处理器", "is_correct": true},
-        {"label": "C", "text": "输入设备"},
-        {"label": "D", "text": "输出设备"}
+        {
+          "label": "A",
+          "text": "100.11",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "10.011",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "110.101",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "100.101",
+          "is_correct": true
+        }
       ],
-      "explanation": "运算器（ALU）与控制器（CU）合称为中央处理器（CPU）。",
-      "knowledge_point": {"code": "kp01-02"},
-      "source_page": "教材 第 1 章 冯·诺依曼体系"
+      "explanation": "整数 4 的二进制是 100。小数 5/8 = 1/2 + 0/4 + 1/8，对应二进制小数 0.101。合起来就是 100.101。",
+      "knowledge_point": {
+        "code": "kp-ch01-binary"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-binary"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 4",
+      "review_status": "ok",
+      "sample": true
     },
     {
-      "ext_id": "ch01-q003",
-      "stem": "栈（Stack）这种数据结构的典型特点是？",
+      "ext_id": "q-ch01-003",
+      "stem": "In which of the following addition problems (using two's complement notation) does an overflow error occur?",
       "options": [
-        {"label": "A", "text": "后进先出（LIFO）", "is_correct": true},
-        {"label": "B", "text": "先进先出（FIFO）"},
-        {"label": "C", "text": "随机访问"},
-        {"label": "D", "text": "双端进出"}
+        {
+          "label": "A",
+          "text": "0011\n+ 1010",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0100\n+ 0100",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "1100\n+ 1100",
+          "is_correct": false
+        }
       ],
-      "explanation": "栈只允许在栈顶进行插入与删除，遵循后进先出（Last In First Out）。",
-      "knowledge_point": {"code": "kp01-03"},
-      "source_page": "教材 第 1 章 栈与队列"
+      "explanation": "四位补码能表示的范围是 -8 到 7。B 是 4+4=8，结果位模式变成 1000（即 -8），两个正数相加得到负数，发生溢出。A、C 的和仍在表示范围内。",
+      "knowledge_point": {
+        "code": "kp-ch01-twos-complement"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-twos-complement"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 7",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch01-004",
+      "stem": "Which of the following bit patterns (represented in hexadecimal notation) represents a negative number in two's complement notation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7F",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "55",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "A6",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "08",
+          "is_correct": false
+        }
+      ],
+      "explanation": "补码的最高位是符号位，1 表示负数。A6 的二进制是 10100110，最高位为 1，所以是负数。7F、55、08 的最高位都是 0，表示非负数。",
+      "knowledge_point": {
+        "code": "kp-ch01-twos-complement"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-twos-complement"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 9",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch01-005",
+      "stem": "What value is represented by the bit pattern 01011100 when interpreted using floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-1 1/2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1 1/2",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "-3/8",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "3/8",
+          "is_correct": false
+        }
+      ],
+      "explanation": "按教材的 8 位浮点格式：符号位 0 表示正数；阶码 101 是余 4 码，真值为 5-4=1；尾数 1100 表示 0.1100。数值为 0.1100 × 2^1 = 1.100，也就是 1 1/2。",
+      "knowledge_point": {
+        "code": "kp-ch01-floating-point"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-floating-point"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 10",
+      "review_status": "ok",
+      "sample": true
+    },
+    {
+      "ext_id": "q-ch01-006",
+      "stem": "Which of the following data storage systems provides the most efficient random access to individual data items?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Main memory",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Magnetic disk",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Optical CDs and DVDs",
+          "is_correct": false
+        }
+      ],
+      "explanation": "主存按地址直接访问，延迟最低。磁盘需要移动磁头并等待扇区旋转，光盘还受循道和转速限制，随机访问都明显慢于主存。",
+      "knowledge_point": {
+        "code": "kp-ch01-storage"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-storage"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 13",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch01-007",
+      "stem": "Assuming that each of the following bit patterns originally had even parity, which one contains an error?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10110100",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "11000011",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "00011000",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "10001001",
+          "is_correct": true
+        }
+      ],
+      "explanation": "偶校验要求 1 的个数为偶数。A、B、C 中 1 的个数分别是 4、4、2，都是偶数。D（10001001）有三个 1，是奇数，说明该模式已经出错。",
+      "knowledge_point": {
+        "code": "kp-ch01-error-control"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-error-control"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 16",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch01-008",
+      "stem": "How many errors per pattern could be corrected when using an error-correcting code in which any two code patterns differ by a Hamming distance of 8?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "5",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "is_correct": false
+        }
+      ],
+      "explanation": "能纠正的错误位数是 floor((d-1)/2)，其中 d 是任意两个合法码字之间的最小汉明距离。这里 d=8，所以最多纠正 3 位错误。",
+      "knowledge_point": {
+        "code": "kp-ch01-error-control"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-error-control"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 3 页 · 原题 17",
+      "review_status": "ok",
+      "sample": false
+    },
+    {
+      "ext_id": "q-ch01-010",
+      "stem": "Which of the following is a means of encoding music?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "MIDI",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "GIF",
+          "is_correct": false
+        }
+      ],
+      "explanation": "MIDI 用来记录音符、时值、力度等演奏信息，是常见的音乐编码方式。ASCII 面向文本，JPEG 和 GIF 面向图像。",
+      "knowledge_point": {
+        "code": "kp-ch01-encoding"
+      },
+      "knowledge_point_ids": [
+        "kp-ch01-encoding"
+      ],
+      "source_file": "brookshear-test-bank.pdf",
+      "source_page": "brookshear-test-bank.pdf · PDF 第 3 页 · 原题 21",
+      "review_status": "ok",
+      "sample": false
     }
   ]
 }

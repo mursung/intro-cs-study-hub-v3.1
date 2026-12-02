@@ -1,0 +1,268 @@
+[
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-001",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-boolean"
+    ],
+    "stem": "Which of the following Boolean operations produces the output 1 for the fewest number of input patterns?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "AND"
+      },
+      {
+        "option_id": "B",
+        "text": "OR"
+      },
+      {
+        "option_id": "C",
+        "text": "XOR"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "两输入时，AND 只在两个输入都为 1 时输出 1，四种组合里只有一种。OR 有三种，XOR 有两种。所以 AND 产生输出 1 的输入组合最少。",
+    "source_page": 1,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-002",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-binary"
+    ],
+    "stem": "Which of the following is the binary representation of 4 5/8?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "100.11"
+      },
+      {
+        "option_id": "B",
+        "text": "10.011"
+      },
+      {
+        "option_id": "C",
+        "text": "110.101"
+      },
+      {
+        "option_id": "D",
+        "text": "100.101"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "整数 4 的二进制是 100。小数 5/8 = 1/2 + 0/4 + 1/8，对应二进制小数 0.101。合起来就是 100.101。",
+    "source_page": 1,
+    "source_question_number": 4
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-005",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-floating-point"
+    ],
+    "stem": "What value is represented by the bit pattern 01011100 when interpreted using floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "-1 1/2"
+      },
+      {
+        "option_id": "B",
+        "text": "1 1/2"
+      },
+      {
+        "option_id": "C",
+        "text": "-3/8"
+      },
+      {
+        "option_id": "D",
+        "text": "3/8"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "按教材的 8 位浮点格式：符号位 0 表示正数；阶码 101 是余 4 码，真值为 5-4=1；尾数 1100 表示 0.1100。数值为 0.1100 × 2^1 = 1.100，也就是 1 1/2。",
+    "source_page": 2,
+    "source_question_number": 10
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-001",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-cpu"
+    ],
+    "stem": "Which of the following is not contained in a CPU?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Instruction register"
+      },
+      {
+        "option_id": "B",
+        "text": "Program counter"
+      },
+      {
+        "option_id": "C",
+        "text": "General-purpose register"
+      },
+      {
+        "option_id": "D",
+        "text": "Memory cell"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "指令寄存器、程序计数器和通用寄存器都在 CPU 内部。内存单元属于主存，不在 CPU 中。",
+    "source_page": 11,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-002",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-data-transfer",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) changes the contents of a memory cell?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "10AB"
+      },
+      {
+        "option_id": "B",
+        "text": "20AB"
+      },
+      {
+        "option_id": "C",
+        "text": "30AB"
+      },
+      {
+        "option_id": "D",
+        "text": "40AB"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "30AB 的操作码是 3，表示 STORE，会把寄存器 0 的内容写入地址 AB 的内存单元。1xxx 和 2xxx 是把内存或立即数装入寄存器，4xxx 是寄存器之间传送，都不会改写内存。",
+    "source_page": 11,
+    "source_question_number": 2
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-006",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-architecture"
+    ],
+    "stem": "Which of the following is not a form of parallel processing?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "SISD"
+      },
+      {
+        "option_id": "B",
+        "text": "MIMD"
+      },
+      {
+        "option_id": "C",
+        "text": "SIMD"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "SISD 是单指令单数据，属于传统的串行处理。SIMD 和 MIMD 才是并行处理的常见分类。",
+    "source_page": 12,
+    "source_question_number": 8
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch03-001",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-files",
+      "kp-ch03-components"
+    ],
+    "stem": "Which of the following components of an operating system maintains the directory system?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Device drivers"
+      },
+      {
+        "option_id": "B",
+        "text": "File manager"
+      },
+      {
+        "option_id": "C",
+        "text": "Memory manager"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "目录系统记录文件的名称、位置等信息，由文件管理器（file manager）维护。设备驱动负责具体外设，内存管理器负责主存分配。",
+    "source_page": 22,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch03-003",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-processes"
+    ],
+    "stem": "Multitasking in a computer with only one CPU is accomplished by a technique called",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Bootstrapping"
+      },
+      {
+        "option_id": "B",
+        "text": "Batch processing"
+      },
+      {
+        "option_id": "C",
+        "text": "Multiprogramming"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "只有一颗 CPU 时，操作系统用多道程序设计（multiprogramming）在进程之间快速切换，造成“同时运行”的假象，这就是多任务的实现方式。引导和批处理并不是实现多任务的技术。",
+    "source_page": 22,
+    "source_question_number": 4
+  }
+]

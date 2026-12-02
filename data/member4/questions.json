@@ -1,0 +1,1012 @@
+[
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-001",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-boolean"
+    ],
+    "stem": "Which of the following Boolean operations produces the output 1 for the fewest number of input patterns?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "AND"
+      },
+      {
+        "option_id": "B",
+        "text": "OR"
+      },
+      {
+        "option_id": "C",
+        "text": "XOR"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "两输入时，AND 只在两个输入都为 1 时输出 1，四种组合里只有一种。OR 有三种，XOR 有两种。所以 AND 产生输出 1 的输入组合最少。",
+    "source_page": 1,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-002",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-binary"
+    ],
+    "stem": "Which of the following is the binary representation of 4 5/8?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "100.11"
+      },
+      {
+        "option_id": "B",
+        "text": "10.011"
+      },
+      {
+        "option_id": "C",
+        "text": "110.101"
+      },
+      {
+        "option_id": "D",
+        "text": "100.101"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "整数 4 的二进制是 100。小数 5/8 = 1/2 + 0/4 + 1/8，对应二进制小数 0.101。合起来就是 100.101。",
+    "source_page": 1,
+    "source_question_number": 4
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-003",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-twos-complement"
+    ],
+    "stem": "In which of the following addition problems (using two's complement notation) does an overflow error occur?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "0011\n+ 1010"
+      },
+      {
+        "option_id": "B",
+        "text": "0100\n+ 0100"
+      },
+      {
+        "option_id": "C",
+        "text": "1100\n+ 1100"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "四位补码能表示的范围是 -8 到 7。B 是 4+4=8，结果位模式变成 1000（即 -8），两个正数相加得到负数，发生溢出。A、C 的和仍在表示范围内。",
+    "source_page": 1,
+    "source_question_number": 7
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-004",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-twos-complement"
+    ],
+    "stem": "Which of the following bit patterns (represented in hexadecimal notation) represents a negative number in two's complement notation?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "7F"
+      },
+      {
+        "option_id": "B",
+        "text": "55"
+      },
+      {
+        "option_id": "C",
+        "text": "A6"
+      },
+      {
+        "option_id": "D",
+        "text": "08"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "补码的最高位是符号位，1 表示负数。A6 的二进制是 10100110，最高位为 1，所以是负数。7F、55、08 的最高位都是 0，表示非负数。",
+    "source_page": 2,
+    "source_question_number": 9
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch01-005",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-floating-point"
+    ],
+    "stem": "What value is represented by the bit pattern 01011100 when interpreted using floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "-1 1/2"
+      },
+      {
+        "option_id": "B",
+        "text": "1 1/2"
+      },
+      {
+        "option_id": "C",
+        "text": "-3/8"
+      },
+      {
+        "option_id": "D",
+        "text": "3/8"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "按教材的 8 位浮点格式：符号位 0 表示正数；阶码 101 是余 4 码，真值为 5-4=1；尾数 1100 表示 0.1100。数值为 0.1100 × 2^1 = 1.100，也就是 1 1/2。",
+    "source_page": 2,
+    "source_question_number": 10
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-006",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-storage"
+    ],
+    "stem": "Which of the following data storage systems provides the most efficient random access to individual data items?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Main memory"
+      },
+      {
+        "option_id": "B",
+        "text": "Magnetic disk"
+      },
+      {
+        "option_id": "C",
+        "text": "Optical CDs and DVDs"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "主存按地址直接访问，延迟最低。磁盘需要移动磁头并等待扇区旋转，光盘还受循道和转速限制，随机访问都明显慢于主存。",
+    "source_page": 2,
+    "source_question_number": 13
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-007",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-error-control"
+    ],
+    "stem": "Assuming that each of the following bit patterns originally had even parity, which one contains an error?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "10110100"
+      },
+      {
+        "option_id": "B",
+        "text": "11000011"
+      },
+      {
+        "option_id": "C",
+        "text": "00011000"
+      },
+      {
+        "option_id": "D",
+        "text": "10001001"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "偶校验要求 1 的个数为偶数。A、B、C 中 1 的个数分别是 4、4、2，都是偶数。D（10001001）有三个 1，是奇数，说明该模式已经出错。",
+    "source_page": 2,
+    "source_question_number": 16
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-008",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-error-control"
+    ],
+    "stem": "How many errors per pattern could be corrected when using an error-correcting code in which any two code patterns differ by a Hamming distance of 8?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "3"
+      },
+      {
+        "option_id": "B",
+        "text": "4"
+      },
+      {
+        "option_id": "C",
+        "text": "5"
+      },
+      {
+        "option_id": "D",
+        "text": "6"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "能纠正的错误位数是 floor((d-1)/2)，其中 d 是任意两个合法码字之间的最小汉明距离。这里 d=8，所以最多纠正 3 位错误。",
+    "source_page": 3,
+    "source_question_number": 17
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-009",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-compression"
+    ],
+    "stem": "Which of the following is a possible LZW compression of the message \"xyz xyz xyz\"?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "1234"
+      },
+      {
+        "option_id": "B",
+        "text": "1234545"
+      },
+      {
+        "option_id": "C",
+        "text": "232"
+      },
+      {
+        "option_id": "D",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "把 x、y、z、空格分别记为 1、2、3、4 之后，词典里会出现 “xyz” 这样的组合，可用新码 5 表示。于是 “xyz xyz xyz” 可以压成 1234545（即 1 2 3 4 5 4 5）。",
+    "source_page": 3,
+    "source_question_number": 18
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch01-010",
+    "chapter_id": 1,
+    "knowledge_point_ids": [
+      "kp-ch01-encoding"
+    ],
+    "stem": "Which of the following is a means of encoding music?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "ASCII"
+      },
+      {
+        "option_id": "B",
+        "text": "MIDI"
+      },
+      {
+        "option_id": "C",
+        "text": "JPEG"
+      },
+      {
+        "option_id": "D",
+        "text": "GIF"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "MIDI 用来记录音符、时值、力度等演奏信息，是常见的音乐编码方式。ASCII 面向文本，JPEG 和 GIF 面向图像。",
+    "source_page": 3,
+    "source_question_number": 21
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-001",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-cpu"
+    ],
+    "stem": "Which of the following is not contained in a CPU?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Instruction register"
+      },
+      {
+        "option_id": "B",
+        "text": "Program counter"
+      },
+      {
+        "option_id": "C",
+        "text": "General-purpose register"
+      },
+      {
+        "option_id": "D",
+        "text": "Memory cell"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "指令寄存器、程序计数器和通用寄存器都在 CPU 内部。内存单元属于主存，不在 CPU 中。",
+    "source_page": 11,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-002",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-data-transfer",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) changes the contents of a memory cell?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "10AB"
+      },
+      {
+        "option_id": "B",
+        "text": "20AB"
+      },
+      {
+        "option_id": "C",
+        "text": "30AB"
+      },
+      {
+        "option_id": "D",
+        "text": "40AB"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "30AB 的操作码是 3，表示 STORE，会把寄存器 0 的内容写入地址 AB 的内存单元。1xxx 和 2xxx 是把内存或立即数装入寄存器，4xxx 是寄存器之间传送，都不会改写内存。",
+    "source_page": 11,
+    "source_question_number": 2
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-003",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-data-transfer",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) places 00000000 in register A?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "1A00"
+      },
+      {
+        "option_id": "B",
+        "text": "2A00"
+      },
+      {
+        "option_id": "C",
+        "text": "3A00"
+      },
+      {
+        "option_id": "D",
+        "text": "200A"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "2A00 的操作码是 2，表示把立即数 00 装入寄存器 A，所以寄存器 A 变成 00000000。1A00 装入的是内存 00 号单元的内容，不一定是 0；3A00 是写内存；200A 写入的是寄存器 0。",
+    "source_page": 11,
+    "source_question_number": 3
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-004",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) will not change the contents of register 5?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "1508"
+      },
+      {
+        "option_id": "B",
+        "text": "2508"
+      },
+      {
+        "option_id": "C",
+        "text": "A503"
+      },
+      {
+        "option_id": "D",
+        "text": "A508"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "A508 表示把寄存器 5 循环右移 8 次。寄存器是 8 位，右移整整 8 位后位模式回到原样，所以内容不变。前三条都会改写寄存器 5。",
+    "source_page": 11,
+    "source_question_number": 5
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-005",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions (as described in the language description table) is equivalent to requesting that register A be rotated to the left by three bits?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "AA05"
+      },
+      {
+        "option_id": "B",
+        "text": "AA03"
+      },
+      {
+        "option_id": "C",
+        "text": "AA08"
+      },
+      {
+        "option_id": "D",
+        "text": "AA01"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "教材里的旋转指令只提供循环右移。8 位寄存器循环左移 3 位，等价于循环右移 5 位，对应指令 AA05。",
+    "source_page": 11,
+    "source_question_number": 6
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch02-006",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-architecture"
+    ],
+    "stem": "Which of the following is not a form of parallel processing?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "SISD"
+      },
+      {
+        "option_id": "B",
+        "text": "MIMD"
+      },
+      {
+        "option_id": "C",
+        "text": "SIMD"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "SISD 是单指令单数据，属于传统的串行处理。SIMD 和 MIMD 才是并行处理的常见分类。",
+    "source_page": 12,
+    "source_question_number": 8
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-007",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-architecture"
+    ],
+    "stem": "The bus in a computer is an example of which form of communication?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Serial"
+      },
+      {
+        "option_id": "B",
+        "text": "Parallel"
+      },
+      {
+        "option_id": "C",
+        "text": "Neither A nor B"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "教材中的计算机总线在同一时刻用多条线路并行传送一个字的各位，因此属于并行通信。",
+    "source_page": 12,
+    "source_question_number": 10
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-008",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-machine-lang",
+      "kp-ch02-control-flow"
+    ],
+    "stem": "Which of the following instructions does not fall in the category of arithmetic/logic instructions?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "ROTATE"
+      },
+      {
+        "option_id": "B",
+        "text": "ADD"
+      },
+      {
+        "option_id": "C",
+        "text": "OR"
+      },
+      {
+        "option_id": "D",
+        "text": "JUMP"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "ROTATE、ADD、OR 都属于算术或逻辑运算。JUMP 用来改变程序执行顺序，是控制类指令，不是算术/逻辑指令。",
+    "source_page": 12,
+    "source_question_number": 11
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-009",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-cpu"
+    ],
+    "stem": "Which of the following is not an activity performed entirely within a CPU?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Fetch instructions"
+      },
+      {
+        "option_id": "B",
+        "text": "Perform Boolean operations"
+      },
+      {
+        "option_id": "C",
+        "text": "Perform arithmetic operations"
+      },
+      {
+        "option_id": "D",
+        "text": "Move data between registers"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "做布尔运算、算术运算，以及在寄存器之间搬数据，都可以在 CPU 内部完成。取指令需要访问主存，不能完全在 CPU 内部完成。",
+    "source_page": 12,
+    "source_question_number": 14
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch02-010",
+    "chapter_id": 2,
+    "knowledge_point_ids": [
+      "kp-ch02-alu-ops",
+      "kp-ch02-machine-lang"
+    ],
+    "stem": "Which of the following instructions will not produce the same result as the other two? (Refer to the language description table.)",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "A502"
+      },
+      {
+        "option_id": "B",
+        "text": "A506"
+      },
+      {
+        "option_id": "C",
+        "text": "A50A"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "这三条都是对寄存器 5 做循环右移。A502 右移 2 次；A50A 右移 10 次，10 除以 8 余 2，和右移 2 次相同。A506 右移 6 次，结果不同。",
+    "source_page": 13,
+    "source_question_number": 17
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch03-001",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-files",
+      "kp-ch03-components"
+    ],
+    "stem": "Which of the following components of an operating system maintains the directory system?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Device drivers"
+      },
+      {
+        "option_id": "B",
+        "text": "File manager"
+      },
+      {
+        "option_id": "C",
+        "text": "Memory manager"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "目录系统记录文件的名称、位置等信息，由文件管理器（file manager）维护。设备驱动负责具体外设，内存管理器负责主存分配。",
+    "source_page": 22,
+    "source_question_number": 1
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-002",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-components"
+    ],
+    "stem": "Which of the following components of an operating system is not part of the kernel?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Shell"
+      },
+      {
+        "option_id": "B",
+        "text": "File manager"
+      },
+      {
+        "option_id": "C",
+        "text": "Scheduler"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "内核通常包含文件管理器、调度器等核心程序。Shell 负责和用户交互，是内核之外的接口，不属于内核。",
+    "source_page": 22,
+    "source_question_number": 3
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": true,
+    "question_id": "q-ch03-003",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-processes"
+    ],
+    "stem": "Multitasking in a computer with only one CPU is accomplished by a technique called",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Bootstrapping"
+      },
+      {
+        "option_id": "B",
+        "text": "Batch processing"
+      },
+      {
+        "option_id": "C",
+        "text": "Multiprogramming"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "只有一颗 CPU 时，操作系统用多道程序设计（multiprogramming）在进程之间快速切换，造成“同时运行”的假象，这就是多任务的实现方式。引导和批处理并不是实现多任务的技术。",
+    "source_page": 22,
+    "source_question_number": 4
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-004",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-bootstrap"
+    ],
+    "stem": "Execution of an operating system is initiated by a program called the",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Window manager"
+      },
+      {
+        "option_id": "B",
+        "text": "Scheduler"
+      },
+      {
+        "option_id": "C",
+        "text": "Bootstrap"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "计算机加电后先运行固化在 ROM 中的引导程序（bootstrap），由它把操作系统装入主存并交出控制权。窗口管理器和调度器是系统启动之后才工作的部分。",
+    "source_page": 22,
+    "source_question_number": 5
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-005",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-sync"
+    ],
+    "stem": "A section of a program that should be executed by at most one process at a time is called a",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Utility"
+      },
+      {
+        "option_id": "B",
+        "text": "Critical region"
+      },
+      {
+        "option_id": "C",
+        "text": "Privileged instruction"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "临界区（critical region）是同一时刻最多只允许一个进程执行的程序片段，用来保护共享资源。实用程序和特权指令不是这个含义。",
+    "source_page": 22,
+    "source_question_number": 7
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-006",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-processes"
+    ],
+    "stem": "Which of the following items of information would not be contained in an operating system's process table?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "The location of the memory area assigned to the process"
+      },
+      {
+        "option_id": "B",
+        "text": "The priority of each process"
+      },
+      {
+        "option_id": "C",
+        "text": "Whether the process is ready or waiting"
+      },
+      {
+        "option_id": "D",
+        "text": "The machine language instructions being executed by the process"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "进程表记录进程的内存位置、优先级、就绪或等待等调度信息，并不存放该进程正在执行的机器指令本身。指令在进程自己的内存空间里。",
+    "source_page": 23,
+    "source_question_number": 9
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-007",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-sync"
+    ],
+    "stem": "Which of the following is a technique for controlling access to a critical region?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Spooling"
+      },
+      {
+        "option_id": "B",
+        "text": "Time sharing"
+      },
+      {
+        "option_id": "C",
+        "text": "Semaphore"
+      },
+      {
+        "option_id": "D",
+        "text": "Booting"
+      }
+    ],
+    "correct_option_id": "C",
+    "explanation": "信号量（semaphore）是控制进程进入临界区的经典手段。假脱机、分时和引导都不承担这种互斥控制功能。",
+    "source_page": 23,
+    "source_question_number": 11
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-008",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-processes"
+    ],
+    "stem": "Which of the following is not involved in a context switch?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Interrupt"
+      },
+      {
+        "option_id": "B",
+        "text": "Process table"
+      },
+      {
+        "option_id": "C",
+        "text": "Dispatcher"
+      },
+      {
+        "option_id": "D",
+        "text": "Shell"
+      }
+    ],
+    "correct_option_id": "D",
+    "explanation": "上下文切换通常由中断触发，分派器借助进程表保存和恢复现场。Shell 只负责和用户交互，不参与这次切换。",
+    "source_page": 23,
+    "source_question_number": 12
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-009",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-components"
+    ],
+    "stem": "Which of the following is a task that is not performed by the kernel of an operating system?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Communicate with the user"
+      },
+      {
+        "option_id": "B",
+        "text": "Schedule processes"
+      },
+      {
+        "option_id": "C",
+        "text": "Allocate resources"
+      },
+      {
+        "option_id": "D",
+        "text": "Avoid deadlock"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "进程调度、资源分配和避免死锁都是内核的职责。和用户对话由 Shell 完成，Shell 不属于内核。",
+    "source_page": 23,
+    "source_question_number": 15
+  },
+  {
+    "source_file": "brookshear-test-bank.pdf",
+    "type": "single_choice",
+    "review_status": "ok",
+    "review_notes": "",
+    "sample": false,
+    "question_id": "q-ch03-010",
+    "chapter_id": 3,
+    "knowledge_point_ids": [
+      "kp-ch03-processes",
+      "kp-ch03-components"
+    ],
+    "stem": "Which of the following components of an operating system is executed as the result of an interrupt signal?",
+    "options": [
+      {
+        "option_id": "A",
+        "text": "Dispatcher"
+      },
+      {
+        "option_id": "B",
+        "text": "Memory manager"
+      },
+      {
+        "option_id": "C",
+        "text": "File manager"
+      }
+    ],
+    "correct_option_id": "A",
+    "explanation": "时间片结束等中断到来后，需要由分派器（dispatcher）选择下一个进程并完成切换。内存管理器和文件管理器不负责响应这类调度中断。",
+    "source_page": 24,
+    "source_question_number": 17
+  }
+]
