@@ -78,8 +78,15 @@ def validate(data):
                 )
             seen_ext_ids[ext_id] = fp
 
+            kind = q.get("qtype", "single")
+            if kind not in {"single", "matching", "short_answer", "essay"}:
+                errors.append(f"{fname}: {ext_id} 未知题型: {kind}")
+            if not isinstance(q.get("stem"), str) or not q["stem"].strip():
+                errors.append(f"{fname}: {ext_id} 题干为空")
+            if kind in {"short_answer", "essay"} and not q.get("reference_answer"):
+                errors.append(f"{fname}: {ext_id} 缺少参考答案")
             opts = q.get("options", []) or []
-            if len(opts) < 2:
+            if kind in {"single", "matching"} and len(opts) < 2:
                 errors.append(f"{fname}: {ext_id} 选项少于 2 个（实际 {len(opts)}）")
                 continue
 
@@ -95,8 +102,15 @@ def validate(data):
                     correct_count += 1
             if len(labels) != len(set(labels)):
                 errors.append(f"{fname}: {ext_id} 选项 label 重复: {labels}")
-            if correct_count != 1:
+            if kind in {"single", "matching"} and correct_count != 1:
                 errors.append(f"{fname}: {ext_id} 正确答案数量应为 1，实际 {correct_count}")
+            if kind in {"short_answer", "essay"} and opts:
+                errors.append(f"{fname}: {ext_id} 自评题不应带选择选项")
+            for asset in q.get("prompt_images", []) + q.get("answer_images", []) + q.get("context_images", []):
+                if not isinstance(asset, str) or not asset.startswith("bank/") or ".." in asset or "\\" in asset:
+                    errors.append(f"{fname}: {ext_id} 图片路径不合法")
+                elif not (ROOT / "static" / asset).is_file():
+                    errors.append(f"{fname}: {ext_id} 图片缺失: {asset}")
 
             kp_ref = q.get("knowledge_point")
             if kp_ref and isinstance(kp_ref, dict) and kp_ref.get("code"):
@@ -172,7 +186,7 @@ def import_file(conn, fp, doc, pre_existing_ext_ids, global_kp_map):
 
         # 先删后插，避免改题后残留脏选项
         conn.execute("DELETE FROM options WHERE question_id=?", (question_id,))
-        for oi, opt in enumerate(q["options"]):
+        for oi, opt in enumerate(q.get("options", [])):
             label = str(opt["label"]).strip().upper()
             conn.execute(
                 "INSERT INTO options(question_id, label, text, is_correct, order_no) "
@@ -185,6 +199,21 @@ def import_file(conn, fp, doc, pre_existing_ext_ids, global_kp_map):
                     oi,
                 ),
             )
+        metadata_keys = ("knowledge_ids", "source_file", "source_pdf_page", "source_question_number",
+                         "review_status", "review_notes", "grading_mode", "prompt_images",
+                         "answer_images", "context_images", "show_original", "type", "chapter_code")
+        metadata = {key: q[key] for key in metadata_keys if key in q}
+        conn.execute(
+            "INSERT INTO question_details(question_id, reference_answer, metadata_json) VALUES(?,?,?) "
+            "ON CONFLICT(question_id) DO UPDATE SET reference_answer=excluded.reference_answer, "
+            "metadata_json=excluded.metadata_json",
+            (question_id, q.get("reference_answer", ""), json.dumps(metadata, ensure_ascii=False)),
+        )
+        conn.execute("DELETE FROM question_knowledge_points WHERE question_id=?", (question_id,))
+        for code in q.get("knowledge_point_ids", [kp_ref.get("code")]):
+            if code in global_kp_map:
+                conn.execute("INSERT OR IGNORE INTO question_knowledge_points VALUES(?,?)",
+                             (question_id, global_kp_map[code]))
         if is_update:
             updated += 1
         else:

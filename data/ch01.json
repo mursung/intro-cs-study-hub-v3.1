@@ -1,7 +1,7 @@
 {
   "chapter": {
     "code": "ch01",
-    "title": "数据表示",
+    "title": "数据表示与存储",
     "order_no": 1
   },
   "knowledge_points": [
@@ -40,7 +40,11 @@
   ],
   "questions": [
     {
-      "ext_id": "q-ch01-001",
+      "question_id": "q-ch01-001",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following Boolean operations produces the output 1 for the fewest number of input patterns?",
       "options": [
         {
@@ -59,20 +63,138 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "两输入时，AND 只在两个输入都为 1 时输出 1，四种组合里只有一种。OR 有三种，XOR 有两种。所以 AND 产生输出 1 的输入组合最少。",
-      "knowledge_point": {
-        "code": "kp-ch01-boolean"
-      },
       "knowledge_point_ids": [
         "kp-ch01-boolean"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 1",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [
+        "ch01-k02"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch01-001",
+      "order_no": 0,
+      "source_pdf_page": 1,
+      "knowledge_point": {
+        "code": "kp-ch01-boolean"
+      }
     },
     {
-      "ext_id": "q-ch01-002",
+      "question_id": "q-ch01-single-002",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following best describes the NOR operation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An XOR followed by a NOT",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "An OR followed by a NOT",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "A NOT followed by a NOT",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "An AND followed by a NOT",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "原题最后一项误印为 C，本界面按位置标为 D；参考答案 B 不变。",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-002",
+      "order_no": 1,
+      "source_pdf_page": 1
+    },
+    {
+      "question_id": "q-ch01-single-003",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following bit patterns cannot be expressed in hexadecimal notation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11111111",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1001",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "110011",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "100000000001",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "needs_review",
+      "review_notes": "原答案 C 有误：任意有限位模式均可用十六进制表示，不足四位可补前导零。本题仅作辨析，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-003",
+      "order_no": 2,
+      "source_pdf_page": 1
+    },
+    {
+      "question_id": "q-ch01-002",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is the binary representation of 4 5/8?",
       "options": [
         {
@@ -96,20 +218,138 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "整数 4 的二进制是 100。小数 5/8 = 1/2 + 0/4 + 1/8，对应二进制小数 0.101。合起来就是 100.101。",
-      "knowledge_point": {
-        "code": "kp-ch01-binary"
-      },
       "knowledge_point_ids": [
         "kp-ch01-binary"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 4",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch01-002",
+      "order_no": 3,
+      "source_pdf_page": 1,
+      "knowledge_point": {
+        "code": "kp-ch01-binary"
+      }
     },
     {
-      "ext_id": "q-ch01-003",
+      "question_id": "q-ch01-single-005",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following bit patterns represents the value 5 in two’s complement notation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "00011010",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "11111011",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "00000101",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "11111011",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-005",
+      "order_no": 4,
+      "source_pdf_page": 1
+    },
+    {
+      "question_id": "q-ch01-single-006",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following bit patterns represents the value -5 in two’s complement notation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "00011010",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "11111011",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "00000101",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "11111011",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "needs_review",
+      "review_notes": "原题 B、D 的位模式相同，均表示 −5；原答案只列 D。本题仅作辨析，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-006",
+      "order_no": 5,
+      "source_pdf_page": 1
+    },
+    {
+      "question_id": "q-ch01-003",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "In which of the following addition problems (using two's complement notation) does an overflow error occur?",
       "options": [
         {
@@ -128,20 +368,90 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "四位补码能表示的范围是 -8 到 7。B 是 4+4=8，结果位模式变成 1000（即 -8），两个正数相加得到负数，发生溢出。A、C 的和仍在表示范围内。",
-      "knowledge_point": {
-        "code": "kp-ch01-twos-complement"
-      },
       "knowledge_point_ids": [
         "kp-ch01-twos-complement"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 1 页 · 原题 7",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch01-003-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch01-003",
+      "order_no": 6,
+      "source_pdf_page": 1,
+      "knowledge_point": {
+        "code": "kp-ch01-twos-complement"
+      }
     },
     {
-      "ext_id": "q-ch01-004",
+      "question_id": "q-ch01-single-008",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following representations in two’s complement notation represents the largest value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "00000010",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "11111111",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "00000001",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "11111110",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 1 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-008",
+      "order_no": 7,
+      "source_pdf_page": 1
+    },
+    {
+      "question_id": "q-ch01-004",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following bit patterns (represented in hexadecimal notation) represents a negative number in two's complement notation?",
       "options": [
         {
@@ -165,20 +475,38 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
       "explanation": "补码的最高位是符号位，1 表示负数。A6 的二进制是 10100110，最高位为 1，所以是负数。7F、55、08 的最高位都是 0，表示非负数。",
-      "knowledge_point": {
-        "code": "kp-ch01-twos-complement"
-      },
       "knowledge_point_ids": [
         "kp-ch01-twos-complement"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 9",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-004",
+      "order_no": 8,
+      "source_pdf_page": 2,
+      "knowledge_point": {
+        "code": "kp-ch01-twos-complement"
+      }
     },
     {
-      "ext_id": "q-ch01-005",
+      "question_id": "q-ch01-005",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "What value is represented by the bit pattern 01011100 when interpreted using floating-point format in which the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last four bits represent the mantissa?",
       "options": [
         {
@@ -202,20 +530,138 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "按教材的 8 位浮点格式：符号位 0 表示正数；阶码 101 是余 4 码，真值为 5-4=1；尾数 1100 表示 0.1100。数值为 0.1100 × 2^1 = 1.100，也就是 1 1/2。",
-      "knowledge_point": {
-        "code": "kp-ch01-floating-point"
-      },
       "knowledge_point_ids": [
         "kp-ch01-floating-point"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 10",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch01-005",
+      "order_no": 9,
+      "source_pdf_page": 2,
+      "knowledge_point": {
+        "code": "kp-ch01-floating-point"
+      }
     },
     {
-      "ext_id": "q-ch01-006",
+      "question_id": "q-ch01-single-011",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following values cannot be stored accurately using a floating-point format in which the most\nsignificant bit is the sign bit, the next three bits represent the exponent field in excess notation, and the last\nfour bits represent the mantissa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 1/2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "3/16",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "7",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "6 1/4",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-011",
+      "order_no": 10,
+      "source_pdf_page": 2
+    },
+    {
+      "question_id": "q-ch01-single-121",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following bit-patterns represents the smallest value using the floating-point format in\nwhich the most significant bit is the sign bit, the next three bits represent the exponent field in excess notation,\nand the last four bits represent the mantissa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "01001000",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "01011000",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "00101000",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "01111000",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 121",
+      "source_question_number": 121,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-121",
+      "order_no": 11,
+      "source_pdf_page": 2
+    },
+    {
+      "question_id": "q-ch01-006",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following data storage systems provides the most efficient random access to individual data items?",
       "options": [
         {
@@ -234,20 +680,133 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "主存按地址直接访问，延迟最低。磁盘需要移动磁头并等待扇区旋转，光盘还受循道和转速限制，随机访问都明显慢于主存。",
-      "knowledge_point": {
-        "code": "kp-ch01-storage"
-      },
       "knowledge_point_ids": [
         "kp-ch01-storage"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 13",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-006",
+      "order_no": 12,
+      "source_pdf_page": 2,
+      "knowledge_point": {
+        "code": "kp-ch01-storage"
+      }
     },
     {
-      "ext_id": "q-ch01-007",
+      "question_id": "q-ch01-single-014",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following storage systems is best suited for storing and retrieving long strings of data that\nare processed in their sequential order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Main memory",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Magnetic disk",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Optical CDs and DVDs",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-014",
+      "order_no": 13,
+      "source_pdf_page": 2
+    },
+    {
+      "question_id": "q-ch01-single-015",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following mass storage system does not require physical motion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnetic tape",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Magnetic disk",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "DVDs",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Flash drives",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-015",
+      "order_no": 14,
+      "source_pdf_page": 2
+    },
+    {
+      "question_id": "q-ch01-007",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Assuming that each of the following bit patterns originally had even parity, which one contains an error?",
       "options": [
         {
@@ -271,20 +830,38 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "偶校验要求 1 的个数为偶数。A、B、C 中 1 的个数分别是 4、4、2，都是偶数。D（10001001）有三个 1，是奇数，说明该模式已经出错。",
-      "knowledge_point": {
-        "code": "kp-ch01-error-control"
-      },
       "knowledge_point_ids": [
         "kp-ch01-error-control"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 2 页 · 原题 16",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 2 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-007",
+      "order_no": 15,
+      "source_pdf_page": 2,
+      "knowledge_point": {
+        "code": "kp-ch01-error-control"
+      }
     },
     {
-      "ext_id": "q-ch01-008",
+      "question_id": "q-ch01-008",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "How many errors per pattern could be corrected when using an error-correcting code in which any two code patterns differ by a Hamming distance of 8?",
       "options": [
         {
@@ -308,20 +885,195 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "能纠正的错误位数是 floor((d-1)/2)，其中 d 是任意两个合法码字之间的最小汉明距离。这里 d=8，所以最多纠正 3 位错误。",
-      "knowledge_point": {
-        "code": "kp-ch01-error-control"
-      },
       "knowledge_point_ids": [
         "kp-ch01-error-control"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 3 页 · 原题 17",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-008",
+      "order_no": 16,
+      "source_pdf_page": 3,
+      "knowledge_point": {
+        "code": "kp-ch01-error-control"
+      }
     },
     {
-      "ext_id": "q-ch01-010",
+      "question_id": "q-ch01-009",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a possible LZW compression of the message “xyz xyz xyz”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1234",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1234545",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "232",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "12",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [
+        "kp-ch01-compression"
+      ],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "needs_review",
+      "review_notes": "原题未给出 LZW 初始词典和编码约定，原参考答案为 B。保留原题供核对，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-009",
+      "order_no": 17,
+      "source_pdf_page": 3,
+      "knowledge_point": {
+        "code": "kp-ch01-compression"
+      }
+    },
+    {
+      "question_id": "q-ch01-single-019",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "How many different symbols can be encoded using Unicode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "256",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "4,096",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "65,536",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "1,046,476",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "needs_review",
+      "review_notes": "原参考答案 C 使用旧教材固定 16 位的简化 Unicode 模型；现代 Unicode 不等同于固定 16 位。按旧教材辨析，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-019",
+      "order_no": 18,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-single-020",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following systems is least efficient when encoding numeric values?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Excess notation",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ASCII",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Floating-point notation",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04",
+        "ch01-k05",
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-single-020",
+      "order_no": 19,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-010",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is a means of encoding music?",
       "options": [
         {
@@ -345,17 +1097,4137 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "MIDI 用来记录音符、时值、力度等演奏信息，是常见的音乐编码方式。ASCII 面向文本，JPEG 和 GIF 面向图像。",
-      "knowledge_point": {
-        "code": "kp-ch01-encoding"
-      },
       "knowledge_point_ids": [
         "kp-ch01-encoding"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 3 页 · 原题 21",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-010",
+      "order_no": 20,
+      "source_pdf_page": 3,
+      "knowledge_point": {
+        "code": "kp-ch01-encoding"
+      }
+    },
+    {
+      "question_id": "q-ch01-short_answer-001",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A computer’s main memory consists of numerous memory cells, each of which contains ________ bits.\nEach memory cell is identified by a numeric value called the cell’s _________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "eight, address",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-short_answer-002",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Represent the bit pattern 1011010010011111 in hexadecimal notation.\n_________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "B49F",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-short_answer-003",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A7DF is the hexadecimal representation for what bit pattern?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1010 0111 1101 1111",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-short_answer-004",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "How many different bit patterns can be formed if each must consist of exactly 6 bits?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "64",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 3 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 3
+    },
+    {
+      "question_id": "q-ch01-short_answer-005",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Translate each of the following binary representations into its equivalent base ten representation.\nA. 1100 __________\nB. 10.011 __________\nC. 0.01 __________\nD. 10001 __________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 12 B. 2 3/8 C. 1/4 D. 17",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-006",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Rewrite each of the following values (represented in base ten notation) in binary notation.\nA. 7 __________\nB. 23 __________\nC. 2 1/4 __________\nD. 5/8 __________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 111 B. 10111 C. 10.01 D. 0.101",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-007",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If the patterns 101.11 and 1.011 represent values in binary notation, what is the binary representation of\ntheir sum?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "111.001",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-008",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Using a two’s complement notation system in which each value is represented by a pattern of six bits,\nrepresent the value 3.\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "000011",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-009",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Using a two’s complement notation system in which each value is represented by a pattern of six bits,\nrepresent the value -3.\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "111101",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-010",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What is the largest positive integer that can be represented in a two’s complement system in which each\nvalue is represented by eight bits?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "127 (represented by 01111111)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 4 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 4
+    },
+    {
+      "question_id": "q-ch01-short_answer-011",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In a two’s complement system, what value is represented by the pattern 11111111111111001?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "-7",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-012",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "When using two’s complement notation, what bit pattern represents the negation of 01101010?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "10010110",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-013",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What value is represented by each of the following patterns in excess notation?\nA. 10000 ____ B. 0110 ____ C. 1011 ____",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 0, B. -2, C. 3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-014",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Using an 8-bit floating-point format in which the most significant bit is the sign bit, the next three bits\nrepresent the exponent field in excess notation, and the last four bits represent the mantissa, write the bit\npattern that represents the value 1 3/4. (Use normalized form.)\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "01011110",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-015",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What is the largest value that can be represented in a floating-point system in which each value is encoded\nby a byte whose most significant bit is the sign bit, the next three bits represent the exponent field in excess\nnotation, and the last four bits represent the mantissa?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "7 1/2 (represented as 01111111)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-016",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Which of the following addition problems cannot be solved accurately when using a floating-point\nsystem in which each value is encoded by a byte whose most significant bit is the sign bit, the next three bits\nrepresent the exponent field in excess notation, and the last four bits represent the mantissa?\nA. 2 1/2 + 1 3/8 B. 3 1/2 + 4 1/2 C. 7 + 3/4\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A, B, and C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-017",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following is an error-correcting code in which any two patterns differ by a Hamming distance of at\nleast three.\nSymbol Representation\nA 000000\nB 001111\nC 010011\nD 011100\nE 100110\nF 101001\nG 110101\nH 111010\nDecode each of the following patterns\n010011 ________ 101010 ________ 011000 ________ 101101 _______",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "C, H, D, F",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 5 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch01-short_answer-017-prompt-1.png",
+        "bank/q-ch01-short_answer-017-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 5
+    },
+    {
+      "question_id": "q-ch01-short_answer-018",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "How many errors in a single code pattern could be corrected when using an error-correcting code in\nwhich each code pattern is a Hamming distance of at least seven from any other code pattern?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-short_answer-019",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following is a message that was originally encoded so that each pattern had odd parity. Circle the\npatterns in which an error has definitely occurred.\n10110101 11110000 10010010 00000000 11111111 00001000 00111101\n______________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Second, fourth, fifth, and sixth",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "needs_review",
+      "review_notes": "原答案把第六组 00001000 列为错误，但该组有一个 1，满足奇校验；应核对第二、第四、第五组。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-019",
+      "order_no": 39,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-short_answer-020",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Data compression techniques apply various principles to reduce the size of data. One, called\n_______________________, avoids repeating long strings of the same data item. Another, called\n_______________________, encodes the difference between consecutive blocks of data rather than\nencoding each block in its entirety. Still another, called _________________________, uses short bit\npatterns to encode frequently occurring items and longer patterns to encode less frequent items.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Run-length encoding, relative encoding, and frequency-dependent encoding.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-short_answer-020",
+      "order_no": 40,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-essay-001",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe how a computer can produce an incorrect answer when performing numerical computations even\nthough it has not malfunctioned.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Most students will probably refer to overflow and truncation errors.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04",
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-001",
+      "order_no": 41,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-essay-002",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe ho the concept of Hamming distance is used to produce an error-correcting code.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "By designing a code in which each pattern has a Hamming distance of n from any other pattern,\npatterns with fewer than n/2 errors can be corrected by replacing them with the code pattern that is closest.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-002",
+      "order_no": 42,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-essay-003",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "a. What is the output of the circuit below?\nb. In general, how does the three-bit input pattern across the top of the diagram relate to the circuit’s\noutput?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "a. 0 b. The output is 0 if the input parity is odd; the output is 1 if the input parity is even.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02",
+        "ch01-k07"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch01-essay-003-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch01-essay-003",
+      "order_no": 43,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-essay-004",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "If the input and output bit patterns in the circuit below are interpreted as binary representations of numeric\nvalues, what operation does the circuit perform?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The circuit subtracts one (except for the case of the input being 000).",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02",
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch01-essay-004-prompt-1.png",
+        "bank/q-ch01-essay-004-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch01-essay-004",
+      "order_no": 44,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-essay-005",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why such terms as kilobyte, megabyte, and gigabyte have acquired double meanings.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The prefixes kilo, mega, and giga are used traditionally to refer to units measured in powers of ten.\nHowever, due to the early misuse of the prefix kilo in reference to units of the size 1024, these prefixes are\nnow often used to refer to units that are powers of two—especially when referring to the capacity of main\nmemories.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 8 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-005",
+      "order_no": 45,
+      "source_pdf_page": 8
+    },
+    {
+      "question_id": "q-ch01-essay-006",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Convert the following addition problem into two’s complement notation (using four bits per value),\nperform the addition, convert the answer back into base ten notation, and explain the results.\n6\n+ 3",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "In two’s complement notation the problem is to add 0110 and 0011. The sum is 1001 which\ntranslates to -7. This answer is incorrect due to overflow.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 8 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch01-essay-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch01-essay-006",
+      "order_no": 46,
+      "source_pdf_page": 8
+    },
+    {
+      "question_id": "q-ch01-essay-007",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Under what condition is each of the following data compression techniques most effective?\na. Run-length encoding\nb. Relative encoding",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "a. Compresses most when data consists of long strings of the same entry.\nb. Compresses most when each block of data differs little from the previous block.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 8 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-007",
+      "order_no": 47,
+      "source_pdf_page": 8
+    },
+    {
+      "question_id": "q-ch01-essay-008",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is frequency-dependent encoding?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Frequency-dependent encoding is an encoding system that uses short bit patterns to represent\ndata items that occur most often and longer patterns to represent less frequently occurring items. The result is\nthat entire blocks of data can be represented in less space than would be required if each data item were\nrepresented by the same size bit pattern.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 8 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-008",
+      "order_no": 48,
+      "source_pdf_page": 8
+    },
+    {
+      "question_id": "q-ch01-essay-009",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Construct the entire two’s complement scale in which each value is represented by three bits.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3 011\n2 010\n1 001\n0 000\n-1 111\n-2 110\n-3 101\n-4 100",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 8 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-009",
+      "order_no": 49,
+      "source_pdf_page": 8
+    },
+    {
+      "question_id": "q-ch01-essay-010",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "To what does the term “normalized form” refer in the context of floating-point notation?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Normalized form refers to a standard for positioning the bit pattern within the mantissa field.\nMany values can be represented in floating-point notation by different bit patterns, only one of which is in\nnormalized form. Hence, restricting representations to normalized form assures that each value is represented\nby a unique pattern.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-010",
+      "order_no": 50,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-essay-011",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why the final version of the dictionary need not be transmitted with a message encoded using\nLZW compression.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The dictionary can be constructed during decompression in the same way it was constructed\nduring compression.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-011",
+      "order_no": 51,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-essay-012",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Among the Boolean operations AND, OR, EXCLUSIVE OR, and NOT, which is least like the others?\nExplain your answer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "There is not really a right or wrong answer. The student’s explanation is the most important part.\nMost students will probably answer NOT because it has only one input whereas the others have two.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-012",
+      "order_no": 52,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-essay-013",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "If a term paper consisted 42 pages, each containing 40 lines of 100 symbols each (counting each space as\na symbol), was to be encoded using Unicode, how many bytes of storage space would be required?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "336,000 bytes (168,000 symbols times 2 bytes per symbol)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-013",
+      "order_no": 53,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-essay-014",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why adding only a few characters to a text file may increase the file’s size by several hundred\nbytes and at other times may not increase the file’s size at all.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "File space is allocated in terms of physical records, each of which is several hundred bytes in size.\nThus, the size of a file grows by physical record units rather than by byte size units.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-014",
+      "order_no": 54,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-essay-015",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In a two’s complement system, what value can be added to any other value without causing an overflow?\nHow many values in the system have this property? Explain your answer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Adding the value 0 to any other value will not produce an overflow. However, if m is the largest\npositive integer that can be represented in the system, then any value in the range 1 to m will produce an\noverflow when added to m, and any value in the range -1 to -( m + 1) will produce an overflow when added to\n-( m + 1).",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 9 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-essay-015",
+      "order_no": 55,
+      "source_pdf_page": 9
+    },
+    {
+      "question_id": "q-ch01-matching-001",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Binary digit",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "bit",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-001",
+      "order_no": 56,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-002",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "AND, OR, XOR, NOT",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "Boolean operation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-002",
+      "order_no": 57,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-003",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A numeric value used to identify a memory cell",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "address",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-003",
+      "order_no": 58,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-004",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An efficient way of representing bit patterns",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "hexadecimal notation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k03"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-004",
+      "order_no": 59,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-005",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A segment of a track in a mass storage system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "sector",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-005",
+      "order_no": 60,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-006",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of increasing the storage capacity of a magnetic disk system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T22",
+      "reference_answer": "zoned-bit recording",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-006",
+      "order_no": 61,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-007",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage area used to hold data on a temporary basis, often as a step in transferring the data from one device to another",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "buffer",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-007",
+      "order_no": 62,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-008",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An international organization for establishing standards",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "ISO",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-008",
+      "order_no": 63,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-009",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A major standardization organization within the United States",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "ANSI",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-009",
+      "order_no": 64,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-010",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A system developed by the American Standards Institute for encoding text.",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "ASCII",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-010",
+      "order_no": 65,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-011",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A digital circuit capable of holding a single digit",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "flip-flop",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k02"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-011",
+      "order_no": 66,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-012",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of encoding whole numbers",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": true
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T19",
+      "reference_answer": "two’s complement notation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k04"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-012",
+      "order_no": 67,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-013",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of encoding numeric values that may involve fractions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "floating-point notation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-013",
+      "order_no": 68,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-014",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An error that may occur when using floating-point notation",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": true
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "truncation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k05"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-014",
+      "order_no": 69,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-015",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A small part of an image",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "pixel",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 6 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-015",
+      "order_no": 70,
+      "source_pdf_page": 6
+    },
+    {
+      "question_id": "q-ch01-matching-016",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of compressing an image file by restricting the number of colors available",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "GIF",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-016",
+      "order_no": 71,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-017",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of compressing images by blurring the boundaries between different colors while maintaining all brightness information",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "JPEG",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-017",
+      "order_no": 72,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-018",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of encoding text in which each symbol is represented by 16 bits",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": true
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T20",
+      "reference_answer": "Unicode",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-018",
+      "order_no": 73,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-019",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An example of adaptive dictionary encoding",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "LZW",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-019",
+      "order_no": 74,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-020",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of encoding music in terms of notes and instruments rather than actual audio",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "MIDI",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k06"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-020",
+      "order_no": 75,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-021",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A part of a logical record in a file used to identify the record.",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": false
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "Key field",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-021",
+      "order_no": 76,
+      "source_pdf_page": 7
+    },
+    {
+      "question_id": "q-ch01-matching-022",
+      "chapter_id": 1,
+      "chapter_code": "ch01",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of constructing complex circuitry in a very small space.",
+      "options": [
+        {
+          "label": "T01",
+          "text": "address",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "ASCII",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "bit",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Boolean operation",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "flip-flop",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "floating-point notation",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "GIF",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "hexadecimal notation",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ISO",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "JPEG",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Key field",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "LZW",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "MIDI",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "pixel",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "sector",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "truncation",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "two’s complement notation",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "Unicode",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "VLSI",
+          "is_correct": true
+        },
+        {
+          "label": "T22",
+          "text": "zoned-bit recording",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T21",
+      "reference_answer": "VLSI",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [
+        "ch01-k01"
+      ],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 7 页 · 原题 22",
+      "source_question_number": 22,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch01-matching-022",
+      "order_no": 77,
+      "source_pdf_page": 7
     }
   ]
 }

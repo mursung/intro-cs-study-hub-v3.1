@@ -1,0 +1,140 @@
+{
+  "source_file": "IntroCSTestBank.pdf",
+  "sha256": "f53dc5135140e60754847e4a818917188355420ecdc9c7d631f2ecad04f3bbf0",
+  "pages": 124,
+  "total": 832,
+  "by_type": {
+    "single": 248,
+    "short_answer": 238,
+    "essay": 134,
+    "matching": 212
+  },
+  "by_chapter": {
+    "ch01": {
+      "single": 21,
+      "short_answer": 20,
+      "essay": 15,
+      "matching": 22
+    },
+    "ch02": {
+      "single": 20,
+      "short_answer": 20,
+      "essay": 11,
+      "matching": 21
+    },
+    "ch03": {
+      "single": 20,
+      "short_answer": 15,
+      "essay": 10,
+      "matching": 18
+    },
+    "ch04": {
+      "single": 22,
+      "short_answer": 21,
+      "essay": 12,
+      "matching": 19
+    },
+    "ch05": {
+      "single": 20,
+      "short_answer": 22,
+      "essay": 10,
+      "matching": 12
+    },
+    "ch06": {
+      "single": 21,
+      "short_answer": 20,
+      "essay": 13,
+      "matching": 16
+    },
+    "ch07": {
+      "single": 21,
+      "short_answer": 20,
+      "essay": 12,
+      "matching": 21
+    },
+    "ch08": {
+      "single": 21,
+      "short_answer": 21,
+      "essay": 11,
+      "matching": 16
+    },
+    "ch09": {
+      "single": 20,
+      "short_answer": 20,
+      "essay": 12,
+      "matching": 16
+    },
+    "ch10": {
+      "single": 21,
+      "short_answer": 21,
+      "essay": 5,
+      "matching": 18
+    },
+    "ch11": {
+      "single": 21,
+      "short_answer": 18,
+      "essay": 12,
+      "matching": 17
+    },
+    "tb12": {
+      "single": 20,
+      "short_answer": 20,
+      "essay": 11,
+      "matching": 16
+    }
+  },
+  "review_required": [
+    {
+      "question_id": "q-ch01-single-002",
+      "note": "原题最后一项误印为 C，本界面按位置标为 D；参考答案 B 不变。"
+    },
+    {
+      "question_id": "q-ch01-single-003",
+      "note": "原答案 C 有误：任意有限位模式均可用十六进制表示，不足四位可补前导零。本题仅作辨析，不自动判分。"
+    },
+    {
+      "question_id": "q-ch01-single-006",
+      "note": "原题 B、D 的位模式相同，均表示 −5；原答案只列 D。本题仅作辨析，不自动判分。"
+    },
+    {
+      "question_id": "q-ch01-009",
+      "note": "原题未给出 LZW 初始词典和编码约定，原参考答案为 B。保留原题供核对，不自动判分。"
+    },
+    {
+      "question_id": "q-ch01-single-019",
+      "note": "原参考答案 C 使用旧教材固定 16 位的简化 Unicode 模型；现代 Unicode 不等同于固定 16 位。按旧教材辨析，不自动判分。"
+    },
+    {
+      "question_id": "q-ch01-short_answer-019",
+      "note": "原答案把第六组 00001000 列为错误，但该组有一个 1，满足奇校验；应核对第二、第四、第五组。"
+    },
+    {
+      "question_id": "q-ch02-single-015",
+      "note": "原题 D 写成 9 位 011111111，和 8 位机器字长不符；掩码应为 01111111。保留原排版，不自动判分。"
+    },
+    {
+      "question_id": "q-ch08-single-012",
+      "note": "原题“at least”与给定答案的最大节点数公式不一致；应结合高度定义核对题意，本题不自动判分。"
+    },
+    {
+      "question_id": "q-ch11-single-020",
+      "note": "原题提到“following sentence”但未提供句子，缺少判断语境。仅供核对，不自动判分。"
+    },
+    {
+      "question_id": "q-ch12-single-003",
+      "note": "原参考答案 B 与图灵机的通用计算模型不符；此题答案待教师复核，不自动判分。"
+    },
+    {
+      "question_id": "q-ch12-single-007",
+      "note": "按所列程序，X 初值为 0 时结果为 1，否则结果为 0，对应 C；原答案为 B。保留原答案并提示，不自动判分。"
+    }
+  ],
+  "notes": [
+    "原题第1章选择题12误印为121，保留源题号。",
+    "第12章计算理论使用 tb12，不覆盖课程 ch12。",
+    "术语表每行作为一道配对题。",
+    "自评题不计入自动正确率。"
+  ],
+  "image_count": 178,
+  "asset_policy": "asset-policy.json"
+}

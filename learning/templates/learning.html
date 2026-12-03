@@ -35,8 +35,7 @@
             <span>参考页 {{ point.pages|join('、') }}（PDF 物理页码）</span>
             {% if selected.id in available_pdfs and point.pages %}<a href="{{ url_for('learning.pdf', chapter_id=selected.id) }}#page={{ point.pages[0] }}" target="_blank" rel="noopener">查看课件对应页 ↗</a>{% endif %}
           </div>
-          <a href="{{ url_for('quiz', chapter_id=selected.id, knowledge_id=point.id) }}">进入本章练习 →</a>
-          <small class="learning-muted">题目与知识点的精确筛选待刷题模块接入。</small>
+          <a href="{{ url_for('quiz', chapter_id=selected.id, knowledge_id=point.id) }}">练习这个知识点</a>
         </section>
         {% else %}<div class="learning-card">本章知识点正在整理，可先浏览其他章节。</div>{% endfor %}
       </div>

@@ -1,0 +1,1722 @@
+{
+  "policy": "Remove duplicate text images; keep complete figures, tables, spatial calculations, grids and supplemental math/code layout.",
+  "code_layout": "Retained pending user preference; no code PNG removed.",
+  "before_count": 1293,
+  "retained_count": 178,
+  "removed_count": 1115,
+  "retained_assets": {
+    "bank/language-table-1.png": [
+      "machine_instruction_reference"
+    ],
+    "bank/language-table-2.png": [
+      "machine_instruction_reference"
+    ],
+    "bank/q-ch01-003-prompt-1.png": [
+      "structured_graphic"
+    ],
+    "bank/q-ch01-essay-003-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch01-essay-004-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch01-essay-004-prompt-2.png": [
+      "diagram"
+    ],
+    "bank/q-ch01-essay-006-prompt-1.png": [
+      "structured_graphic"
+    ],
+    "bank/q-ch01-short_answer-017-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch01-short_answer-017-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch02-essay-006-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-004-prompt-1.png": [
+      "structured_graphic"
+    ],
+    "bank/q-ch02-short_answer-014-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-015-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-016-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-017-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-018-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-019-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-020-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch02-short_answer-020-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch05-essay-001-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-001-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-002-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-003-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-004-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-005-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-005-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-006-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-006-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-007-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-007-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-008-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-009-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-009-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-essay-010-prompt-1.png": [
+      "math_notation",
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-002-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-003-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-003-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch05-short_answer-004-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-005-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-013-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch05-short_answer-013-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-014-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-015-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-016-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-017-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-017-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-018-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-019-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-020-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-021-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-short_answer-022-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch05-short_answer-022-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-003-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-008-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch05-single-009-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch05-single-010-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch05-single-011-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-012-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-013-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-013-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch05-single-014-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-015-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-016-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-017-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch05-single-019-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch06-essay-009-answer-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch06-essay-009-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch06-essay-010-answer-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch06-essay-010-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch06-short_answer-008-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch06-short_answer-008-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch06-single-019-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch07-essay-004-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch07-essay-005-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch07-short_answer-004-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch07-short_answer-005-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch07-short_answer-005-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-essay-002-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-essay-003-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-essay-004-answer-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch08-essay-004-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-essay-004-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-essay-010-answer-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch08-essay-010-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-essay-010-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-001-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch08-short_answer-008-prompt-1.png": [
+      "table",
+      "number_grid"
+    ],
+    "bank/q-ch08-short_answer-009-prompt-1.png": [
+      "diagram",
+      "code_pending"
+    ],
+    "bank/q-ch08-short_answer-009-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-010-prompt-1.png": [
+      "diagram",
+      "code_pending"
+    ],
+    "bank/q-ch08-short_answer-011-prompt-1.png": [
+      "diagram",
+      "code_pending"
+    ],
+    "bank/q-ch08-short_answer-012-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-short_answer-012-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-013-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-short_answer-014-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-short_answer-015-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-015-prompt-2.png": [
+      "table"
+    ],
+    "bank/q-ch08-short_answer-019-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-019-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch08-short_answer-020-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch08-short_answer-021-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch08-short_answer-021-prompt-2.png": [
+      "table",
+      "number_grid"
+    ],
+    "bank/q-ch08-single-012-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch08-single-014-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch08-single-014-prompt-2.png": [
+      "diagram"
+    ],
+    "bank/q-ch08-single-015-prompt-1.png": [
+      "diagram",
+      "code_pending"
+    ],
+    "bank/q-ch08-single-016-prompt-1.png": [
+      "diagram",
+      "table",
+      "number_grid"
+    ],
+    "bank/q-ch08-single-018-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch08-single-019-prompt-1.png": [
+      "table"
+    ],
+    "bank/q-ch09-essay-002-answer-1.png": [
+      "structured_graphic"
+    ],
+    "bank/q-ch09-essay-002-prompt-1.png": [
+      "structured_graphic",
+      "table"
+    ],
+    "bank/q-ch09-essay-003-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-essay-004-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-essay-005-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-short_answer-005-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-short_answer-006-prompt-1.png": [
+      "structured_graphic",
+      "table"
+    ],
+    "bank/q-ch09-short_answer-007-prompt-1.png": [
+      "structured_graphic",
+      "table"
+    ],
+    "bank/q-ch09-short_answer-008-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "code_pending"
+    ],
+    "bank/q-ch09-short_answer-009-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "code_pending"
+    ],
+    "bank/q-ch09-short_answer-010-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-short_answer-013-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch09-short_answer-013-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-single-006-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch09-single-007-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "number_grid"
+    ],
+    "bank/q-ch09-single-007-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch09-single-008-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "number_grid"
+    ],
+    "bank/q-ch09-single-009-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "number_grid",
+      "code_pending"
+    ],
+    "bank/q-ch09-single-010-prompt-1.png": [
+      "structured_graphic",
+      "table",
+      "code_pending"
+    ],
+    "bank/q-ch11-essay-004-answer-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-essay-004-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-essay-005-answer-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-essay-005-answer-2.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-essay-005-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-essay-008-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-short_answer-006-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-short_answer-007-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-short_answer-009-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch11-short_answer-009-prompt-2.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-short_answer-010-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-short_answer-011-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-short_answer-012-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-short_answer-013-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch11-short_answer-013-prompt-2.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-short_answer-016-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-single-005-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-single-006-prompt-1.png": [
+      "number_grid"
+    ],
+    "bank/q-ch11-single-012-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-single-014-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-single-015-prompt-1.png": [
+      "diagram"
+    ],
+    "bank/q-ch11-single-016-prompt-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch11-single-016-prompt-2.png": [
+      "diagram"
+    ],
+    "bank/q-ch12-essay-004-answer-1.png": [
+      "continued_context"
+    ],
+    "bank/q-ch12-essay-004-answer-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-essay-005-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-essay-006-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-essay-007-answer-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-essay-009-answer-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-essay-009-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-short_answer-005-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-short_answer-006-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-short_answer-006-prompt-2.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-short_answer-007-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-short_answer-011-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-short_answer-012-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-short_answer-013-answer-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-short_answer-013-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-short_answer-014-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-single-001-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-single-004-prompt-1.png": [
+      "structured_graphic",
+      "table"
+    ],
+    "bank/q-ch12-single-005-prompt-1.png": [
+      "structured_graphic",
+      "table"
+    ],
+    "bank/q-ch12-single-005-prompt-2.png": [
+      "continued_context"
+    ],
+    "bank/q-ch12-single-006-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-single-007-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-single-009-prompt-1.png": [
+      "code_pending"
+    ],
+    "bank/q-ch12-single-011-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-single-012-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-single-016-prompt-1.png": [
+      "math_notation"
+    ],
+    "bank/q-ch12-single-017-prompt-1.png": [
+      "math_notation"
+    ]
+  },
+  "removed_assets": [
+    "bank/q-ch01-001-answer-1.png",
+    "bank/q-ch01-001-prompt-1.png",
+    "bank/q-ch01-002-answer-1.png",
+    "bank/q-ch01-002-prompt-1.png",
+    "bank/q-ch01-003-answer-1.png",
+    "bank/q-ch01-004-answer-1.png",
+    "bank/q-ch01-004-prompt-1.png",
+    "bank/q-ch01-005-answer-1.png",
+    "bank/q-ch01-005-prompt-1.png",
+    "bank/q-ch01-006-answer-1.png",
+    "bank/q-ch01-006-prompt-1.png",
+    "bank/q-ch01-007-answer-1.png",
+    "bank/q-ch01-007-prompt-1.png",
+    "bank/q-ch01-008-answer-1.png",
+    "bank/q-ch01-008-prompt-1.png",
+    "bank/q-ch01-009-answer-1.png",
+    "bank/q-ch01-009-prompt-1.png",
+    "bank/q-ch01-010-answer-1.png",
+    "bank/q-ch01-010-prompt-1.png",
+    "bank/q-ch01-essay-001-answer-1.png",
+    "bank/q-ch01-essay-001-prompt-1.png",
+    "bank/q-ch01-essay-002-answer-1.png",
+    "bank/q-ch01-essay-002-prompt-1.png",
+    "bank/q-ch01-essay-003-answer-1.png",
+    "bank/q-ch01-essay-004-answer-1.png",
+    "bank/q-ch01-essay-005-answer-1.png",
+    "bank/q-ch01-essay-005-prompt-1.png",
+    "bank/q-ch01-essay-006-answer-1.png",
+    "bank/q-ch01-essay-007-answer-1.png",
+    "bank/q-ch01-essay-007-prompt-1.png",
+    "bank/q-ch01-essay-008-answer-1.png",
+    "bank/q-ch01-essay-008-prompt-1.png",
+    "bank/q-ch01-essay-009-answer-1.png",
+    "bank/q-ch01-essay-009-answer-2.png",
+    "bank/q-ch01-essay-009-prompt-1.png",
+    "bank/q-ch01-essay-010-answer-1.png",
+    "bank/q-ch01-essay-010-prompt-1.png",
+    "bank/q-ch01-essay-011-answer-1.png",
+    "bank/q-ch01-essay-011-prompt-1.png",
+    "bank/q-ch01-essay-012-answer-1.png",
+    "bank/q-ch01-essay-012-prompt-1.png",
+    "bank/q-ch01-essay-013-answer-1.png",
+    "bank/q-ch01-essay-013-prompt-1.png",
+    "bank/q-ch01-essay-014-answer-1.png",
+    "bank/q-ch01-essay-014-prompt-1.png",
+    "bank/q-ch01-essay-015-answer-1.png",
+    "bank/q-ch01-essay-015-prompt-1.png",
+    "bank/q-ch01-short_answer-001-answer-1.png",
+    "bank/q-ch01-short_answer-001-prompt-1.png",
+    "bank/q-ch01-short_answer-002-answer-1.png",
+    "bank/q-ch01-short_answer-002-prompt-1.png",
+    "bank/q-ch01-short_answer-003-answer-1.png",
+    "bank/q-ch01-short_answer-003-prompt-1.png",
+    "bank/q-ch01-short_answer-004-answer-1.png",
+    "bank/q-ch01-short_answer-004-prompt-1.png",
+    "bank/q-ch01-short_answer-004-prompt-2.png",
+    "bank/q-ch01-short_answer-005-answer-1.png",
+    "bank/q-ch01-short_answer-005-prompt-1.png",
+    "bank/q-ch01-short_answer-006-answer-1.png",
+    "bank/q-ch01-short_answer-006-prompt-1.png",
+    "bank/q-ch01-short_answer-007-answer-1.png",
+    "bank/q-ch01-short_answer-007-prompt-1.png",
+    "bank/q-ch01-short_answer-008-answer-1.png",
+    "bank/q-ch01-short_answer-008-prompt-1.png",
+    "bank/q-ch01-short_answer-009-answer-1.png",
+    "bank/q-ch01-short_answer-009-prompt-1.png",
+    "bank/q-ch01-short_answer-010-answer-1.png",
+    "bank/q-ch01-short_answer-010-prompt-1.png",
+    "bank/q-ch01-short_answer-011-answer-1.png",
+    "bank/q-ch01-short_answer-011-prompt-1.png",
+    "bank/q-ch01-short_answer-012-answer-1.png",
+    "bank/q-ch01-short_answer-012-prompt-1.png",
+    "bank/q-ch01-short_answer-013-answer-1.png",
+    "bank/q-ch01-short_answer-013-prompt-1.png",
+    "bank/q-ch01-short_answer-014-answer-1.png",
+    "bank/q-ch01-short_answer-014-prompt-1.png",
+    "bank/q-ch01-short_answer-015-answer-1.png",
+    "bank/q-ch01-short_answer-015-prompt-1.png",
+    "bank/q-ch01-short_answer-016-answer-1.png",
+    "bank/q-ch01-short_answer-016-prompt-1.png",
+    "bank/q-ch01-short_answer-017-answer-1.png",
+    "bank/q-ch01-short_answer-018-answer-1.png",
+    "bank/q-ch01-short_answer-018-prompt-1.png",
+    "bank/q-ch01-short_answer-019-answer-1.png",
+    "bank/q-ch01-short_answer-019-prompt-1.png",
+    "bank/q-ch01-short_answer-020-answer-1.png",
+    "bank/q-ch01-short_answer-020-prompt-1.png",
+    "bank/q-ch01-single-002-answer-1.png",
+    "bank/q-ch01-single-002-prompt-1.png",
+    "bank/q-ch01-single-003-answer-1.png",
+    "bank/q-ch01-single-003-prompt-1.png",
+    "bank/q-ch01-single-005-answer-1.png",
+    "bank/q-ch01-single-005-prompt-1.png",
+    "bank/q-ch01-single-006-answer-1.png",
+    "bank/q-ch01-single-006-prompt-1.png",
+    "bank/q-ch01-single-008-answer-1.png",
+    "bank/q-ch01-single-008-prompt-1.png",
+    "bank/q-ch01-single-011-answer-1.png",
+    "bank/q-ch01-single-011-prompt-1.png",
+    "bank/q-ch01-single-014-answer-1.png",
+    "bank/q-ch01-single-014-prompt-1.png",
+    "bank/q-ch01-single-015-answer-1.png",
+    "bank/q-ch01-single-015-prompt-1.png",
+    "bank/q-ch01-single-019-answer-1.png",
+    "bank/q-ch01-single-019-prompt-1.png",
+    "bank/q-ch01-single-020-answer-1.png",
+    "bank/q-ch01-single-020-prompt-1.png",
+    "bank/q-ch01-single-121-answer-1.png",
+    "bank/q-ch01-single-121-prompt-1.png",
+    "bank/q-ch02-001-answer-1.png",
+    "bank/q-ch02-001-prompt-1.png",
+    "bank/q-ch02-002-answer-1.png",
+    "bank/q-ch02-002-prompt-1.png",
+    "bank/q-ch02-003-answer-1.png",
+    "bank/q-ch02-003-prompt-1.png",
+    "bank/q-ch02-004-answer-1.png",
+    "bank/q-ch02-004-prompt-1.png",
+    "bank/q-ch02-005-answer-1.png",
+    "bank/q-ch02-005-prompt-1.png",
+    "bank/q-ch02-006-answer-1.png",
+    "bank/q-ch02-006-prompt-1.png",
+    "bank/q-ch02-007-answer-1.png",
+    "bank/q-ch02-007-prompt-1.png",
+    "bank/q-ch02-008-answer-1.png",
+    "bank/q-ch02-008-prompt-1.png",
+    "bank/q-ch02-009-answer-1.png",
+    "bank/q-ch02-009-prompt-1.png",
+    "bank/q-ch02-010-answer-1.png",
+    "bank/q-ch02-010-prompt-1.png",
+    "bank/q-ch02-essay-001-answer-1.png",
+    "bank/q-ch02-essay-001-prompt-1.png",
+    "bank/q-ch02-essay-002-answer-1.png",
+    "bank/q-ch02-essay-002-prompt-1.png",
+    "bank/q-ch02-essay-003-answer-1.png",
+    "bank/q-ch02-essay-003-prompt-1.png",
+    "bank/q-ch02-essay-004-answer-1.png",
+    "bank/q-ch02-essay-004-prompt-1.png",
+    "bank/q-ch02-essay-005-answer-1.png",
+    "bank/q-ch02-essay-005-prompt-1.png",
+    "bank/q-ch02-essay-006-answer-1.png",
+    "bank/q-ch02-essay-007-answer-1.png",
+    "bank/q-ch02-essay-007-prompt-1.png",
+    "bank/q-ch02-essay-008-answer-1.png",
+    "bank/q-ch02-essay-008-prompt-1.png",
+    "bank/q-ch02-essay-009-answer-1.png",
+    "bank/q-ch02-essay-009-prompt-1.png",
+    "bank/q-ch02-essay-010-answer-1.png",
+    "bank/q-ch02-essay-010-prompt-1.png",
+    "bank/q-ch02-essay-011-answer-1.png",
+    "bank/q-ch02-essay-011-prompt-1.png",
+    "bank/q-ch02-short_answer-001-answer-1.png",
+    "bank/q-ch02-short_answer-001-prompt-1.png",
+    "bank/q-ch02-short_answer-002-answer-1.png",
+    "bank/q-ch02-short_answer-002-prompt-1.png",
+    "bank/q-ch02-short_answer-003-answer-1.png",
+    "bank/q-ch02-short_answer-003-prompt-1.png",
+    "bank/q-ch02-short_answer-004-answer-1.png",
+    "bank/q-ch02-short_answer-005-answer-1.png",
+    "bank/q-ch02-short_answer-005-prompt-1.png",
+    "bank/q-ch02-short_answer-006-answer-1.png",
+    "bank/q-ch02-short_answer-006-prompt-1.png",
+    "bank/q-ch02-short_answer-007-answer-1.png",
+    "bank/q-ch02-short_answer-007-prompt-1.png",
+    "bank/q-ch02-short_answer-008-answer-1.png",
+    "bank/q-ch02-short_answer-008-prompt-1.png",
+    "bank/q-ch02-short_answer-009-answer-1.png",
+    "bank/q-ch02-short_answer-009-prompt-1.png",
+    "bank/q-ch02-short_answer-010-answer-1.png",
+    "bank/q-ch02-short_answer-010-prompt-1.png",
+    "bank/q-ch02-short_answer-011-answer-1.png",
+    "bank/q-ch02-short_answer-011-prompt-1.png",
+    "bank/q-ch02-short_answer-012-answer-1.png",
+    "bank/q-ch02-short_answer-012-prompt-1.png",
+    "bank/q-ch02-short_answer-013-answer-1.png",
+    "bank/q-ch02-short_answer-013-answer-2.png",
+    "bank/q-ch02-short_answer-013-prompt-1.png",
+    "bank/q-ch02-short_answer-014-answer-1.png",
+    "bank/q-ch02-short_answer-015-answer-1.png",
+    "bank/q-ch02-short_answer-016-answer-1.png",
+    "bank/q-ch02-short_answer-017-answer-1.png",
+    "bank/q-ch02-short_answer-018-answer-1.png",
+    "bank/q-ch02-short_answer-019-answer-1.png",
+    "bank/q-ch02-short_answer-020-answer-1.png",
+    "bank/q-ch02-single-004-answer-1.png",
+    "bank/q-ch02-single-004-prompt-1.png",
+    "bank/q-ch02-single-007-answer-1.png",
+    "bank/q-ch02-single-007-prompt-1.png",
+    "bank/q-ch02-single-009-answer-1.png",
+    "bank/q-ch02-single-009-prompt-1.png",
+    "bank/q-ch02-single-012-answer-1.png",
+    "bank/q-ch02-single-012-prompt-1.png",
+    "bank/q-ch02-single-013-answer-1.png",
+    "bank/q-ch02-single-013-prompt-1.png",
+    "bank/q-ch02-single-015-answer-1.png",
+    "bank/q-ch02-single-015-prompt-1.png",
+    "bank/q-ch02-single-016-answer-1.png",
+    "bank/q-ch02-single-016-prompt-1.png",
+    "bank/q-ch02-single-018-answer-1.png",
+    "bank/q-ch02-single-018-prompt-1.png",
+    "bank/q-ch02-single-019-answer-1.png",
+    "bank/q-ch02-single-019-prompt-1.png",
+    "bank/q-ch02-single-020-answer-1.png",
+    "bank/q-ch02-single-020-prompt-1.png",
+    "bank/q-ch03-001-answer-1.png",
+    "bank/q-ch03-001-prompt-1.png",
+    "bank/q-ch03-002-answer-1.png",
+    "bank/q-ch03-002-prompt-1.png",
+    "bank/q-ch03-003-answer-1.png",
+    "bank/q-ch03-003-prompt-1.png",
+    "bank/q-ch03-004-answer-1.png",
+    "bank/q-ch03-004-prompt-1.png",
+    "bank/q-ch03-005-answer-1.png",
+    "bank/q-ch03-005-prompt-1.png",
+    "bank/q-ch03-006-answer-1.png",
+    "bank/q-ch03-006-prompt-1.png",
+    "bank/q-ch03-007-answer-1.png",
+    "bank/q-ch03-007-prompt-1.png",
+    "bank/q-ch03-008-answer-1.png",
+    "bank/q-ch03-008-prompt-1.png",
+    "bank/q-ch03-009-answer-1.png",
+    "bank/q-ch03-009-prompt-1.png",
+    "bank/q-ch03-010-answer-1.png",
+    "bank/q-ch03-010-prompt-1.png",
+    "bank/q-ch03-essay-001-answer-1.png",
+    "bank/q-ch03-essay-001-prompt-1.png",
+    "bank/q-ch03-essay-002-answer-1.png",
+    "bank/q-ch03-essay-002-prompt-1.png",
+    "bank/q-ch03-essay-003-answer-1.png",
+    "bank/q-ch03-essay-003-prompt-1.png",
+    "bank/q-ch03-essay-004-answer-1.png",
+    "bank/q-ch03-essay-004-prompt-1.png",
+    "bank/q-ch03-essay-005-answer-1.png",
+    "bank/q-ch03-essay-005-prompt-1.png",
+    "bank/q-ch03-essay-006-answer-1.png",
+    "bank/q-ch03-essay-006-prompt-1.png",
+    "bank/q-ch03-essay-007-answer-1.png",
+    "bank/q-ch03-essay-007-prompt-1.png",
+    "bank/q-ch03-essay-008-answer-1.png",
+    "bank/q-ch03-essay-008-prompt-1.png",
+    "bank/q-ch03-essay-009-answer-1.png",
+    "bank/q-ch03-essay-009-prompt-1.png",
+    "bank/q-ch03-essay-010-answer-1.png",
+    "bank/q-ch03-essay-010-prompt-1.png",
+    "bank/q-ch03-short_answer-001-answer-1.png",
+    "bank/q-ch03-short_answer-001-prompt-1.png",
+    "bank/q-ch03-short_answer-002-answer-1.png",
+    "bank/q-ch03-short_answer-002-prompt-1.png",
+    "bank/q-ch03-short_answer-003-answer-1.png",
+    "bank/q-ch03-short_answer-003-prompt-1.png",
+    "bank/q-ch03-short_answer-004-answer-1.png",
+    "bank/q-ch03-short_answer-004-prompt-1.png",
+    "bank/q-ch03-short_answer-005-answer-1.png",
+    "bank/q-ch03-short_answer-005-prompt-1.png",
+    "bank/q-ch03-short_answer-006-answer-1.png",
+    "bank/q-ch03-short_answer-006-prompt-1.png",
+    "bank/q-ch03-short_answer-007-answer-1.png",
+    "bank/q-ch03-short_answer-007-prompt-1.png",
+    "bank/q-ch03-short_answer-008-answer-1.png",
+    "bank/q-ch03-short_answer-008-prompt-1.png",
+    "bank/q-ch03-short_answer-009-answer-1.png",
+    "bank/q-ch03-short_answer-009-prompt-1.png",
+    "bank/q-ch03-short_answer-010-answer-1.png",
+    "bank/q-ch03-short_answer-010-prompt-1.png",
+    "bank/q-ch03-short_answer-011-answer-1.png",
+    "bank/q-ch03-short_answer-011-prompt-1.png",
+    "bank/q-ch03-short_answer-012-answer-1.png",
+    "bank/q-ch03-short_answer-012-prompt-1.png",
+    "bank/q-ch03-short_answer-013-answer-1.png",
+    "bank/q-ch03-short_answer-013-prompt-1.png",
+    "bank/q-ch03-short_answer-014-answer-1.png",
+    "bank/q-ch03-short_answer-014-prompt-1.png",
+    "bank/q-ch03-short_answer-015-answer-1.png",
+    "bank/q-ch03-short_answer-015-prompt-1.png",
+    "bank/q-ch03-single-002-answer-1.png",
+    "bank/q-ch03-single-002-prompt-1.png",
+    "bank/q-ch03-single-006-answer-1.png",
+    "bank/q-ch03-single-006-prompt-1.png",
+    "bank/q-ch03-single-008-answer-1.png",
+    "bank/q-ch03-single-008-prompt-1.png",
+    "bank/q-ch03-single-010-answer-1.png",
+    "bank/q-ch03-single-010-prompt-1.png",
+    "bank/q-ch03-single-013-answer-1.png",
+    "bank/q-ch03-single-013-prompt-1.png",
+    "bank/q-ch03-single-014-answer-1.png",
+    "bank/q-ch03-single-014-prompt-1.png",
+    "bank/q-ch03-single-016-answer-1.png",
+    "bank/q-ch03-single-016-prompt-1.png",
+    "bank/q-ch03-single-018-answer-1.png",
+    "bank/q-ch03-single-018-prompt-1.png",
+    "bank/q-ch03-single-019-answer-1.png",
+    "bank/q-ch03-single-019-prompt-1.png",
+    "bank/q-ch03-single-020-answer-1.png",
+    "bank/q-ch03-single-020-prompt-1.png",
+    "bank/q-ch04-essay-001-answer-1.png",
+    "bank/q-ch04-essay-001-prompt-1.png",
+    "bank/q-ch04-essay-002-answer-1.png",
+    "bank/q-ch04-essay-002-prompt-1.png",
+    "bank/q-ch04-essay-003-answer-1.png",
+    "bank/q-ch04-essay-003-prompt-1.png",
+    "bank/q-ch04-essay-004-answer-1.png",
+    "bank/q-ch04-essay-004-prompt-1.png",
+    "bank/q-ch04-essay-005-answer-1.png",
+    "bank/q-ch04-essay-005-prompt-1.png",
+    "bank/q-ch04-essay-006-answer-1.png",
+    "bank/q-ch04-essay-006-prompt-1.png",
+    "bank/q-ch04-essay-007-answer-1.png",
+    "bank/q-ch04-essay-007-prompt-1.png",
+    "bank/q-ch04-essay-008-answer-1.png",
+    "bank/q-ch04-essay-008-answer-2.png",
+    "bank/q-ch04-essay-008-prompt-1.png",
+    "bank/q-ch04-essay-009-answer-1.png",
+    "bank/q-ch04-essay-009-prompt-1.png",
+    "bank/q-ch04-essay-010-answer-1.png",
+    "bank/q-ch04-essay-010-prompt-1.png",
+    "bank/q-ch04-essay-011-answer-1.png",
+    "bank/q-ch04-essay-011-prompt-1.png",
+    "bank/q-ch04-essay-012-answer-1.png",
+    "bank/q-ch04-essay-012-prompt-1.png",
+    "bank/q-ch04-short_answer-001-answer-1.png",
+    "bank/q-ch04-short_answer-001-prompt-1.png",
+    "bank/q-ch04-short_answer-002-answer-1.png",
+    "bank/q-ch04-short_answer-002-prompt-1.png",
+    "bank/q-ch04-short_answer-003-answer-1.png",
+    "bank/q-ch04-short_answer-003-prompt-1.png",
+    "bank/q-ch04-short_answer-003-prompt-2.png",
+    "bank/q-ch04-short_answer-004-answer-1.png",
+    "bank/q-ch04-short_answer-004-prompt-1.png",
+    "bank/q-ch04-short_answer-005-answer-1.png",
+    "bank/q-ch04-short_answer-005-prompt-1.png",
+    "bank/q-ch04-short_answer-006-answer-1.png",
+    "bank/q-ch04-short_answer-006-prompt-1.png",
+    "bank/q-ch04-short_answer-007-answer-1.png",
+    "bank/q-ch04-short_answer-007-prompt-1.png",
+    "bank/q-ch04-short_answer-008-answer-1.png",
+    "bank/q-ch04-short_answer-008-prompt-1.png",
+    "bank/q-ch04-short_answer-009-answer-1.png",
+    "bank/q-ch04-short_answer-009-prompt-1.png",
+    "bank/q-ch04-short_answer-010-answer-1.png",
+    "bank/q-ch04-short_answer-010-prompt-1.png",
+    "bank/q-ch04-short_answer-011-answer-1.png",
+    "bank/q-ch04-short_answer-011-prompt-1.png",
+    "bank/q-ch04-short_answer-012-answer-1.png",
+    "bank/q-ch04-short_answer-012-prompt-1.png",
+    "bank/q-ch04-short_answer-013-answer-1.png",
+    "bank/q-ch04-short_answer-013-prompt-1.png",
+    "bank/q-ch04-short_answer-014-answer-1.png",
+    "bank/q-ch04-short_answer-014-prompt-1.png",
+    "bank/q-ch04-short_answer-014-prompt-2.png",
+    "bank/q-ch04-short_answer-015-answer-1.png",
+    "bank/q-ch04-short_answer-015-prompt-1.png",
+    "bank/q-ch04-short_answer-016-answer-1.png",
+    "bank/q-ch04-short_answer-016-prompt-1.png",
+    "bank/q-ch04-short_answer-017-answer-1.png",
+    "bank/q-ch04-short_answer-017-prompt-1.png",
+    "bank/q-ch04-short_answer-018-answer-1.png",
+    "bank/q-ch04-short_answer-018-prompt-1.png",
+    "bank/q-ch04-short_answer-019-answer-1.png",
+    "bank/q-ch04-short_answer-019-prompt-1.png",
+    "bank/q-ch04-short_answer-020-answer-1.png",
+    "bank/q-ch04-short_answer-020-prompt-1.png",
+    "bank/q-ch04-short_answer-021-answer-1.png",
+    "bank/q-ch04-short_answer-021-prompt-1.png",
+    "bank/q-ch04-single-001-answer-1.png",
+    "bank/q-ch04-single-001-prompt-1.png",
+    "bank/q-ch04-single-002-answer-1.png",
+    "bank/q-ch04-single-002-prompt-1.png",
+    "bank/q-ch04-single-003-answer-1.png",
+    "bank/q-ch04-single-003-prompt-1.png",
+    "bank/q-ch04-single-004-answer-1.png",
+    "bank/q-ch04-single-004-prompt-1.png",
+    "bank/q-ch04-single-005-answer-1.png",
+    "bank/q-ch04-single-005-prompt-1.png",
+    "bank/q-ch04-single-006-answer-1.png",
+    "bank/q-ch04-single-006-prompt-1.png",
+    "bank/q-ch04-single-007-answer-1.png",
+    "bank/q-ch04-single-007-prompt-1.png",
+    "bank/q-ch04-single-008-answer-1.png",
+    "bank/q-ch04-single-008-prompt-1.png",
+    "bank/q-ch04-single-009-answer-1.png",
+    "bank/q-ch04-single-009-prompt-1.png",
+    "bank/q-ch04-single-009-prompt-2.png",
+    "bank/q-ch04-single-010-answer-1.png",
+    "bank/q-ch04-single-010-prompt-1.png",
+    "bank/q-ch04-single-011-answer-1.png",
+    "bank/q-ch04-single-011-prompt-1.png",
+    "bank/q-ch04-single-012-answer-1.png",
+    "bank/q-ch04-single-012-prompt-1.png",
+    "bank/q-ch04-single-013-answer-1.png",
+    "bank/q-ch04-single-013-prompt-1.png",
+    "bank/q-ch04-single-014-answer-1.png",
+    "bank/q-ch04-single-014-prompt-1.png",
+    "bank/q-ch04-single-015-answer-1.png",
+    "bank/q-ch04-single-015-prompt-1.png",
+    "bank/q-ch04-single-016-answer-1.png",
+    "bank/q-ch04-single-016-prompt-1.png",
+    "bank/q-ch04-single-017-answer-1.png",
+    "bank/q-ch04-single-017-prompt-1.png",
+    "bank/q-ch04-single-018-answer-1.png",
+    "bank/q-ch04-single-018-prompt-1.png",
+    "bank/q-ch04-single-019-answer-1.png",
+    "bank/q-ch04-single-019-prompt-1.png",
+    "bank/q-ch04-single-020-answer-1.png",
+    "bank/q-ch04-single-020-prompt-1.png",
+    "bank/q-ch04-single-021-answer-1.png",
+    "bank/q-ch04-single-021-prompt-1.png",
+    "bank/q-ch04-single-022-answer-1.png",
+    "bank/q-ch04-single-022-prompt-1.png",
+    "bank/q-ch05-essay-002-answer-1.png",
+    "bank/q-ch05-essay-003-answer-1.png",
+    "bank/q-ch05-essay-004-answer-1.png",
+    "bank/q-ch05-essay-008-answer-1.png",
+    "bank/q-ch05-essay-010-answer-1.png",
+    "bank/q-ch05-short_answer-001-answer-1.png",
+    "bank/q-ch05-short_answer-001-prompt-1.png",
+    "bank/q-ch05-short_answer-002-prompt-1.png",
+    "bank/q-ch05-short_answer-003-answer-1.png",
+    "bank/q-ch05-short_answer-004-answer-1.png",
+    "bank/q-ch05-short_answer-005-answer-1.png",
+    "bank/q-ch05-short_answer-006-answer-1.png",
+    "bank/q-ch05-short_answer-006-prompt-1.png",
+    "bank/q-ch05-short_answer-007-answer-1.png",
+    "bank/q-ch05-short_answer-007-prompt-1.png",
+    "bank/q-ch05-short_answer-007-prompt-2.png",
+    "bank/q-ch05-short_answer-008-answer-1.png",
+    "bank/q-ch05-short_answer-008-prompt-1.png",
+    "bank/q-ch05-short_answer-009-answer-1.png",
+    "bank/q-ch05-short_answer-009-prompt-1.png",
+    "bank/q-ch05-short_answer-010-answer-1.png",
+    "bank/q-ch05-short_answer-010-prompt-1.png",
+    "bank/q-ch05-short_answer-011-answer-1.png",
+    "bank/q-ch05-short_answer-011-prompt-1.png",
+    "bank/q-ch05-short_answer-012-answer-1.png",
+    "bank/q-ch05-short_answer-012-prompt-1.png",
+    "bank/q-ch05-short_answer-013-answer-1.png",
+    "bank/q-ch05-short_answer-014-answer-1.png",
+    "bank/q-ch05-short_answer-015-answer-1.png",
+    "bank/q-ch05-short_answer-016-answer-1.png",
+    "bank/q-ch05-short_answer-017-answer-1.png",
+    "bank/q-ch05-short_answer-018-answer-1.png",
+    "bank/q-ch05-short_answer-019-answer-1.png",
+    "bank/q-ch05-short_answer-020-answer-1.png",
+    "bank/q-ch05-short_answer-021-answer-1.png",
+    "bank/q-ch05-short_answer-022-answer-1.png",
+    "bank/q-ch05-single-001-answer-1.png",
+    "bank/q-ch05-single-001-prompt-1.png",
+    "bank/q-ch05-single-002-answer-1.png",
+    "bank/q-ch05-single-002-prompt-1.png",
+    "bank/q-ch05-single-003-answer-1.png",
+    "bank/q-ch05-single-004-answer-1.png",
+    "bank/q-ch05-single-004-prompt-1.png",
+    "bank/q-ch05-single-005-answer-1.png",
+    "bank/q-ch05-single-005-prompt-1.png",
+    "bank/q-ch05-single-006-answer-1.png",
+    "bank/q-ch05-single-006-prompt-1.png",
+    "bank/q-ch05-single-007-answer-1.png",
+    "bank/q-ch05-single-007-prompt-1.png",
+    "bank/q-ch05-single-007-prompt-2.png",
+    "bank/q-ch05-single-008-answer-1.png",
+    "bank/q-ch05-single-009-answer-1.png",
+    "bank/q-ch05-single-010-answer-1.png",
+    "bank/q-ch05-single-011-answer-1.png",
+    "bank/q-ch05-single-012-answer-1.png",
+    "bank/q-ch05-single-013-answer-1.png",
+    "bank/q-ch05-single-014-answer-1.png",
+    "bank/q-ch05-single-015-answer-1.png",
+    "bank/q-ch05-single-016-answer-1.png",
+    "bank/q-ch05-single-017-answer-1.png",
+    "bank/q-ch05-single-018-answer-1.png",
+    "bank/q-ch05-single-018-prompt-1.png",
+    "bank/q-ch05-single-019-answer-1.png",
+    "bank/q-ch05-single-020-answer-1.png",
+    "bank/q-ch05-single-020-prompt-1.png",
+    "bank/q-ch06-essay-001-answer-1.png",
+    "bank/q-ch06-essay-001-prompt-1.png",
+    "bank/q-ch06-essay-002-answer-1.png",
+    "bank/q-ch06-essay-002-prompt-1.png",
+    "bank/q-ch06-essay-003-answer-1.png",
+    "bank/q-ch06-essay-003-prompt-1.png",
+    "bank/q-ch06-essay-004-answer-1.png",
+    "bank/q-ch06-essay-004-prompt-1.png",
+    "bank/q-ch06-essay-005-answer-1.png",
+    "bank/q-ch06-essay-005-prompt-1.png",
+    "bank/q-ch06-essay-006-answer-1.png",
+    "bank/q-ch06-essay-006-prompt-1.png",
+    "bank/q-ch06-essay-007-answer-1.png",
+    "bank/q-ch06-essay-007-prompt-1.png",
+    "bank/q-ch06-essay-008-answer-1.png",
+    "bank/q-ch06-essay-008-prompt-1.png",
+    "bank/q-ch06-essay-011-answer-1.png",
+    "bank/q-ch06-essay-011-prompt-1.png",
+    "bank/q-ch06-essay-012-answer-1.png",
+    "bank/q-ch06-essay-012-prompt-1.png",
+    "bank/q-ch06-essay-013-answer-1.png",
+    "bank/q-ch06-essay-013-prompt-1.png",
+    "bank/q-ch06-short_answer-001-answer-1.png",
+    "bank/q-ch06-short_answer-001-prompt-1.png",
+    "bank/q-ch06-short_answer-002-answer-1.png",
+    "bank/q-ch06-short_answer-002-prompt-1.png",
+    "bank/q-ch06-short_answer-003-answer-1.png",
+    "bank/q-ch06-short_answer-003-prompt-1.png",
+    "bank/q-ch06-short_answer-004-answer-1.png",
+    "bank/q-ch06-short_answer-004-prompt-1.png",
+    "bank/q-ch06-short_answer-005-answer-1.png",
+    "bank/q-ch06-short_answer-005-prompt-1.png",
+    "bank/q-ch06-short_answer-005-prompt-2.png",
+    "bank/q-ch06-short_answer-006-answer-1.png",
+    "bank/q-ch06-short_answer-006-prompt-1.png",
+    "bank/q-ch06-short_answer-007-answer-1.png",
+    "bank/q-ch06-short_answer-007-prompt-1.png",
+    "bank/q-ch06-short_answer-009-answer-1.png",
+    "bank/q-ch06-short_answer-009-prompt-1.png",
+    "bank/q-ch06-short_answer-010-answer-1.png",
+    "bank/q-ch06-short_answer-010-prompt-1.png",
+    "bank/q-ch06-short_answer-010-prompt-2.png",
+    "bank/q-ch06-short_answer-011-answer-1.png",
+    "bank/q-ch06-short_answer-011-prompt-1.png",
+    "bank/q-ch06-short_answer-012-answer-1.png",
+    "bank/q-ch06-short_answer-012-prompt-1.png",
+    "bank/q-ch06-short_answer-013-answer-1.png",
+    "bank/q-ch06-short_answer-013-prompt-1.png",
+    "bank/q-ch06-short_answer-014-answer-1.png",
+    "bank/q-ch06-short_answer-014-prompt-1.png",
+    "bank/q-ch06-short_answer-015-answer-1.png",
+    "bank/q-ch06-short_answer-015-prompt-1.png",
+    "bank/q-ch06-short_answer-016-answer-1.png",
+    "bank/q-ch06-short_answer-016-prompt-1.png",
+    "bank/q-ch06-short_answer-017-answer-1.png",
+    "bank/q-ch06-short_answer-017-prompt-1.png",
+    "bank/q-ch06-short_answer-018-answer-1.png",
+    "bank/q-ch06-short_answer-018-prompt-1.png",
+    "bank/q-ch06-short_answer-019-answer-1.png",
+    "bank/q-ch06-short_answer-019-prompt-1.png",
+    "bank/q-ch06-short_answer-020-answer-1.png",
+    "bank/q-ch06-short_answer-020-prompt-1.png",
+    "bank/q-ch06-single-001-answer-1.png",
+    "bank/q-ch06-single-001-prompt-1.png",
+    "bank/q-ch06-single-002-answer-1.png",
+    "bank/q-ch06-single-002-prompt-1.png",
+    "bank/q-ch06-single-003-answer-1.png",
+    "bank/q-ch06-single-003-prompt-1.png",
+    "bank/q-ch06-single-004-answer-1.png",
+    "bank/q-ch06-single-004-prompt-1.png",
+    "bank/q-ch06-single-005-answer-1.png",
+    "bank/q-ch06-single-005-prompt-1.png",
+    "bank/q-ch06-single-006-answer-1.png",
+    "bank/q-ch06-single-006-prompt-1.png",
+    "bank/q-ch06-single-007-answer-1.png",
+    "bank/q-ch06-single-007-prompt-1.png",
+    "bank/q-ch06-single-008-answer-1.png",
+    "bank/q-ch06-single-008-prompt-1.png",
+    "bank/q-ch06-single-008-prompt-2.png",
+    "bank/q-ch06-single-009-answer-1.png",
+    "bank/q-ch06-single-009-prompt-1.png",
+    "bank/q-ch06-single-010-answer-1.png",
+    "bank/q-ch06-single-010-prompt-1.png",
+    "bank/q-ch06-single-011-answer-1.png",
+    "bank/q-ch06-single-011-prompt-1.png",
+    "bank/q-ch06-single-012-answer-1.png",
+    "bank/q-ch06-single-012-prompt-1.png",
+    "bank/q-ch06-single-013-answer-1.png",
+    "bank/q-ch06-single-013-prompt-1.png",
+    "bank/q-ch06-single-014-answer-1.png",
+    "bank/q-ch06-single-014-prompt-1.png",
+    "bank/q-ch06-single-015-answer-1.png",
+    "bank/q-ch06-single-015-prompt-1.png",
+    "bank/q-ch06-single-016-answer-1.png",
+    "bank/q-ch06-single-016-prompt-1.png",
+    "bank/q-ch06-single-017-answer-1.png",
+    "bank/q-ch06-single-017-prompt-1.png",
+    "bank/q-ch06-single-018-answer-1.png",
+    "bank/q-ch06-single-018-prompt-1.png",
+    "bank/q-ch06-single-019-answer-1.png",
+    "bank/q-ch06-single-020-answer-1.png",
+    "bank/q-ch06-single-020-prompt-1.png",
+    "bank/q-ch06-single-021-answer-1.png",
+    "bank/q-ch06-single-021-prompt-1.png",
+    "bank/q-ch06-single-021-prompt-2.png",
+    "bank/q-ch07-essay-001-answer-1.png",
+    "bank/q-ch07-essay-001-prompt-1.png",
+    "bank/q-ch07-essay-002-answer-1.png",
+    "bank/q-ch07-essay-002-prompt-1.png",
+    "bank/q-ch07-essay-003-answer-1.png",
+    "bank/q-ch07-essay-003-prompt-1.png",
+    "bank/q-ch07-essay-004-answer-1.png",
+    "bank/q-ch07-essay-005-answer-1.png",
+    "bank/q-ch07-essay-006-answer-1.png",
+    "bank/q-ch07-essay-006-prompt-1.png",
+    "bank/q-ch07-essay-007-answer-1.png",
+    "bank/q-ch07-essay-007-prompt-1.png",
+    "bank/q-ch07-essay-008-answer-1.png",
+    "bank/q-ch07-essay-008-prompt-1.png",
+    "bank/q-ch07-essay-009-answer-1.png",
+    "bank/q-ch07-essay-009-prompt-1.png",
+    "bank/q-ch07-essay-010-answer-1.png",
+    "bank/q-ch07-essay-010-prompt-1.png",
+    "bank/q-ch07-essay-011-answer-1.png",
+    "bank/q-ch07-essay-011-prompt-1.png",
+    "bank/q-ch07-essay-012-answer-1.png",
+    "bank/q-ch07-essay-012-prompt-1.png",
+    "bank/q-ch07-short_answer-001-answer-1.png",
+    "bank/q-ch07-short_answer-001-prompt-1.png",
+    "bank/q-ch07-short_answer-001-prompt-2.png",
+    "bank/q-ch07-short_answer-002-answer-1.png",
+    "bank/q-ch07-short_answer-002-prompt-1.png",
+    "bank/q-ch07-short_answer-003-answer-1.png",
+    "bank/q-ch07-short_answer-003-prompt-1.png",
+    "bank/q-ch07-short_answer-004-answer-1.png",
+    "bank/q-ch07-short_answer-005-answer-1.png",
+    "bank/q-ch07-short_answer-006-answer-1.png",
+    "bank/q-ch07-short_answer-006-prompt-1.png",
+    "bank/q-ch07-short_answer-007-answer-1.png",
+    "bank/q-ch07-short_answer-007-prompt-1.png",
+    "bank/q-ch07-short_answer-008-answer-1.png",
+    "bank/q-ch07-short_answer-008-prompt-1.png",
+    "bank/q-ch07-short_answer-009-answer-1.png",
+    "bank/q-ch07-short_answer-009-prompt-1.png",
+    "bank/q-ch07-short_answer-010-answer-1.png",
+    "bank/q-ch07-short_answer-010-prompt-1.png",
+    "bank/q-ch07-short_answer-011-answer-1.png",
+    "bank/q-ch07-short_answer-011-prompt-1.png",
+    "bank/q-ch07-short_answer-011-prompt-2.png",
+    "bank/q-ch07-short_answer-012-answer-1.png",
+    "bank/q-ch07-short_answer-012-prompt-1.png",
+    "bank/q-ch07-short_answer-013-answer-1.png",
+    "bank/q-ch07-short_answer-013-prompt-1.png",
+    "bank/q-ch07-short_answer-014-answer-1.png",
+    "bank/q-ch07-short_answer-014-prompt-1.png",
+    "bank/q-ch07-short_answer-015-answer-1.png",
+    "bank/q-ch07-short_answer-015-prompt-1.png",
+    "bank/q-ch07-short_answer-016-answer-1.png",
+    "bank/q-ch07-short_answer-016-prompt-1.png",
+    "bank/q-ch07-short_answer-017-answer-1.png",
+    "bank/q-ch07-short_answer-017-prompt-1.png",
+    "bank/q-ch07-short_answer-018-answer-1.png",
+    "bank/q-ch07-short_answer-018-prompt-1.png",
+    "bank/q-ch07-short_answer-019-answer-1.png",
+    "bank/q-ch07-short_answer-019-prompt-1.png",
+    "bank/q-ch07-short_answer-020-answer-1.png",
+    "bank/q-ch07-short_answer-020-prompt-1.png",
+    "bank/q-ch07-single-001-answer-1.png",
+    "bank/q-ch07-single-001-prompt-1.png",
+    "bank/q-ch07-single-002-answer-1.png",
+    "bank/q-ch07-single-002-prompt-1.png",
+    "bank/q-ch07-single-003-answer-1.png",
+    "bank/q-ch07-single-003-prompt-1.png",
+    "bank/q-ch07-single-004-answer-1.png",
+    "bank/q-ch07-single-004-prompt-1.png",
+    "bank/q-ch07-single-005-answer-1.png",
+    "bank/q-ch07-single-005-prompt-1.png",
+    "bank/q-ch07-single-006-answer-1.png",
+    "bank/q-ch07-single-006-prompt-1.png",
+    "bank/q-ch07-single-007-answer-1.png",
+    "bank/q-ch07-single-007-prompt-1.png",
+    "bank/q-ch07-single-008-answer-1.png",
+    "bank/q-ch07-single-008-prompt-1.png",
+    "bank/q-ch07-single-008-prompt-2.png",
+    "bank/q-ch07-single-009-answer-1.png",
+    "bank/q-ch07-single-009-prompt-1.png",
+    "bank/q-ch07-single-010-answer-1.png",
+    "bank/q-ch07-single-010-prompt-1.png",
+    "bank/q-ch07-single-011-answer-1.png",
+    "bank/q-ch07-single-011-prompt-1.png",
+    "bank/q-ch07-single-012-answer-1.png",
+    "bank/q-ch07-single-012-prompt-1.png",
+    "bank/q-ch07-single-013-answer-1.png",
+    "bank/q-ch07-single-013-prompt-1.png",
+    "bank/q-ch07-single-014-answer-1.png",
+    "bank/q-ch07-single-014-prompt-1.png",
+    "bank/q-ch07-single-015-answer-1.png",
+    "bank/q-ch07-single-015-prompt-1.png",
+    "bank/q-ch07-single-016-answer-1.png",
+    "bank/q-ch07-single-016-prompt-1.png",
+    "bank/q-ch07-single-016-prompt-2.png",
+    "bank/q-ch07-single-017-answer-1.png",
+    "bank/q-ch07-single-017-prompt-1.png",
+    "bank/q-ch07-single-018-answer-1.png",
+    "bank/q-ch07-single-018-prompt-1.png",
+    "bank/q-ch07-single-019-answer-1.png",
+    "bank/q-ch07-single-019-prompt-1.png",
+    "bank/q-ch07-single-020-answer-1.png",
+    "bank/q-ch07-single-020-prompt-1.png",
+    "bank/q-ch07-single-021-answer-1.png",
+    "bank/q-ch07-single-021-prompt-1.png",
+    "bank/q-ch08-essay-001-answer-1.png",
+    "bank/q-ch08-essay-001-prompt-1.png",
+    "bank/q-ch08-essay-002-answer-1.png",
+    "bank/q-ch08-essay-003-answer-1.png",
+    "bank/q-ch08-essay-005-answer-1.png",
+    "bank/q-ch08-essay-005-prompt-1.png",
+    "bank/q-ch08-essay-006-answer-1.png",
+    "bank/q-ch08-essay-006-prompt-1.png",
+    "bank/q-ch08-essay-007-answer-1.png",
+    "bank/q-ch08-essay-007-prompt-1.png",
+    "bank/q-ch08-essay-008-answer-1.png",
+    "bank/q-ch08-essay-008-prompt-1.png",
+    "bank/q-ch08-essay-009-answer-1.png",
+    "bank/q-ch08-essay-009-prompt-1.png",
+    "bank/q-ch08-essay-011-answer-1.png",
+    "bank/q-ch08-essay-011-prompt-1.png",
+    "bank/q-ch08-short_answer-001-answer-1.png",
+    "bank/q-ch08-short_answer-002-answer-1.png",
+    "bank/q-ch08-short_answer-002-prompt-1.png",
+    "bank/q-ch08-short_answer-003-answer-1.png",
+    "bank/q-ch08-short_answer-003-prompt-1.png",
+    "bank/q-ch08-short_answer-004-answer-1.png",
+    "bank/q-ch08-short_answer-004-prompt-1.png",
+    "bank/q-ch08-short_answer-005-answer-1.png",
+    "bank/q-ch08-short_answer-005-prompt-1.png",
+    "bank/q-ch08-short_answer-006-answer-1.png",
+    "bank/q-ch08-short_answer-006-prompt-1.png",
+    "bank/q-ch08-short_answer-007-answer-1.png",
+    "bank/q-ch08-short_answer-007-prompt-1.png",
+    "bank/q-ch08-short_answer-008-answer-1.png",
+    "bank/q-ch08-short_answer-009-answer-1.png",
+    "bank/q-ch08-short_answer-010-answer-1.png",
+    "bank/q-ch08-short_answer-011-answer-1.png",
+    "bank/q-ch08-short_answer-012-answer-1.png",
+    "bank/q-ch08-short_answer-013-answer-1.png",
+    "bank/q-ch08-short_answer-014-answer-1.png",
+    "bank/q-ch08-short_answer-015-answer-1.png",
+    "bank/q-ch08-short_answer-016-answer-1.png",
+    "bank/q-ch08-short_answer-016-prompt-1.png",
+    "bank/q-ch08-short_answer-017-answer-1.png",
+    "bank/q-ch08-short_answer-017-prompt-1.png",
+    "bank/q-ch08-short_answer-018-answer-1.png",
+    "bank/q-ch08-short_answer-018-prompt-1.png",
+    "bank/q-ch08-short_answer-019-answer-1.png",
+    "bank/q-ch08-short_answer-020-answer-1.png",
+    "bank/q-ch08-short_answer-021-answer-1.png",
+    "bank/q-ch08-single-001-answer-1.png",
+    "bank/q-ch08-single-001-prompt-1.png",
+    "bank/q-ch08-single-002-answer-1.png",
+    "bank/q-ch08-single-002-prompt-1.png",
+    "bank/q-ch08-single-003-answer-1.png",
+    "bank/q-ch08-single-003-prompt-1.png",
+    "bank/q-ch08-single-004-answer-1.png",
+    "bank/q-ch08-single-004-prompt-1.png",
+    "bank/q-ch08-single-005-answer-1.png",
+    "bank/q-ch08-single-005-prompt-1.png",
+    "bank/q-ch08-single-006-answer-1.png",
+    "bank/q-ch08-single-006-prompt-1.png",
+    "bank/q-ch08-single-007-answer-1.png",
+    "bank/q-ch08-single-007-prompt-1.png",
+    "bank/q-ch08-single-008-answer-1.png",
+    "bank/q-ch08-single-008-prompt-1.png",
+    "bank/q-ch08-single-009-answer-1.png",
+    "bank/q-ch08-single-009-prompt-1.png",
+    "bank/q-ch08-single-010-answer-1.png",
+    "bank/q-ch08-single-010-prompt-1.png",
+    "bank/q-ch08-single-011-answer-1.png",
+    "bank/q-ch08-single-011-prompt-1.png",
+    "bank/q-ch08-single-012-answer-1.png",
+    "bank/q-ch08-single-013-answer-1.png",
+    "bank/q-ch08-single-013-prompt-1.png",
+    "bank/q-ch08-single-014-answer-1.png",
+    "bank/q-ch08-single-015-answer-1.png",
+    "bank/q-ch08-single-016-answer-1.png",
+    "bank/q-ch08-single-017-answer-1.png",
+    "bank/q-ch08-single-017-prompt-1.png",
+    "bank/q-ch08-single-017-prompt-2.png",
+    "bank/q-ch08-single-018-answer-1.png",
+    "bank/q-ch08-single-019-answer-1.png",
+    "bank/q-ch08-single-020-answer-1.png",
+    "bank/q-ch08-single-020-prompt-1.png",
+    "bank/q-ch08-single-021-answer-1.png",
+    "bank/q-ch08-single-021-prompt-1.png",
+    "bank/q-ch09-essay-001-answer-1.png",
+    "bank/q-ch09-essay-001-prompt-1.png",
+    "bank/q-ch09-essay-003-prompt-1.png",
+    "bank/q-ch09-essay-004-prompt-1.png",
+    "bank/q-ch09-essay-005-prompt-1.png",
+    "bank/q-ch09-essay-006-answer-1.png",
+    "bank/q-ch09-essay-006-prompt-1.png",
+    "bank/q-ch09-essay-007-answer-1.png",
+    "bank/q-ch09-essay-007-prompt-1.png",
+    "bank/q-ch09-essay-008-answer-1.png",
+    "bank/q-ch09-essay-008-prompt-1.png",
+    "bank/q-ch09-essay-009-answer-1.png",
+    "bank/q-ch09-essay-009-prompt-1.png",
+    "bank/q-ch09-essay-010-answer-1.png",
+    "bank/q-ch09-essay-010-prompt-1.png",
+    "bank/q-ch09-essay-011-answer-1.png",
+    "bank/q-ch09-essay-011-prompt-1.png",
+    "bank/q-ch09-essay-012-answer-1.png",
+    "bank/q-ch09-essay-012-prompt-1.png",
+    "bank/q-ch09-short_answer-001-answer-1.png",
+    "bank/q-ch09-short_answer-001-prompt-1.png",
+    "bank/q-ch09-short_answer-002-answer-1.png",
+    "bank/q-ch09-short_answer-002-prompt-1.png",
+    "bank/q-ch09-short_answer-003-answer-1.png",
+    "bank/q-ch09-short_answer-003-prompt-1.png",
+    "bank/q-ch09-short_answer-004-answer-1.png",
+    "bank/q-ch09-short_answer-004-prompt-1.png",
+    "bank/q-ch09-short_answer-005-prompt-1.png",
+    "bank/q-ch09-short_answer-006-answer-1.png",
+    "bank/q-ch09-short_answer-007-answer-1.png",
+    "bank/q-ch09-short_answer-008-answer-1.png",
+    "bank/q-ch09-short_answer-009-answer-1.png",
+    "bank/q-ch09-short_answer-010-answer-1.png",
+    "bank/q-ch09-short_answer-011-answer-1.png",
+    "bank/q-ch09-short_answer-011-prompt-1.png",
+    "bank/q-ch09-short_answer-012-answer-1.png",
+    "bank/q-ch09-short_answer-012-prompt-1.png",
+    "bank/q-ch09-short_answer-013-answer-1.png",
+    "bank/q-ch09-short_answer-014-answer-1.png",
+    "bank/q-ch09-short_answer-014-prompt-1.png",
+    "bank/q-ch09-short_answer-015-answer-1.png",
+    "bank/q-ch09-short_answer-015-prompt-1.png",
+    "bank/q-ch09-short_answer-016-answer-1.png",
+    "bank/q-ch09-short_answer-016-prompt-1.png",
+    "bank/q-ch09-short_answer-017-answer-1.png",
+    "bank/q-ch09-short_answer-017-prompt-1.png",
+    "bank/q-ch09-short_answer-017-prompt-2.png",
+    "bank/q-ch09-short_answer-018-answer-1.png",
+    "bank/q-ch09-short_answer-018-prompt-1.png",
+    "bank/q-ch09-short_answer-019-answer-1.png",
+    "bank/q-ch09-short_answer-019-prompt-1.png",
+    "bank/q-ch09-short_answer-020-answer-1.png",
+    "bank/q-ch09-short_answer-020-prompt-1.png",
+    "bank/q-ch09-single-001-answer-1.png",
+    "bank/q-ch09-single-001-prompt-1.png",
+    "bank/q-ch09-single-002-answer-1.png",
+    "bank/q-ch09-single-002-prompt-1.png",
+    "bank/q-ch09-single-003-answer-1.png",
+    "bank/q-ch09-single-003-prompt-1.png",
+    "bank/q-ch09-single-004-answer-1.png",
+    "bank/q-ch09-single-004-prompt-1.png",
+    "bank/q-ch09-single-005-answer-1.png",
+    "bank/q-ch09-single-005-prompt-1.png",
+    "bank/q-ch09-single-006-answer-1.png",
+    "bank/q-ch09-single-007-answer-1.png",
+    "bank/q-ch09-single-008-answer-1.png",
+    "bank/q-ch09-single-009-answer-1.png",
+    "bank/q-ch09-single-010-answer-1.png",
+    "bank/q-ch09-single-011-answer-1.png",
+    "bank/q-ch09-single-011-prompt-1.png",
+    "bank/q-ch09-single-012-answer-1.png",
+    "bank/q-ch09-single-012-prompt-1.png",
+    "bank/q-ch09-single-013-answer-1.png",
+    "bank/q-ch09-single-013-prompt-1.png",
+    "bank/q-ch09-single-014-answer-1.png",
+    "bank/q-ch09-single-014-prompt-1.png",
+    "bank/q-ch09-single-015-answer-1.png",
+    "bank/q-ch09-single-015-prompt-1.png",
+    "bank/q-ch09-single-016-answer-1.png",
+    "bank/q-ch09-single-016-prompt-1.png",
+    "bank/q-ch09-single-017-answer-1.png",
+    "bank/q-ch09-single-017-prompt-1.png",
+    "bank/q-ch09-single-018-answer-1.png",
+    "bank/q-ch09-single-018-prompt-1.png",
+    "bank/q-ch09-single-019-answer-1.png",
+    "bank/q-ch09-single-019-prompt-1.png",
+    "bank/q-ch09-single-020-answer-1.png",
+    "bank/q-ch09-single-020-prompt-1.png",
+    "bank/q-ch10-essay-001-answer-1.png",
+    "bank/q-ch10-essay-001-prompt-1.png",
+    "bank/q-ch10-essay-002-answer-1.png",
+    "bank/q-ch10-essay-002-prompt-1.png",
+    "bank/q-ch10-essay-003-answer-1.png",
+    "bank/q-ch10-essay-003-prompt-1.png",
+    "bank/q-ch10-essay-004-answer-1.png",
+    "bank/q-ch10-essay-004-prompt-1.png",
+    "bank/q-ch10-essay-005-answer-1.png",
+    "bank/q-ch10-essay-005-prompt-1.png",
+    "bank/q-ch10-short_answer-001-answer-1.png",
+    "bank/q-ch10-short_answer-001-prompt-1.png",
+    "bank/q-ch10-short_answer-002-answer-1.png",
+    "bank/q-ch10-short_answer-002-prompt-1.png",
+    "bank/q-ch10-short_answer-003-answer-1.png",
+    "bank/q-ch10-short_answer-003-prompt-1.png",
+    "bank/q-ch10-short_answer-004-answer-1.png",
+    "bank/q-ch10-short_answer-004-prompt-1.png",
+    "bank/q-ch10-short_answer-005-answer-1.png",
+    "bank/q-ch10-short_answer-005-prompt-1.png",
+    "bank/q-ch10-short_answer-006-answer-1.png",
+    "bank/q-ch10-short_answer-006-prompt-1.png",
+    "bank/q-ch10-short_answer-007-answer-1.png",
+    "bank/q-ch10-short_answer-007-prompt-1.png",
+    "bank/q-ch10-short_answer-008-answer-1.png",
+    "bank/q-ch10-short_answer-008-prompt-1.png",
+    "bank/q-ch10-short_answer-009-answer-1.png",
+    "bank/q-ch10-short_answer-009-prompt-1.png",
+    "bank/q-ch10-short_answer-010-answer-1.png",
+    "bank/q-ch10-short_answer-010-prompt-1.png",
+    "bank/q-ch10-short_answer-011-answer-1.png",
+    "bank/q-ch10-short_answer-011-prompt-1.png",
+    "bank/q-ch10-short_answer-012-answer-1.png",
+    "bank/q-ch10-short_answer-012-prompt-1.png",
+    "bank/q-ch10-short_answer-013-answer-1.png",
+    "bank/q-ch10-short_answer-013-prompt-1.png",
+    "bank/q-ch10-short_answer-014-answer-1.png",
+    "bank/q-ch10-short_answer-014-prompt-1.png",
+    "bank/q-ch10-short_answer-015-answer-1.png",
+    "bank/q-ch10-short_answer-015-prompt-1.png",
+    "bank/q-ch10-short_answer-016-answer-1.png",
+    "bank/q-ch10-short_answer-016-prompt-1.png",
+    "bank/q-ch10-short_answer-017-answer-1.png",
+    "bank/q-ch10-short_answer-017-prompt-1.png",
+    "bank/q-ch10-short_answer-018-answer-1.png",
+    "bank/q-ch10-short_answer-018-prompt-1.png",
+    "bank/q-ch10-short_answer-019-answer-1.png",
+    "bank/q-ch10-short_answer-019-prompt-1.png",
+    "bank/q-ch10-short_answer-020-answer-1.png",
+    "bank/q-ch10-short_answer-020-prompt-1.png",
+    "bank/q-ch10-short_answer-021-answer-1.png",
+    "bank/q-ch10-short_answer-021-prompt-1.png",
+    "bank/q-ch10-single-001-answer-1.png",
+    "bank/q-ch10-single-001-prompt-1.png",
+    "bank/q-ch10-single-002-answer-1.png",
+    "bank/q-ch10-single-002-prompt-1.png",
+    "bank/q-ch10-single-003-answer-1.png",
+    "bank/q-ch10-single-003-prompt-1.png",
+    "bank/q-ch10-single-004-answer-1.png",
+    "bank/q-ch10-single-004-prompt-1.png",
+    "bank/q-ch10-single-005-answer-1.png",
+    "bank/q-ch10-single-005-prompt-1.png",
+    "bank/q-ch10-single-006-answer-1.png",
+    "bank/q-ch10-single-006-prompt-1.png",
+    "bank/q-ch10-single-007-answer-1.png",
+    "bank/q-ch10-single-007-prompt-1.png",
+    "bank/q-ch10-single-007-prompt-2.png",
+    "bank/q-ch10-single-008-answer-1.png",
+    "bank/q-ch10-single-008-prompt-1.png",
+    "bank/q-ch10-single-009-answer-1.png",
+    "bank/q-ch10-single-009-prompt-1.png",
+    "bank/q-ch10-single-010-answer-1.png",
+    "bank/q-ch10-single-010-prompt-1.png",
+    "bank/q-ch10-single-011-answer-1.png",
+    "bank/q-ch10-single-011-prompt-1.png",
+    "bank/q-ch10-single-012-answer-1.png",
+    "bank/q-ch10-single-012-prompt-1.png",
+    "bank/q-ch10-single-013-answer-1.png",
+    "bank/q-ch10-single-013-prompt-1.png",
+    "bank/q-ch10-single-014-answer-1.png",
+    "bank/q-ch10-single-014-prompt-1.png",
+    "bank/q-ch10-single-015-answer-1.png",
+    "bank/q-ch10-single-015-prompt-1.png",
+    "bank/q-ch10-single-016-answer-1.png",
+    "bank/q-ch10-single-016-prompt-1.png",
+    "bank/q-ch10-single-017-answer-1.png",
+    "bank/q-ch10-single-017-prompt-1.png",
+    "bank/q-ch10-single-018-answer-1.png",
+    "bank/q-ch10-single-018-prompt-1.png",
+    "bank/q-ch10-single-019-answer-1.png",
+    "bank/q-ch10-single-019-prompt-1.png",
+    "bank/q-ch10-single-020-answer-1.png",
+    "bank/q-ch10-single-020-prompt-1.png",
+    "bank/q-ch10-single-021-answer-1.png",
+    "bank/q-ch10-single-021-prompt-1.png",
+    "bank/q-ch11-essay-001-answer-1.png",
+    "bank/q-ch11-essay-001-prompt-1.png",
+    "bank/q-ch11-essay-002-answer-1.png",
+    "bank/q-ch11-essay-002-prompt-1.png",
+    "bank/q-ch11-essay-003-answer-1.png",
+    "bank/q-ch11-essay-003-prompt-1.png",
+    "bank/q-ch11-essay-006-answer-1.png",
+    "bank/q-ch11-essay-006-prompt-1.png",
+    "bank/q-ch11-essay-007-answer-1.png",
+    "bank/q-ch11-essay-007-prompt-1.png",
+    "bank/q-ch11-essay-008-answer-1.png",
+    "bank/q-ch11-essay-009-answer-1.png",
+    "bank/q-ch11-essay-009-prompt-1.png",
+    "bank/q-ch11-essay-010-answer-1.png",
+    "bank/q-ch11-essay-010-prompt-1.png",
+    "bank/q-ch11-essay-011-answer-1.png",
+    "bank/q-ch11-essay-011-prompt-1.png",
+    "bank/q-ch11-essay-012-answer-1.png",
+    "bank/q-ch11-essay-012-prompt-1.png",
+    "bank/q-ch11-short_answer-001-answer-1.png",
+    "bank/q-ch11-short_answer-001-prompt-1.png",
+    "bank/q-ch11-short_answer-002-answer-1.png",
+    "bank/q-ch11-short_answer-002-prompt-1.png",
+    "bank/q-ch11-short_answer-003-answer-1.png",
+    "bank/q-ch11-short_answer-003-prompt-1.png",
+    "bank/q-ch11-short_answer-004-answer-1.png",
+    "bank/q-ch11-short_answer-004-prompt-1.png",
+    "bank/q-ch11-short_answer-005-answer-1.png",
+    "bank/q-ch11-short_answer-005-prompt-1.png",
+    "bank/q-ch11-short_answer-005-prompt-2.png",
+    "bank/q-ch11-short_answer-006-answer-1.png",
+    "bank/q-ch11-short_answer-007-answer-1.png",
+    "bank/q-ch11-short_answer-008-answer-1.png",
+    "bank/q-ch11-short_answer-008-prompt-1.png",
+    "bank/q-ch11-short_answer-009-answer-1.png",
+    "bank/q-ch11-short_answer-010-answer-1.png",
+    "bank/q-ch11-short_answer-011-answer-1.png",
+    "bank/q-ch11-short_answer-012-answer-1.png",
+    "bank/q-ch11-short_answer-013-answer-1.png",
+    "bank/q-ch11-short_answer-014-answer-1.png",
+    "bank/q-ch11-short_answer-014-prompt-1.png",
+    "bank/q-ch11-short_answer-015-answer-1.png",
+    "bank/q-ch11-short_answer-015-prompt-1.png",
+    "bank/q-ch11-short_answer-016-answer-1.png",
+    "bank/q-ch11-short_answer-017-answer-1.png",
+    "bank/q-ch11-short_answer-017-prompt-1.png",
+    "bank/q-ch11-short_answer-017-prompt-2.png",
+    "bank/q-ch11-short_answer-018-answer-1.png",
+    "bank/q-ch11-short_answer-018-prompt-1.png",
+    "bank/q-ch11-single-001-answer-1.png",
+    "bank/q-ch11-single-001-prompt-1.png",
+    "bank/q-ch11-single-002-answer-1.png",
+    "bank/q-ch11-single-002-prompt-1.png",
+    "bank/q-ch11-single-003-answer-1.png",
+    "bank/q-ch11-single-003-prompt-1.png",
+    "bank/q-ch11-single-004-answer-1.png",
+    "bank/q-ch11-single-004-prompt-1.png",
+    "bank/q-ch11-single-005-answer-1.png",
+    "bank/q-ch11-single-006-answer-1.png",
+    "bank/q-ch11-single-007-answer-1.png",
+    "bank/q-ch11-single-007-prompt-1.png",
+    "bank/q-ch11-single-008-answer-1.png",
+    "bank/q-ch11-single-008-prompt-1.png",
+    "bank/q-ch11-single-009-answer-1.png",
+    "bank/q-ch11-single-009-prompt-1.png",
+    "bank/q-ch11-single-010-answer-1.png",
+    "bank/q-ch11-single-010-prompt-1.png",
+    "bank/q-ch11-single-011-answer-1.png",
+    "bank/q-ch11-single-011-prompt-1.png",
+    "bank/q-ch11-single-012-answer-1.png",
+    "bank/q-ch11-single-013-answer-1.png",
+    "bank/q-ch11-single-013-prompt-1.png",
+    "bank/q-ch11-single-014-answer-1.png",
+    "bank/q-ch11-single-015-answer-1.png",
+    "bank/q-ch11-single-016-answer-1.png",
+    "bank/q-ch11-single-017-answer-1.png",
+    "bank/q-ch11-single-017-prompt-1.png",
+    "bank/q-ch11-single-018-answer-1.png",
+    "bank/q-ch11-single-018-prompt-1.png",
+    "bank/q-ch11-single-019-answer-1.png",
+    "bank/q-ch11-single-019-prompt-1.png",
+    "bank/q-ch11-single-020-answer-1.png",
+    "bank/q-ch11-single-020-prompt-1.png",
+    "bank/q-ch11-single-021-answer-1.png",
+    "bank/q-ch11-single-021-prompt-1.png",
+    "bank/q-ch12-essay-001-answer-1.png",
+    "bank/q-ch12-essay-001-prompt-1.png",
+    "bank/q-ch12-essay-002-answer-1.png",
+    "bank/q-ch12-essay-002-prompt-1.png",
+    "bank/q-ch12-essay-003-answer-1.png",
+    "bank/q-ch12-essay-003-prompt-1.png",
+    "bank/q-ch12-essay-004-prompt-1.png",
+    "bank/q-ch12-essay-005-prompt-1.png",
+    "bank/q-ch12-essay-006-answer-1.png",
+    "bank/q-ch12-essay-007-prompt-1.png",
+    "bank/q-ch12-essay-008-answer-1.png",
+    "bank/q-ch12-essay-008-prompt-1.png",
+    "bank/q-ch12-essay-010-answer-1.png",
+    "bank/q-ch12-essay-010-prompt-1.png",
+    "bank/q-ch12-essay-011-answer-1.png",
+    "bank/q-ch12-essay-011-prompt-1.png",
+    "bank/q-ch12-short_answer-001-answer-1.png",
+    "bank/q-ch12-short_answer-001-prompt-1.png",
+    "bank/q-ch12-short_answer-001-prompt-2.png",
+    "bank/q-ch12-short_answer-002-answer-1.png",
+    "bank/q-ch12-short_answer-002-prompt-1.png",
+    "bank/q-ch12-short_answer-003-answer-1.png",
+    "bank/q-ch12-short_answer-003-prompt-1.png",
+    "bank/q-ch12-short_answer-004-answer-1.png",
+    "bank/q-ch12-short_answer-004-prompt-1.png",
+    "bank/q-ch12-short_answer-005-answer-1.png",
+    "bank/q-ch12-short_answer-006-answer-1.png",
+    "bank/q-ch12-short_answer-007-answer-1.png",
+    "bank/q-ch12-short_answer-008-answer-1.png",
+    "bank/q-ch12-short_answer-008-prompt-1.png",
+    "bank/q-ch12-short_answer-009-answer-1.png",
+    "bank/q-ch12-short_answer-009-prompt-1.png",
+    "bank/q-ch12-short_answer-009-prompt-2.png",
+    "bank/q-ch12-short_answer-010-answer-1.png",
+    "bank/q-ch12-short_answer-010-prompt-1.png",
+    "bank/q-ch12-short_answer-011-answer-1.png",
+    "bank/q-ch12-short_answer-012-answer-1.png",
+    "bank/q-ch12-short_answer-014-answer-1.png",
+    "bank/q-ch12-short_answer-015-answer-1.png",
+    "bank/q-ch12-short_answer-015-prompt-1.png",
+    "bank/q-ch12-short_answer-015-prompt-2.png",
+    "bank/q-ch12-short_answer-016-answer-1.png",
+    "bank/q-ch12-short_answer-016-prompt-1.png",
+    "bank/q-ch12-short_answer-017-answer-1.png",
+    "bank/q-ch12-short_answer-017-prompt-1.png",
+    "bank/q-ch12-short_answer-018-answer-1.png",
+    "bank/q-ch12-short_answer-018-prompt-1.png",
+    "bank/q-ch12-short_answer-019-answer-1.png",
+    "bank/q-ch12-short_answer-019-prompt-1.png",
+    "bank/q-ch12-short_answer-020-answer-1.png",
+    "bank/q-ch12-short_answer-020-prompt-1.png",
+    "bank/q-ch12-single-001-answer-1.png",
+    "bank/q-ch12-single-002-answer-1.png",
+    "bank/q-ch12-single-002-prompt-1.png",
+    "bank/q-ch12-single-003-answer-1.png",
+    "bank/q-ch12-single-003-prompt-1.png",
+    "bank/q-ch12-single-004-answer-1.png",
+    "bank/q-ch12-single-005-answer-1.png",
+    "bank/q-ch12-single-006-answer-1.png",
+    "bank/q-ch12-single-007-answer-1.png",
+    "bank/q-ch12-single-008-answer-1.png",
+    "bank/q-ch12-single-008-prompt-1.png",
+    "bank/q-ch12-single-009-answer-1.png",
+    "bank/q-ch12-single-010-answer-1.png",
+    "bank/q-ch12-single-010-prompt-1.png",
+    "bank/q-ch12-single-011-answer-1.png",
+    "bank/q-ch12-single-012-answer-1.png",
+    "bank/q-ch12-single-013-answer-1.png",
+    "bank/q-ch12-single-013-prompt-1.png",
+    "bank/q-ch12-single-014-answer-1.png",
+    "bank/q-ch12-single-014-prompt-1.png",
+    "bank/q-ch12-single-015-answer-1.png",
+    "bank/q-ch12-single-015-prompt-1.png",
+    "bank/q-ch12-single-016-answer-1.png",
+    "bank/q-ch12-single-017-answer-1.png",
+    "bank/q-ch12-single-018-answer-1.png",
+    "bank/q-ch12-single-018-prompt-1.png",
+    "bank/q-ch12-single-019-answer-1.png",
+    "bank/q-ch12-single-019-prompt-1.png",
+    "bank/q-ch12-single-020-answer-1.png",
+    "bank/q-ch12-single-020-prompt-1.png"
+  ],
+  "restored_text_options": [
+    "q-ch02-single-004",
+    "q-ch02-single-007",
+    "q-ch02-single-015",
+    "q-ch02-single-016",
+    "q-ch02-single-018",
+    "q-ch02-single-019",
+    "q-ch02-single-020",
+    "q-ch03-single-020",
+    "q-ch05-single-005",
+    "q-ch05-single-006",
+    "q-ch05-single-007",
+    "q-ch05-single-020",
+    "q-ch06-single-001",
+    "q-ch06-single-004",
+    "q-ch06-single-008",
+    "q-ch06-single-009",
+    "q-ch06-single-014",
+    "q-ch06-single-018",
+    "q-ch06-single-020",
+    "q-ch06-single-021",
+    "q-ch07-single-013",
+    "q-ch07-single-019",
+    "q-ch07-single-020",
+    "q-ch08-single-005",
+    "q-ch08-single-006",
+    "q-ch08-single-013",
+    "q-ch08-single-017",
+    "q-ch11-single-013",
+    "q-ch11-single-017",
+    "q-ch11-single-019",
+    "q-ch12-single-008",
+    "q-ch12-single-015",
+    "q-ch12-single-019"
+  ]
+}

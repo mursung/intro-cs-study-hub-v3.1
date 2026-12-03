@@ -1,0 +1,3581 @@
+{
+  "chapter": {
+    "code": "tb12",
+    "title": "计算理论（补充题库）",
+    "order_no": 12
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch12-single-001",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following Bare Bones programs is self-terminating?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 114 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-001-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-001",
+      "order_no": 0,
+      "source_pdf_page": 114
+    },
+    {
+      "question_id": "q-ch12-single-002",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "An unsolvable problem is a problem for which",
+      "options": [
+        {
+          "label": "A",
+          "text": "no solution exists.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "no one knows the solution.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "no algorithm exists for finding the solution.",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "no one wants to known the solution.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 114 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-002",
+      "order_no": 1,
+      "source_pdf_page": 114
+    },
+    {
+      "question_id": "q-ch12-single-003",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Turing machines represent",
+      "options": [
+        {
+          "label": "A",
+          "text": "an effort to define the limits of algorithmic systems.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "a class of machines that can compute very little.",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "a class of machines that are now out of date and no longer important.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "a class of machines that can compute all functions.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 114 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "needs_review",
+      "review_notes": "原参考答案 B 与图灵机的通用计算模型不符；此题答案待教师复核，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-003",
+      "order_no": 2,
+      "source_pdf_page": 114
+    },
+    {
+      "question_id": "q-ch12-single-004",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What action is performed by the Turing machine described below?\nCurrent Current Value Direction New\nstate cell content to write to move state\nSTART * * left X\nX 1 0 left X\nX 0 0 right Y\nY 0 0 right Y\nY * * no move HALT",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 114 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-004",
+      "order_no": 3,
+      "source_pdf_page": 114
+    },
+    {
+      "question_id": "q-ch12-single-005",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What action is performed by the Turing machine described below?\nCurrent Current Value Direction New\nstate cell content to write to move state\nSTART * * left X\nX 1 1 left X\nX 0 * right Y\nY 1 1 right Y\nY * * no move HALT",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 114 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-005-prompt-1.png",
+        "bank/q-ch12-single-005-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-005",
+      "order_no": 4,
+      "source_pdf_page": 114
+    },
+    {
+      "question_id": "q-ch12-single-006",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Suppose the variables X and Y in the following Bare Bones program have the values 3 and 2,\nrespectively, when execution begins.\nclear Z;\nwhile X not 0 do;\nwhile Y not 0 do;\ndecr Y;\nincr Z;\nend;\nincr Z;\ndecr X;\nend;\nWhat will be the value of Z when the program terminates?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 115 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-006",
+      "order_no": 5,
+      "source_pdf_page": 115
+    },
+    {
+      "question_id": "q-ch12-single-007",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following best describes what the following Bare Bones program does?\ncopy X to Z;\nclear X;\nincr X;\nwhile Z not 0 do;\nclear X;\ndecr Z;\nend;",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 115 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "needs_review",
+      "review_notes": "按所列程序，X 初值为 0 时结果为 1，否则结果为 0，对应 C；原答案为 B。保留原答案并提示，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-single-007-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-007",
+      "order_no": 6,
+      "source_pdf_page": 115
+    },
+    {
+      "question_id": "q-ch12-single-008",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following statements is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If a problem can be solved by a Bare Bones program, then it can be solved by a Turing machine.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "If a problem can be solved by a Turing machine, then it can be solved by a Bare Bones program.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "The halting problem cannot be solved by a Bare Bones program.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "The halting problem can be solved only by using a universal programming language.",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 115 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-008",
+      "order_no": 7,
+      "source_pdf_page": 115
+    },
+    {
+      "question_id": "q-ch12-single-009",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following statements is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-009-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-single-009",
+      "order_no": 8,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-010",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following systems does not process the same computational capabilities as the others?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Turing machines",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Universal programming languages",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Algebraic expressions",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "The Bare Bones language",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-010",
+      "order_no": 9,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-011",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What is the time complexity of the problem of searching for a particular entry in a list?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(lg n)",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Θ(n)",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Θ(n lg n)",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Θ(n2)",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-011-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-011",
+      "order_no": 10,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-012",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What is the time complexity of the problem of sorting a list?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(lg n)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Θ(n)",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Θ(n lg n)",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Θ(n2)",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-012",
+      "order_no": 11,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-013",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following questions has not yet been answered by researchers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Is P contained in NP?",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Is NP contained in P?",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Are all the problems in NP solvable?",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Are all the problems in P solvable?",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-013",
+      "order_no": 12,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-014",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The class of problems known as NP is so named because it is composed of which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Non-polynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Non-programmable problems",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Non-universal problems",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Non-deterministic polynomial problems",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-014",
+      "order_no": 13,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-015",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following algorithms represents an optimal solution (in terms of time complexity) for\nsorting a list?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insertion sort",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Bubble sort",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Selection sort",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Merge sort",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 116 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-015",
+      "order_no": 14,
+      "source_pdf_page": 116
+    },
+    {
+      "question_id": "q-ch12-single-016",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the most precise classification of a problem X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X is in NP.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "X is in P.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "X is in O(n2).",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "X is in Θ(n2).",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-016",
+      "order_no": 15,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-single-017",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If a solution with time complexity Θ(n2) is known to exist, then the problem is known to be in which of\nthe following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(n2)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "O(n2)",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Θ(n3)",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Θ(n)",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch12-single-017-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-017",
+      "order_no": 16,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-single-018",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The precise time complexity of which of the following problems has not yet been established by\nresearchers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sorting a list",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Searching through a list for a particular entry",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "The traveling salesman problem",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Listing all possible subcommittees within a given committee",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-018",
+      "order_no": 17,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-single-019",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If an RSA public key encryption system were based on the primes p = 3 and q = 7, which of the\nfollowing pairs of values would be suitable for the encryption and decryption keys e and d?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 and 6",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "5 and 29",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "4 and 9",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "7 and 23",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-019",
+      "order_no": 18,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-single-020",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following sets of values constitutes a valid RSA public key encryption system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = 5, q = 11, n = 55, e = 17, d = 13",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "p = 5, q = 11, n = 83, e = 17, d = 13",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "p = 5, q = 11, n = 83, e = 10, d = 13",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "p = 5, q = 11, n = 55, e = 10, d = 13",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-single-020",
+      "order_no": 19,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-short_answer-001",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A _______________ is a relationship between input and output values such that any input is associated\nwith only one output. If the output can be determined algorithmically from the input, the relationship is\nsaid to be _______________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "function, computable",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 117 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-001",
+      "order_no": 20,
+      "source_pdf_page": 117
+    },
+    {
+      "question_id": "q-ch12-short_answer-002",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify a problem that does not have an algorithmic solution.\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The most likely answer is the halting problem.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 118 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-002",
+      "order_no": 21,
+      "source_pdf_page": 118
+    },
+    {
+      "question_id": "q-ch12-short_answer-003",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Give an example of a universal programming language.\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The most likely answer is Bare Bones although almost any programming language is universal\nand thus a correct answer.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 118 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-003",
+      "order_no": 22,
+      "source_pdf_page": 118
+    },
+    {
+      "question_id": "q-ch12-short_answer-004",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place a T in the blank before each of the following statements that are true. Leave the other blanks blank.\n_____ All Bare Bones programs that do not contain a while statement are self-terminating.\n_____ All Bare Bones programs that contain a while statement are not self-terminating.\n_____ Some Bare Bones programs are both self-terminating and not self-terminating.\n_____ No Bare Bones program is both self-terminating and not self-terminating.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and fourth",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 118 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-004",
+      "order_no": 23,
+      "source_pdf_page": 118
+    },
+    {
+      "question_id": "q-ch12-short_answer-005",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the variable X in the following Bare Bones program has the value 3 when execution begins.\nclear Y;\ndecr X;\nwhile X not 0 do;\ndecr X;\nincr Y;\nend;\nA. What will be the value of X when the program terminates?\n_________\nB. What will be the value of Y when the program terminates?\n_________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 0 B. 2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 118 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-005-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-005",
+      "order_no": 24,
+      "source_pdf_page": 118
+    },
+    {
+      "question_id": "q-ch12-short_answer-006",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the variables X and Y in the following Bare Bones program have the values 3 and 2,\nrespectively, when execution begins. What will be the value of Z when the program terminates?\n_________\nclear Z;\nwhile X not 0 do;\ndecr X;\nincr Z;\nend;\nwhile Y not 0 do;\ndecr Y;\nincr Z;\nend;",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "5",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 118 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-006-prompt-1.png",
+        "bank/q-ch12-short_answer-006-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-006",
+      "order_no": 25,
+      "source_pdf_page": 118
+    },
+    {
+      "question_id": "q-ch12-short_answer-007",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the variables X and Y in the following Bare Bones program have the values 3 and 2,\nrespectively, when execution begins. What will be the value of Z when the program terminates?\n_________\nclear Z;\nwhile X not 0 do;\nclear W;\nwhile Y not 0 do;\ndecr Y;\nincr W;\nend;\nwhile W not 0 do;\nincr Z;\nincr Y;\ndecr W;\nend;\ndecr X;\nincr Z;\nend;",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "6",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 119 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-007-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-007",
+      "order_no": 26,
+      "source_pdf_page": 119
+    },
+    {
+      "question_id": "q-ch12-short_answer-008",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an F in the blank before each of the following statements that are false. Leave the other blanks\nblank.\n_____ No one has discovered a problem that cannot be solved by a Turing machine.\n_____ The Bare Bones programming language would not be a universal language if the\nclear\nstatement were removed.\n_____ The only problem that cannot be solved by a Turing machine is the halting problem.\n_____ Some problems cannot be solved by any Turing machine.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First, second, and third",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 119 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-008",
+      "order_no": 27,
+      "source_pdf_page": 119
+    },
+    {
+      "question_id": "q-ch12-short_answer-009",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the blank before each of the following statements that contradict the Church-Turing thesis.\nLeave the other blanks blank.\n_____ All functions are computable.\n_____ Some functions that are not computable by Turing machines are computable by other\nmeans.\n_____ All computable functions are Turing-computable.\n_____ Some problems cannot be solved by any Turing machine.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and second",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 119 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-009",
+      "order_no": 28,
+      "source_pdf_page": 119
+    },
+    {
+      "question_id": "q-ch12-short_answer-010",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Give an example of a problem in NP that may not be in P.\n______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The traveling salesman problem is one answer. (The knapsack problem is also mentioned in\nthe text.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-010",
+      "order_no": 29,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-011",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A. Give an example of an algorithm for sorting a list with time complexity in Θ(n2).\n______________________\nB. Give an example of an algorithm for sorting a list with time complexity in Θ(n lg n).\n______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. insertion sort B. merge sort",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-011-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-011",
+      "order_no": 30,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-012",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the blank before each of the following statements that guarantees that a problem is in P.\n_____ The problem is in O(n2).\n_____ The problem is in O(2n).\n_____ The problem is in O(lg n).\n_____ The problem is in O(n3).",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First, third, and fourth",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-012",
+      "order_no": 31,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-013",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List the following complexity classes in order of increasing complexity.\nΘ(n3) Θ(2n) Θ(lg n) Θ(n)\n___________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Θ(lg n), Θ(n), Θ(n3), Θ(2n)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-013-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch12-short_answer-013-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-013",
+      "order_no": 32,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-014",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose a problem in Θ(n3) has been solved in 1 second. How long should you expect the same\nmachine to require to solve a new instance of the problem with input that is twice the size as before?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "8 seconds",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-short_answer-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-014",
+      "order_no": 33,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-015",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List the letters associated with the following problems in the order of increasing complexity of the\nproblems.\nA. Sorting a list\nB. The halting problem\nC. Searching through a list for a particular entry\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "C, A, B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 120 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-015",
+      "order_no": 34,
+      "source_pdf_page": 120
+    },
+    {
+      "question_id": "q-ch12-short_answer-016",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Complete the following sentence.\nAn NP-complete problem is a problem in NP for which ___________________________\n_________________________________________________________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "… the existence of a deterministic polynomial time solution would imply that P = NP.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 121 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-016",
+      "order_no": 35,
+      "source_pdf_page": 121
+    },
+    {
+      "question_id": "q-ch12-short_answer-017",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place a T in the blank before each of the following statements that are true. Leave the other blanks\nblank.\n_____ P is contained in NP.\n_____ All solvable problems are in P.\n_____ The traveling salesman problem is in NP.\n_____ The traveling salesman problem is not solvable.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and third",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 121 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-017",
+      "order_no": 36,
+      "source_pdf_page": 121
+    },
+    {
+      "question_id": "q-ch12-short_answer-018",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If we were using RSA encryption with the public keys n = 91 and e = 5, what would be the encrypted\nversion of the message whose bit pattern is 11?\n__________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "111101 (which is binary for 61)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 121 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-018",
+      "order_no": 37,
+      "source_pdf_page": 121
+    },
+    {
+      "question_id": "q-ch12-short_answer-019",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If we were using RSA encryption with the private keys n = 133 and d = 5, what would be the decrypted\nversion of the encrypted message whose bit pattern is 11?\n__________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1101110 (which is binary for 110)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 121 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-019",
+      "order_no": 38,
+      "source_pdf_page": 121
+    },
+    {
+      "question_id": "q-ch12-short_answer-020",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If the prime numbers underlying an RSA encryption system are small, the system is not secure. For\nexample, suppose you were told that the public keys of a system were n = 15 and e = 13.\nA. What are the two prime numbers on which the system is based?\n_______ ________\nB. What is the value of the decryption key d?\n_______",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 3 and 5 B. 5",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 121 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-short_answer-020",
+      "order_no": 39,
+      "source_pdf_page": 121
+    },
+    {
+      "question_id": "q-ch12-essay-001",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "State the Church-Turing thesis.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The Turing-computable functions are the same as the computable functions.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-001",
+      "order_no": 40,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-essay-002",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What was Alan Turing’s purpose when developing the concept of the Turing machine?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The purpose was to design a system that could compute any computable function.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-002",
+      "order_no": 41,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-essay-003",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is a universal programming language?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A universal programming language is a programming language with which a solution to any\nsolvable problem can be expressed.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-003",
+      "order_no": 42,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-essay-004",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Write a sequence of statements in the Bare Bones language that is equivalent to the statement\nif X not 0 then S1 else S2\nwhere S1 and S2 are sequences of Bare Bones statements.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One solution would be the following:\ncopy X to Y;\nclear Z;\nincr Z;\nwhile Y not 0 do;\nS1;\nclear Y;\nclear Z;\nend;\nwhile Z not 0 do;\nS2;\nclear Z;\nend;",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch12-essay-004-answer-1.png",
+        "bank/q-ch12-essay-004-answer-2.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-004",
+      "order_no": 43,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-essay-005",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Write a program in Bare Bones that will add one to the variable X if X is not 0 and leave X unchanged\notherwise.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One solution would be the following:\ncopy X to Z;\nwhile Z not 0 do;\nincr X;\nclear Z;\nend;",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 123 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch12-essay-005-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-005",
+      "order_no": 44,
+      "source_pdf_page": 123
+    },
+    {
+      "question_id": "q-ch12-essay-006",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Is the following Bare Bones program self-terminating? Explain your answer.\ncopy X to Z;\ndecr Z;\nwhile Z not 0 do;\ndecr Z;\ndecr X;\nend;\nwhile X not 0 do;\nend;",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "No. If the program is run with X and Z containing the program’s encoded value, then the last\nloop will be reached with the variable X assigned the value 1 so the last loop will execute forever.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 123 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-essay-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-essay-006",
+      "order_no": 45,
+      "source_pdf_page": 123
+    },
+    {
+      "question_id": "q-ch12-essay-007",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Write a program in Bare Bones that terminates with the variable Z equal to 1 if the variables X and Y\nstart with non-zero values and with Z equal to 0 otherwise.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One solution would be the following:\nclear Z;\ncopy X to V;\ncopy Y to W;\nwhile V not 0 do;\nwhile W not 0 do;\nincr Z;\nclear W;\nend;\nclear V;\nend;",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 123 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch12-essay-007-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-007",
+      "order_no": 46,
+      "source_pdf_page": 123
+    },
+    {
+      "question_id": "q-ch12-essay-008",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between time complexity and space complexity.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Time complexity measures the amount of time required to solve a problem. Space complexity\nmeasures the amount of storage space required to solve a problem.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 123 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-008",
+      "order_no": 47,
+      "source_pdf_page": 123
+    },
+    {
+      "question_id": "q-ch12-essay-009",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Is a problem in O(n3) more complex than a problem in O(n2)? Explain your answer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Not necessarily. To say that problem is in O(n3) merely means that it is no more complex\nthan Θ(n3). Thus, a problem in O(n3) may actually be in Θ(n).",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 124 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch12-essay-009-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch12-essay-009-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch12-essay-009",
+      "order_no": 48,
+      "source_pdf_page": 124
+    },
+    {
+      "question_id": "q-ch12-essay-010",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Are all problems in P solvable in a reasonable amount of time? Explain your answer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "No. Simply because the time complexity of a problem is bounded by a polynomial does not\nmean that the problem can be solved quickly. If the degree of the polynomial is large, the time required\ncould be enormous—even for small inputs.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 124 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-010",
+      "order_no": 49,
+      "source_pdf_page": 124
+    },
+    {
+      "question_id": "q-ch12-essay-011",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Why is a public key encryption system based on the RSA algorithm secure?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It is secure because no one knows a fast way to find the prime factors of the public key n.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 124 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-essay-011",
+      "order_no": 50,
+      "source_pdf_page": 124
+    },
+    {
+      "question_id": "q-ch12-matching-001",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A relationship between input and output values that can be determined algorithmically",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "computable function",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-001",
+      "order_no": 51,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-002",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An elementary, yet universal, computing device",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "Turing machine",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-002",
+      "order_no": 52,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-003",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The conjecture that the Turing-computable functions are the same as the computable functions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "Church-Turing thesis",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-003",
+      "order_no": 53,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-004",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Solvable by a Turing machine",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "Turing computable",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-004",
+      "order_no": 54,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-005",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An example of an unsolvable problem",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "halting problem",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-005",
+      "order_no": 55,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-006",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Allows a solution to any solvable problem to be expressed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "universal language",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-006",
+      "order_no": 56,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-007",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A problem with no algorithmic solution",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "unsolvable problem",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-007",
+      "order_no": 57,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-008",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A class of problems whose time complexity is not yet completely understood",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "NP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-008",
+      "order_no": 58,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-009",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The problems that have a polynomial time solution",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "P",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-009",
+      "order_no": 59,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-010",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Problems with a high time complexity",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "nonpolynomial problems",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-010",
+      "order_no": 60,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-011",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "May not perform the same if repeated in the identical environment",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "nondeterministic algorithm",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-011",
+      "order_no": 61,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-012",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Has time complexity of Θ(n lg n)",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "merge sort algorithm",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-012",
+      "order_no": 62,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-013",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An NP complete problem",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "traveling salesman problem",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-013",
+      "order_no": 63,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-014",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The decryption values in a public key encryption system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "private keys",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-014",
+      "order_no": 64,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-015",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A public key encryption system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "RSA",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-015",
+      "order_no": 65,
+      "source_pdf_page": 122
+    },
+    {
+      "question_id": "q-ch12-matching-016",
+      "chapter_id": 12,
+      "chapter_code": "tb12",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The remainder after division",
+      "options": [
+        {
+          "label": "T01",
+          "text": "23 (mod 7)",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "Church-Turing thesis",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "computable function",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "halting problem",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "merge sort algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "nondeterministic algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "nonpolynomial problems",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "NP",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "P",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "private keys",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "RSA",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "traveling salesman problem",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "Turing computable",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "Turing machine",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "universal language",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "unsolvable problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "23 (mod 7)",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 122 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch12-matching-016",
+      "order_no": 66,
+      "source_pdf_page": 122
+    }
+  ]
+}

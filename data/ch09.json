@@ -1,0 +1,3553 @@
+{
+  "chapter": {
+    "code": "ch09",
+    "title": "数据库",
+    "order_no": 9
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch09-single-001",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following accesses a database in terms of a database model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application software",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Database management system",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Actual database",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-001",
+      "order_no": 0,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-002",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following describes only the portion of a database available to a particular user?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Database model",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Schema",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Subschema",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "DBMS",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-002",
+      "order_no": 1,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-003",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following relational operations combine data from more than one relation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SELECT",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "PROJECT",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "JOIN",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-003",
+      "order_no": 2,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-004",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following relational operations extracts entire columns from a relation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SELECT",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "PROJECT",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "JOIN",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-004",
+      "order_no": 3,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-005",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following relational operations extracts entire rows from a relation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SELECT",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "PROJECT",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "JOIN",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-005",
+      "order_no": 4,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-006",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following relational operations is performed by the SQL statement below?\nselect A, B, C\nfrom X",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch09-single-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-single-006",
+      "order_no": 5,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-007",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Given the relation X below\nX: A B C\n2 5 7\n3 3 3\n4 3 2\n5 2 8\nwhat value will be extracted by the following query?\n←\nTEMP SELECT from X where B > C\n←\nRESULT PROJECT A from TEMP",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 84 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch09-single-007-prompt-1.png",
+        "bank/q-ch09-single-007-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-single-007",
+      "order_no": 6,
+      "source_pdf_page": 84
+    },
+    {
+      "question_id": "q-ch09-single-008",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Given the relation X below\nX: A B C\n2 5 7\n3 3 3\n4 4 2\n5 2 8\nwhat value will be retrieved by the following query?\n←\nTEMP SELECT from X where B = C\n←\nRESULT PROJECT B from TEMP",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 85 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch09-single-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-single-008",
+      "order_no": 7,
+      "source_pdf_page": 85
+    },
+    {
+      "question_id": "q-ch09-single-009",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Given the relation below\nX: A B C\n2 5 7\n3 3 6\n4 4 2\n5 2 2\nwhat values will be retrieved by the following SQL statement?\nselect A, B\nfrom X\nwhere X.B = X.C",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 85 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch09-single-009-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-single-009",
+      "order_no": 8,
+      "source_pdf_page": 85
+    },
+    {
+      "question_id": "q-ch09-single-010",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Given the two relations X and Y below\nX: A B Y: C D\n7 s t 3\n2 z r 2\nwhat value would be retrieved by executing the following SQL statement?\nselect Y.C\nfrom X, Y\nwhere X.A < Y.D",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 85 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch09-single-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-single-010",
+      "order_no": 9,
+      "source_pdf_page": 85
+    },
+    {
+      "question_id": "q-ch09-single-011",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a potential problem caused by multiple transactions manipulating a\ndatabase at the same time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lost update problem",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Clustering",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Incorrect summary problem",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-011",
+      "order_no": 10,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-012",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following features within a DBMS is not provided to maintain database integrity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Concurrent transaction processing",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Log",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Commit points",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-012",
+      "order_no": 11,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-013",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following data mining techniques would be applied when trying to identify traits that\ncharacterize the citizens of a democracy who fail to vote?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class description",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Class discrimination",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cluster analysis",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Association analysis",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-013",
+      "order_no": 12,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-014",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following data mining techniques would be applied when trying to identify traits that\npredict whether a citizen in a democracy will or will not vote?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class description",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Class discrimination",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Cluster analysis",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Association analysis",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-014",
+      "order_no": 13,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-015",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following data mining techniques would be applied when trying to identify any underlying\nheterogeneity within housing patterns in a community?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class description",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Class discrimination",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cluster analysis",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Association analysis",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-015",
+      "order_no": 14,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-016",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following data mining techniques would be applied when trying to identify common\nproperties between different groups of shoppers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class description",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Class discrimination",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cluster analysis",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Association analysis",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-016",
+      "order_no": 15,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-017",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following file structures is most efficient in cases in which the file is always processed in\nits entirety a predetermined order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sequential",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Indexed",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Hash",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 86 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-017",
+      "order_no": 16,
+      "source_pdf_page": 86
+    },
+    {
+      "question_id": "q-ch09-single-018",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following file structures is commonly used for the storage of text files?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sequential",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Indexed",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Hash",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-018",
+      "order_no": 17,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-single-019",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following file structures is associated with the problem of clustering?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sequential",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Indexed",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Hash",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-019",
+      "order_no": 18,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-single-020",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following file structures requires a small “auxiliary” storage system that must be updated\nas entries in the file are inserted or deleted.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sequential",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Indexed",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Hash",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-single-020",
+      "order_no": 19,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-short_answer-001",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In a relational database, information is presented as though it were stored in tables called\n_________________ , each of which has columns called _________________ and rows\ncalled _________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Relations, attributes, tuples",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-001",
+      "order_no": 20,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-short_answer-002",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify two database models.\n____________________\n____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: relational and object-oriented",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-002",
+      "order_no": 21,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-short_answer-003",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The term “lossless decomposition” refers to a decomposition of one relation into several relations such\nthat _____________________________________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "no information is lost",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-003",
+      "order_no": 22,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-short_answer-004",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose a relation X had the attributes (part identification number), (quantity\nPartID StockGoal\nheld when fully stocked), and (quantity actually in stock). Complete the following\nCurrentQuantity\nstatement to obtain information about those parts that are not fully stocked.\n← _________________________________________\nResult SELECT from X where",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "≠\nStockGoal CurrentQuantity",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 87 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-004",
+      "order_no": 23,
+      "source_pdf_page": 87
+    },
+    {
+      "question_id": "q-ch09-short_answer-005",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose a relation X had the attributes , , and . Complete the following\nName EmployeeID Address\nstatement to obtain a list of the names and addresses of all employees.\n←\nResult ___________________________________ from X",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "PROJECT Name, Address",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 88 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch09-short_answer-005-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-005",
+      "order_no": 24,
+      "source_pdf_page": 88
+    },
+    {
+      "question_id": "q-ch09-short_answer-006",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the two relations X and Y below\nX: A B Y: C D\n2 s t 1\n5 z r 3\nw 2\nwhat values would be in the tuple produced by the following statement?\n←\nResult JOIN X and Y where X.A < Y.D\n______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2, s, r, 3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 88 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-006",
+      "order_no": 25,
+      "source_pdf_page": 88
+    },
+    {
+      "question_id": "q-ch09-short_answer-007",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the two relations X and Y below\nX: A B Y: C D\n2 s t 1\n5 z r 3\nw 2\nwhat values would be in the tuple produced by the following statements?\n←\nTemp JOIN X and Y where X.A = Y.D\n←\nResult PROJECT X.B, Y.C from Temp\n____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "s, w",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 88 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-007-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-007",
+      "order_no": 26,
+      "source_pdf_page": 88
+    },
+    {
+      "question_id": "q-ch09-short_answer-008",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the two relations X and Y below\nX: A B Y: C D\n7 s t 1\n3 z r 2\n1 u\nwhat values would be retrieved by executing the following statement?\nselect X.A, X.B, Y.C\nfrom X, Y\nwhere X.A < Y.D\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1, u, t",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 88 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-008",
+      "order_no": 27,
+      "source_pdf_page": 88
+    },
+    {
+      "question_id": "q-ch09-short_answer-009",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the three relations X, Y, and Z below\nX: A B Y: C D Z: E F\n7 s t 4 2 w\n3 z r 2 3 q\n1 u\nwhat values would be retrieved by executing the following statement?\nselect X.B, Y.C, Z.F\nfrom X, Y, Z\nwhere X.A > Y.D and X.A = Z.E\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "z, r, q",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 89 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-009-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-009",
+      "order_no": 28,
+      "source_pdf_page": 89
+    },
+    {
+      "question_id": "q-ch09-short_answer-010",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Which of the operations SELECT, PROJECT, and JOIN are actually used when executing the following\nSQL instruction?\nselect A, B\nfrom X\nwhere C = D\n________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "SELECT, PROJECT",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 89 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-010",
+      "order_no": 29,
+      "source_pdf_page": 89
+    },
+    {
+      "question_id": "q-ch09-short_answer-011",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the relation containing the attributes , , and , what\nEmployees Name Address BirthDate\nquestion is answered by the following sequence of operations?\n←\nTemp SELECT from Employees where BirthDate < “January 4, 1975”\n←\nResult PROJECT Name from Temp\n________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Which employees were born before January 4, 1975?",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 89 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-011",
+      "order_no": 30,
+      "source_pdf_page": 89
+    },
+    {
+      "question_id": "q-ch09-short_answer-012",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the relation containing the attributes , , and Current and\nEmployees Name Address JobID\nthe relation containing the attributes , , , what question is\nJobs JobID SkillRating Department\nanswered by the following sequence of operations?\n←\nTemp1 JOIN Employees and Jobs\nwhere Employees.CurrentJobID = Jobs.JobID\n←\nTemp2 SELECT from Temp1 where Department = “Personnel”\n←\nResult PROJECT Name from Temp2\n________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Which employees work in the personnel department?",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 89 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-012",
+      "order_no": 31,
+      "source_pdf_page": 89
+    },
+    {
+      "question_id": "q-ch09-short_answer-013",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Given the relation containing the attributes , , and Current and\nEmployees Name Address JobID\nthe relation containing the attributes , , , what question is\nJobs JobID SkillRating Department\nanswered by the following SQL statement?\nselect SkillRating\nfrom Employees, Jobs\nwhere Employees.Name = “Joe Smith”\nand Employees.CurrentJobID = Jobs.JobID\n________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "What is the skill rating of Joe Smith’s job?",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 89 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-short_answer-013-prompt-1.png",
+        "bank/q-ch09-short_answer-013-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-013",
+      "order_no": 32,
+      "source_pdf_page": 89
+    },
+    {
+      "question_id": "q-ch09-short_answer-014",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the space before those requests below that require data mining techniques rather than\ntraditional database techniques. Leave the other spaces blank.\n_____ Identify all shoppers who bought dog food last week.\n_____ Identify items that tend to be purchased by common shoppers.\n_____ Identify any correlation between time-of-day and items purchased.\n_____ Identify the items purchased during the first hour after opening the store.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Second and third",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 90 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-014",
+      "order_no": 33,
+      "source_pdf_page": 90
+    },
+    {
+      "question_id": "q-ch09-short_answer-015",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the space before those issues that are not problems associated with data mining. Leave the\nother spaces blank.\n_____ Cascading rollback\n_____ Deadlock\n_____ Incorrect summary problem\n_____ Lost update problem",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "All of them",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 90 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-015",
+      "order_no": 34,
+      "source_pdf_page": 90
+    },
+    {
+      "question_id": "q-ch09-short_answer-016",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the space before those questions whose answers might be obtained by means of sequential\npattern analysis. Leave the other spaces blank.\n_____ What are progressing stages in youthful behavior that led to criminal activity?\n_____ What are the symptoms of the various stages of a particular progressing disease?\n_____ What crimes does a particular judge punish most harshly?\n_____ What items had the highest sales volume last week?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and second",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 90 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-016",
+      "order_no": 35,
+      "source_pdf_page": 90
+    },
+    {
+      "question_id": "q-ch09-short_answer-017",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the space before those questions whose answers might be obtained by means of outlier\nanalysis. Leave the other spaces blank.\n_____ Which are the flawed parts on a production line conveyor belt?\n_____ What items have not sold during the last two days?\n_____ What sales region generated the most orders over the last sales period?\n_____ Which shoppers in a busy shopping mall are potential shoplifters?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and last",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 90 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-017",
+      "order_no": 36,
+      "source_pdf_page": 90
+    },
+    {
+      "question_id": "q-ch09-short_answer-018",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the space before those structures that are designed to provide efficient access to randomly\nchosen items. Leave the other spaces blank.\n_____ Sequential file\n_____ Indexed file\n_____ Hash file\n_____ Hash table",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Second, third, and fourth",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-018",
+      "order_no": 37,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-short_answer-019",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose you were going to construct a hash file with 20 to 25 buckets using the division hash function\ndiscussed in the text. How many buckets should you actually use?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "23",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-019",
+      "order_no": 38,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-short_answer-020",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List four data mining techniques.\n_____________________\n_____________________\n_____________________\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: class description, class discrimination, cluster analysis, association\nanalysis, outlier analysis, and sequential pattern analysis.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-short_answer-020",
+      "order_no": 39,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-essay-001",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What information is available from a relational database containing one relation with the attributes Name,\nEmployee identification number, and Address that is not available from a database containing two relations,\none with attributes Name and Address and the other with attributes Address and Employee identification\nnumber? Explain your answer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The connection between an employee’s name and identification number may not be available\nin the second database because two employees may have the same address.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-001",
+      "order_no": 40,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-essay-002",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Given the two relations X and Y below\nX: A B Y: C D\n2 s t 1\n5 z r 3\nw 2\ndraw the relation Result that would be produced by the following statements?\n←\nTemp JOIN X and Y where X.A > Y.D\n←\nResult PROJECT X.B, Y.C from Temp",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "X.B Y.C\ns t\nz t\nz r\nz w",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch09-essay-002-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch09-essay-002-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch09-essay-002",
+      "order_no": 41,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-essay-003",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Translate the following query into a single SQL statement.\n←\nTemp SELECT from X where A = B\n←\nResult PROJECT A, C from Temp",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "select A, C from X where A = B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch09-essay-003-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-003",
+      "order_no": 42,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-essay-004",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Given a relation called whose attributes are , , and (containing each\nPeople Name Father Mother\nperson’s name as well as the name of that person’s parents), write an SQL statement to obtain a list of all\nthe children of Nathan.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "select Name\nfrom People\nwhere Father = “Nathan”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch09-essay-004-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-004",
+      "order_no": 43,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-005",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Given the relation containing the attributes , , and as\nParts PartName PartNumber SupplierID\nwell as the relation containing the attributes , , , write\nSuppliers SupplierID Address FaxNumber\nan SQL statement to obtain the supplier identifications and fax numbers for all the suppliers that supply the\npart whose part number is X4J26.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "select Suppliers.SupplierID, Suppliers.FaxNumber\nfrom Parts, Suppliers\nwhere Parts.PartNumber = “X4J26”\nand Parts.SupplierID = Suppliers.SupplierID",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch09-essay-005-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-005",
+      "order_no": 44,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-006",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Given the relation containing the attributes , , and as\nParts PartName PartNumber SupplierID\nwell as the relation containing the attributes , , , write a\nSuppliers SupplierID Address FaxNumber\nsequence of SELECT, PROJECT, and JOIN operations to obtain the supplier identifications and fax\nnumbers for all the suppliers that supply the part whose part number is X4J26.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "←\nTemp1 SELECT from Parts\nwhere PartNumber = “X4J26”\n←\nTemp2 JOIN Temp1 and Suppliers\nwhere Temp1.SupplierID = Suppliers.SupplierID\n←\nResult PROJECT Suppliers.SupplierID, Suppliers.FaxNumber\nfrom Temp2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-006",
+      "order_no": 45,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-007",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "If a database contained a relation containing information about individual people (name, address,\nbirthday, etc.) and another relation containing information about music composers (name, style, education\nlevel, etc.), how would you extend the database’s design to include links between each individual and his or\nher favorite composer?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The main idea would be to add a new relation providing the links. It might contain the attributes\nIndividualName and ComposerName. The problem with this approach is that individual names may not be\nunique throughout the database so it may be necessary to add an identification number attribute to the\n“individuals” relation. This uniqueness issue also arises in the case of composer names.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-007",
+      "order_no": 46,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-008",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe a scenario in which computing the total deposits in a bank while also transferring $100 from\naccount X to account Y would result in a final sum that is $100 too great. Then describe a scenario in which\nthe final sum turns out to be $100 too small.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The first occurs if the process of computing the total checks account X before the funds are\nwithdrawn and account Y after the funds are deposited. The second occurs if account Y is checked before\nthe funds are deposited and X is checked after the funds are withdrawn.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-008",
+      "order_no": 47,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-009",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the wound-wait protocol.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Young transactions must release data items they are using when the items are needed by older\ntransactions. The young transactions are then rolled back.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-009",
+      "order_no": 48,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-010",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the distinction between a traditional database and a data warehouse.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A traditional database is dynamic in the sense that it is subject to change as updates are made. In\ncontrast, a data warehouse is static in the sense that no updates are made. Moreover, a data warehouse may\nencompass more than one database.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 93 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-010",
+      "order_no": 49,
+      "source_pdf_page": 93
+    },
+    {
+      "question_id": "q-ch09-essay-011",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the distinction between class description and cluster analysis.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Class description attempts to find traits that characterize a known class, whereas cluster analysis\nattempts to find traits that identify previously unknown classes.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 94 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-011",
+      "order_no": 50,
+      "source_pdf_page": 94
+    },
+    {
+      "question_id": "q-ch09-essay-012",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What does it mean to say that an object is persistent?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A persistent object is one that is saved for future reference as opposed to existing merely during\nthe execution of a single program. (An object-oriented database consists of persistent objects.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 94 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-essay-012",
+      "order_no": 51,
+      "source_pdf_page": 94
+    },
+    {
+      "question_id": "q-ch09-matching-001",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A conceptual organization of data within databases",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "database model",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-001",
+      "order_no": 52,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-matching-002",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “road map” of a particular database’s design",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "schema",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-002",
+      "order_no": 53,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-matching-003",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Performs database operations requested by application software",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "DBMS",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-003",
+      "order_no": 54,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-matching-004",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A popular language that implements relational database operations",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "SQL",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 91 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-004",
+      "order_no": 55,
+      "source_pdf_page": 91
+    },
+    {
+      "question_id": "q-ch09-matching-005",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A structural unit (with rows and columns) in a popular database model",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "relation",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-005",
+      "order_no": 56,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-006",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Select, project, and join",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "relational operations",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-006",
+      "order_no": 57,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-007",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "To “unwind” a transaction",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "roll back",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-007",
+      "order_no": 58,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-008",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The time at which a DBMS guarantees that a transaction’s actions will be reflected in a database",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "commit point",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-008",
+      "order_no": 59,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-009",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A system to guard against database errors due to performing transactions concurrently",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "locking protocol",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-009",
+      "order_no": 60,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-010",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The process of extracted hidden information",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "data mining",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-010",
+      "order_no": 61,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-011",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The information system to which data mining techniques are applied",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "data warehouse",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-011",
+      "order_no": 62,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-012",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage structure that provides efficient access to randomly chosen items",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "hash file",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-012",
+      "order_no": 63,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-013",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A major problem when manipulating hash files",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "clustering",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-013",
+      "order_no": 64,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-014",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage structure that associates a specific order with its contents",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "sequential file",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-014",
+      "order_no": 65,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-015",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of locating a particular record within a file",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "index",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-015",
+      "order_no": 66,
+      "source_pdf_page": 92
+    },
+    {
+      "question_id": "q-ch09-matching-016",
+      "chapter_id": 9,
+      "chapter_code": "ch09",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An item used to identify records uniquely",
+      "options": [
+        {
+          "label": "T01",
+          "text": "clustering",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "commit point",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data mining",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data warehouse",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "database model",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "DBMS",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "hash file",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "index",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "key field",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "locking protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "relation",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "relational operations",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "roll back",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "schema",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "sequential file",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "SQL",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "key field",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 92 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch09-matching-016",
+      "order_no": 67,
+      "source_pdf_page": 92
+    }
+  ]
+}

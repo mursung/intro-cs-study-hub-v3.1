@@ -50,11 +50,11 @@ def test_all_reviewed_items_can_be_graded(client, app):
     expected = {}
     for document in init_db.load_all_files().values():
         for question in document["questions"]:
-            if question["ext_id"].startswith("q-ch"):
+            if question["ext_id"].startswith("q-ch") and question.get("grading_mode") == "automatic":
                 expected[question["ext_id"]] = next(
                     item["label"] for item in question["options"] if item["is_correct"]
                 )
-    assert len(expected) == 29
+    assert len(expected) == 451
     assert "q-ch01-009" not in expected
     with sqlite3.connect(app.config["DATABASE"]) as db:
         rows = db.execute("SELECT id,ext_id FROM questions").fetchall()
@@ -66,7 +66,7 @@ def test_all_reviewed_items_can_be_graded(client, app):
             )
             assert response.status_code == 200
             assert response.json["correct"] is True
-    for code, count in (("ch01", 9), ("ch02", 10), ("ch03", 10), ("demo", 3)):
+    for code, count in (("ch01", 78), ("ch02", 72), ("ch03", 63), ("tb12", 67), ("demo", 3)):
         response = client.get(f"/quiz/api/chapters/{code}/questions")
         assert len(response.json["questions"]) == count
         assert "is_correct" not in response.get_data(as_text=True)
