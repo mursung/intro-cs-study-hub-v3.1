@@ -11,7 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 def _run_init_db(db_path):
     """以子进程方式运行 init_db.py，返回 (returncode, stdout, stderr)。"""
     r = subprocess.run(
-        [sys.executable, "init_db.py", "--db", str(db_path)],
+        [sys.executable, "-X", "utf8", "init_db.py", "--db", str(db_path)],
         cwd=str(REPO_ROOT),
         capture_output=True,
     )
@@ -48,7 +48,7 @@ def test_a3_chapters(client):
     codes = [c["code"] for c in data["chapters"]]
     assert "ch01" in codes
     ch = next(c for c in data["chapters"] if c["code"] == "ch01")
-    assert ch["question_count"] == 9
+    assert ch["question_count"] == 78
 
 
 # A4：取题响应不含 is_correct，也不含解析文字

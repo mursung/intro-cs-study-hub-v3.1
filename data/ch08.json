@@ -1,0 +1,3641 @@
+{
+  "chapter": {
+    "code": "ch08",
+    "title": "数据抽象",
+    "order_no": 8
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch08-single-001",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a LIFO structure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Array",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "y B. Stack",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Queue",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Tree",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-001",
+      "order_no": 0,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-002",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a FIFO structure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Array",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "y B. Stack",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Queue",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Tree",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-002",
+      "order_no": 1,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-003",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is static in the sense that it does not change size or shape as information is stored\nand retrieved?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Array",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "y B. Stack",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Queue",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Tree",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-003",
+      "order_no": 2,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-004",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Suppose you were going to retrieve items of data that you would later need to process in the opposite\norder from that in which they were retrieved. Which of the following would be the best structure in which to\nstore the items?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Traditional linked list",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Stack",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Queue",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Tree",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-004",
+      "order_no": 3,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-005",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Suppose a binary tree contained the nodes W, X, Y, and Z. If W and X were children of Y, and Z had no\nchildren, which node would be the root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "W",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "X",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Y",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Z",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-005",
+      "order_no": 4,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-006",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Suppose a binary tree contained the nodes W, X, Y, and Z, and each node had at most one child. How\nmany terminal nodes would be in the tree?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Two",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Three",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Undetermined",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-006",
+      "order_no": 5,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-007",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If the two-dimensional array X were stored in row-major order, then in the block of main memory\ncontaining X, which of the following would be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The entry X[1,2] would appear before X[2,1].",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "The entry X[1,2] would appear after X[2,1].",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "The entry X[1,2] would be in the same location as X[2,1].",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "None of the above",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 70 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-007",
+      "order_no": 6,
+      "source_pdf_page": 70
+    },
+    {
+      "question_id": "q-ch08-single-008",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not used when determining the location of an entry in a two-dimensional\nhomogeneous array stored in row-major order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Indices",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Number of rows in the array",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Number of columns in the array",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-008",
+      "order_no": 7,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-009",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of locating an entry in a linked storage structure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Head pointer",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Child pointer",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Root pointer",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "NIL pointer",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-009",
+      "order_no": 8,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-010",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If a stack contained the entries w, x, y, z (from top to bottom), which of the following would be the\ncontents after two entries were removed and the entry r was inserted?",
+      "options": [
+        {
+          "label": "A",
+          "text": "w, x, r",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "y, z, r",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "r, y, z",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "r, w, x",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-010",
+      "order_no": 9,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-011",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If a queue contained the entries w, x, y, z (from head to tail), which of the following would be the\ncontents after two entries were removed and the entry r was inserted?",
+      "options": [
+        {
+          "label": "A",
+          "text": "w, x, r",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "y, z, r",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "r, y, z",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "r, w, x",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-011",
+      "order_no": 10,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-012",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If the number of nodes in a binary tree is 2n (where n is a positive integer), then the entire tree would\ncontain at least",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "needs_review",
+      "review_notes": "原题“at least”与给定答案的最大节点数公式不一致；应结合高度定义核对题意，本题不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-single-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-012",
+      "order_no": 11,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-013",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If the longest path in a binary tree contained exactly four nodes, what is the maximum number of nodes\nthat could be in the entire tree?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "7",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "15",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "31",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-013",
+      "order_no": 12,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-014",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The nodes in which of the trees below will be printed in alphabetical order by the following recursive\nprocedure?\nprocedure printTree (Tree)\nif (Tree is not empty)\nthen (print the root node;\napply the procedure printTree to the right subtree of Tree;\napply the procedure printTree to the left subtree of Tree)",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 71 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch08-single-014-prompt-1.png",
+        "bank/q-ch08-single-014-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-014",
+      "order_no": 13,
+      "source_pdf_page": 71
+    },
+    {
+      "question_id": "q-ch08-single-015",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The nodes in which of the trees below will be printed in alphabetical order by the following recursive\nprocedure?\nprocedure printTree (Tree)\nif (Tree is not empty)\nthen (apply the procedure printTree to the left subtree of Tree;\napply the procedure printTree to the right subtree of Tree;\nprint the root node)",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 72 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch08-single-015-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-015",
+      "order_no": 14,
+      "source_pdf_page": 72
+    },
+    {
+      "question_id": "q-ch08-single-016",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree. Each node\nconsists of three cells, the first being data, the second being a pointer to the node’s left child, and the third\nbeing a pointer to the node’s right child. If the nil pointer is represented by 00 and the tree’s root pointer\ncontains 50, which of the following is a picture of the tree?\nAddress Contents\n50 A\n51 56\n52 53\n53 B\n54 00\n55 00\n56 C\n57 00\n58 00",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 72 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch08-single-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-016",
+      "order_no": 15,
+      "source_pdf_page": 72
+    },
+    {
+      "question_id": "q-ch08-single-017",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Suppose a binary tree is implemented as a linked structure in which each node contains both a left child\npointer and a right child pointer. Which of the following statements is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of nodes in the tree is always at least the number of nodes on the longest path in the tree.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The number of NIL pointers in the tree is always greater than the number of nodes in the tree.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Each terminal node in the tree is always at the end of a path that is as least as long as any other path in the tree.",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Both the left child and right child pointers of every terminal node are NIL.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 72 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-017",
+      "order_no": 16,
+      "source_pdf_page": 72
+    },
+    {
+      "question_id": "q-ch08-single-018",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree stored row\nby row in a contiguous block as described in the chapter. What is the left child of the node V?\nAddress Contents\n50 T\n51 U\n52 V\n53 W\n54 X\n55 Y\n56 Z",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 73 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch08-single-018-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-018",
+      "order_no": 17,
+      "source_pdf_page": 73
+    },
+    {
+      "question_id": "q-ch08-single-019",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree stored row\nby row in a contiguous block as described in the chapter. What is the parent of the node Z?\nAddress Contents\n50 T\n51 U\n52 V\n53 W\n54 X\n55 Y\n56 Z",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 73 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch08-single-019-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-single-019",
+      "order_no": 18,
+      "source_pdf_page": 73
+    },
+    {
+      "question_id": "q-ch08-single-020",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In a machine language, the technique in which the data to be manipulated by an instruction is included\nwithin the instruction itself is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Immediate addressing",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Direct addressing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Indirect addressing",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 73 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-020",
+      "order_no": 19,
+      "source_pdf_page": 73
+    },
+    {
+      "question_id": "q-ch08-single-021",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In a machine language, the technique in which an instruction contains the location of a pointer to the\ndata to be manipulated is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Immediate addressing",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Direct addressing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Indirect addressing",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 73 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-single-021",
+      "order_no": 20,
+      "source_pdf_page": 73
+    },
+    {
+      "question_id": "q-ch08-short_answer-001",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Answer the following questions in terms of the tree below.\nA. The root node is ________ .\nB. Three nodes that are siblings are _______ , ________, and ________ .\nC. The terminal nodes are _________________________________________ .\nD. The node with only one child is _________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. A B. B, C, and D C. E, F, G, and D D. B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 74 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-001-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 74
+    },
+    {
+      "question_id": "q-ch08-short_answer-002",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Two special forms of lists are the LIFO structures known as _______________ , in which entries are\ninserted and removed from the ______________ , and FIFO structures known as ________________ ,\nin which entries are removed from the ________________ and inserted at the ________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "stacks, top, queues, head, tail",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 74 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 74
+    },
+    {
+      "question_id": "q-ch08-short_answer-003",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the expression X[1, 1] referred to the first-row, first-column entry in a two-dimensional array\nwith 5 rows and 7 columns. If the array is stored in row-major order beginning at memory address x and\neach entry in the array requires n memory cells, what address polynomial would be used to compute the\naddress of the beginning of the entry X[I, J]?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "x + n(7(I - 1) + J - 1)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 74 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 74
+    },
+    {
+      "question_id": "q-ch08-short_answer-004",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the expression X[0, 0] referred to the first-row, first-column entry in a two-dimensional array\nwith 5 rows and 7 columns. If the array is stored in column-major order beginning at memory address x and\neach entry in the array requires n memory cells, what address polynomial would be used to compute the\naddress of the beginning of the entry X[I, J]?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "x + n(5J + I)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 74 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 74
+    },
+    {
+      "question_id": "q-ch08-short_answer-005",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If a queue contained the entries B, C, D (from head to tail), what would be the contents of the queue\n(again from head to tail) after one entry was removed and the entry A was inserted?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "C, D, A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 74 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 74
+    },
+    {
+      "question_id": "q-ch08-short_answer-006",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose a queue contained the entries A, B, C, D (from head to tail) and suppose that the entries were\nremoved and pushed on a stack one at a time until the queue was empty. What would be the contents of the\nqueue (again from head to tail) if the entries were then popped from the stack and inserted back in the queue\none at a time.\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "D, C, B, A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 75 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 75
+    },
+    {
+      "question_id": "q-ch08-short_answer-007",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In which direction does an unchecked queue crawl through memory (in the direction of its head or in the\ndirection of its tail)?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "In the direction of its tail",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 75 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 75
+    },
+    {
+      "question_id": "q-ch08-short_answer-008",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The table below represents a portion of a computer’s main memory containing a linked list. Each list\nentry consists of two cells, the first being data and the second being a pointer to the next list entry. If the nil\npointer is represented by 00 and the list’s head pointer contains 56, what are the data entries in the list? (List\nthe entries in the order they occur in the list.)\nAddress Contents\n50 AA\n51 00\n52 BB\n53 58\n54 CC\n55 50\n56 DD\n57 54\n58 EE\n59 00\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "DD, CC, AA",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 75 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 75
+    },
+    {
+      "question_id": "q-ch08-short_answer-009",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of nodes from the tree\nwould be printed if the following recursive procedure were applied to it?\nprocedure printTree (Tree)\nif (Tree is not empty)\nthen (print the root of Tree;\napply the procedure printTree to the right subtree of Tree)\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A, C, G",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 75 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-009-prompt-1.png",
+        "bank/q-ch08-short_answer-009-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 75
+    },
+    {
+      "question_id": "q-ch08-short_answer-010",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of nodes from the tree\nwould be printed if the following recursive procedure were applied to it? (The procedure uses a global stack\ncalled Stack that is assumed to begin empty.)\nprocedure printTree (Tree)\nif (Tree is not empty)\nthen (push the current node on Stack;\napply the procedure printTree to the right subtree of Tree)\nif (Stack is not empty)\nthen (pop an entry from Stack and print that node)\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "G, C, A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 76 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 76
+    },
+    {
+      "question_id": "q-ch08-short_answer-011",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of nodes from the tree\nwould be printed if the following recursive procedure were applied to it? (The procedure uses a global stack\ncalled Stack that is assumed to begin empty.)\nprocedure printTree (Tree)\npush the left child of the root node on Stack;\nif (right branch of Tree is not empty)\nthen (apply the procedure printTree to the right subtree of Tree)\npop an entry from Stack and print that node.\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "D, C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 76 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-011-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 76
+    },
+    {
+      "question_id": "q-ch08-short_answer-012",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree. Each node\nconsists of three cells, the first being data, the second being a pointer to the node’s left child, and the third\nbeing a pointer to the node’s right child. If the nil pointer is represented by 00 and the tree’s root pointer\ncontains 56, what data is in the left child of the root node?\nAddress Contents\n50 AA\n51 53\n52 00\n53 BB\n54 00\n55 00\n56 CC\n57 50\n58 00\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "AA",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 76 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-012-prompt-1.png",
+        "bank/q-ch08-short_answer-012-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 76
+    },
+    {
+      "question_id": "q-ch08-short_answer-013",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree. Each node\nconsists of three cells, the first being data, the second being a pointer to the node’s left child, and the third\nbeing a pointer to the node’s right child. If the nil pointer is represented by 00 and the tree’s root pointer\ncontains 53, how many terminal nodes are in the tree?\nAddress Contents\n50 AA\n51 00\n52 00\n53 BB\n54 00\n55 56\n56 CC\n57 00\n58 00\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 77 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-013-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 77
+    },
+    {
+      "question_id": "q-ch08-short_answer-014",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree. Each node\nconsists of three cells, the first being data, the second being a pointer to the node’s left child, and the third\nbeing a pointer to the node’s right child. If the nil pointer is represented by 00 and the tree’s root pointer\ncontains 53, how many nodes are on the longest path in the tree?\nAddress Contents\n50 AA\n51 56\n52 00\n53 BB\n54 00\n55 50\n56 CC\n57 00\n58 00\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Three",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 77 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 77
+    },
+    {
+      "question_id": "q-ch08-short_answer-015",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree stored row\nby row in a contiguous block as described in the chapter. What are the children of the node B?\nAddress Contents\n50 A\n51 B\n52 C\n53 D\n54 E\n55 F\n56 G",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "D and E",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 77 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-015-prompt-1.png",
+        "bank/q-ch08-short_answer-015-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 77
+    },
+    {
+      "question_id": "q-ch08-short_answer-016",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If the longest path in a binary tree contains five nodes, what is the maximum number of terminal nodes\nthat could be in the tree?\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "16",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 78 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 78
+    },
+    {
+      "question_id": "q-ch08-short_answer-017",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If the variable named had the user-defined type defined by\nBox RectangleType\nDefine type RectangleType to be\n{real length;\nreal width;\nreal height\n}\nWhat expression would be used to reference the length of Box?\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Box.length",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 78 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 78
+    },
+    {
+      "question_id": "q-ch08-short_answer-018",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If the type was defined by a statement such as\nBananaSplit\ndefine type BananaSplit to be\n{int Banana;\nint IceCream;\nint Chocolate;\nint WhippedCream;\nint Nuts;\nint Cherry\n}\nwhat statement would probably be used to declare the variable to be an instance of that type?\nDesert\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "BananaSplit Desert;\n(The declaration of Desert would use the same syntax as the declarations using the primitive type int.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 78 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 78
+    },
+    {
+      "question_id": "q-ch08-short_answer-019",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the abstract data type was defined as follows:\nStackType\ndefine type StackType to be\n{int StackEntries[20];\nint StackPointer = 0;\nprocedure push(Value)\n←\n{StackEntries[StackPointer] Value;\n←\nStackPointer StackPointer + 1;\n}\n}\nA. What would be the value of the variable associated with after executing the\nStackPointer Stack\nstatement\nStackType Stack;\n_______________\nB. Then, what would be the value of associated with after executing the\nStackPointer Stack\nstatement\nStack.push(5);\n_______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 0 B. 1",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 78 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-019-prompt-1.png",
+        "bank/q-ch08-short_answer-019-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-019",
+      "order_no": 39,
+      "source_pdf_page": 78
+    },
+    {
+      "question_id": "q-ch08-short_answer-020",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the abstract data type was defined as follows:\nStackType\ndefine type StackType to be\n{int StackEntries[20];\nint StackPointer = 0;\nprocedure push(Value)\n←\n{StackEntries[StackPointer] Value;\n←\nStackPointer StackPointer + 1;\n}\n}\nA. What would be the value of the variable associated with after executing the\nStackPointer Stack2\nstatements\nStackType Stack1, Stack2;\nStack1.push(5);\nStack2.push(6);\nStack2.push(7);\n_______________\nB. What would be the value of associated with after executing the\nStackEntries[0] Stack1\nstatements in part A?\n_______________\nC. What would be the value of associated with after executing the\nStackEntries[0] Stack2\nstatements in part A?\n_______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 2 B. 5 C. 6",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 79 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-020-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-020",
+      "order_no": 40,
+      "source_pdf_page": 79
+    },
+    {
+      "question_id": "q-ch08-short_answer-021",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following represents a portion of a computer’s main memory.\nAddress Contents\n50 51\n51 56\n52 53\n53 57\n54 58\n55 50\n56 57\n57 52\n58 53\nA. What would be stored at address 50 after executing the instruction “Copy the contents of the memory\ncell at address 54 to address 50”?\n________________\nB. What would be stored at address 50 after executing the instruction “Copy the contents of the memory\ncell pointed to by the cell at address 54 to address 50”?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 58 B. 53",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 79 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-short_answer-021-prompt-1.png",
+        "bank/q-ch08-short_answer-021-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-short_answer-021",
+      "order_no": 41,
+      "source_pdf_page": 79
+    },
+    {
+      "question_id": "q-ch08-essay-001",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What condition indicates that a linked list is empty?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "An empty linked list is indicated by a NIL head pointer.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 81 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-001",
+      "order_no": 42,
+      "source_pdf_page": 81
+    },
+    {
+      "question_id": "q-ch08-essay-002",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The table below represents a portion of a computer’s main memory containing a linked list. Each entry\nconsists of two cells, the first being data, the second being a pointer to the next entry. If the nil pointer is\nrepresented by 00 and the list’s head pointer contains 52, modify the memory cells so the data at address 50\nreplaces the second entry in the list.\nAddress Contents\n50 AA\n51 00\n52 BB\n53 58\n54 CC\n55 00\n56 DD\n57 00\n58 EE\n59 54",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Change the cell at address 51 to 54 and change the cell at address 53 to 50.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 81 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-essay-002-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-essay-002",
+      "order_no": 43,
+      "source_pdf_page": 81
+    },
+    {
+      "question_id": "q-ch08-essay-003",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The table below represents a portion of a computer’s main memory containing a linked list. Each entry\nconsists of two cells, the first being data, the second being a pointer to the next entry. If the nil pointer is\nrepresented by 00 and the list’s head pointer contains 52, modify the memory cells so the data at address 56\nis inserted at the end of the list.\nAddress Contents\n50 AA\n51 00\n52 BB\n53 58\n54 CC\n55 00\n56 DD\n57 00\n58 EE\n59 54",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Change the cell at address 55 to 56.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 81 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-essay-003-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-essay-003",
+      "order_no": 44,
+      "source_pdf_page": 81
+    },
+    {
+      "question_id": "q-ch08-essay-004",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree. Each node\nconsists of three cells, the first being data, the second being a pointer to the node’s left child, and the third\nbeing a pointer to the node’s right child. If the nil pointer is represented by 00 and the tree’s root pointer\ncontains 53, draw a picture of the tree showing the data in each node?\nAddress Contents\n50 AA\n51 56\n52 00\n53 BB\n54 00\n55 50\n56 CC\n57 00\n58 00",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "参考解答为图示，请查看下方原参考答案。",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 81 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-essay-004-prompt-1.png",
+        "bank/q-ch08-essay-004-prompt-2.png"
+      ],
+      "answer_images": [
+        "bank/q-ch08-essay-004-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-essay-004",
+      "order_no": 45,
+      "source_pdf_page": 81
+    },
+    {
+      "question_id": "q-ch08-essay-005",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Why is a queue normally implemented as a circular queue?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "To keep it from crawling through memory unchecked.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-005",
+      "order_no": 46,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-006",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the distinction between a user-defined data type and an abstract data type?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A user-defined data type is merely a “data storage template” whereas an abstract data type\nincludes procedures for manipulating the data as well.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-006",
+      "order_no": 47,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-007",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Define each of the following:\nA. Primitive data type B. User-defined data type C. Abstract data type",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. A data type provided as a predefined feature of a programming language.\nB. A data arrangement template defined in a program.\nC. An extension of a user-defined type that incorporates procedures for manipulating the data.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-007",
+      "order_no": 48,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-008",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the distinction between a type and an instance of that type?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A type is a collection of characteristics. An instance of that type is an entity with those\ncharacteristics. (A type is a template from which an instance of that type is constructed.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-008",
+      "order_no": 49,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-009",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the distinction between direct addressing and indirect addressing?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "When using direct addressing, the address of the data to be manipulated is included in the\ninstruction. When using indirect addressing, the location of a pointer to the data to be manipulated is\nincluded in the instruction.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-009",
+      "order_no": 50,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-010",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The table below represents a portion of a computer’s main memory containing a binary tree stored row\nby row in a contiguous block as described in the chapter. Draw a picture of the tree.\nAddress Contents\n50 A\n51 B\n52 C\n53 D\n54 E\n55 F\n56 G",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "参考解答为图示，请查看下方原参考答案。",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 82 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch08-essay-010-prompt-1.png",
+        "bank/q-ch08-essay-010-prompt-2.png"
+      ],
+      "answer_images": [
+        "bank/q-ch08-essay-010-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch08-essay-010",
+      "order_no": 51,
+      "source_pdf_page": 82
+    },
+    {
+      "question_id": "q-ch08-essay-011",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In a machine language, what advantage does indirect addressing offer over immediate and direct\naddressing?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Indirect addressing allows the same instruction to be used to perform the same operation on\ndifferent items of data merely by changing the value of the pointer referenced in the instruction.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 83 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-essay-011",
+      "order_no": 52,
+      "source_pdf_page": 83
+    },
+    {
+      "question_id": "q-ch08-matching-001",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Contains the address at which an entity is stored",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "pointer",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-001",
+      "order_no": 53,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-002",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Used to find entries in a homogeneous array",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "address polynomial",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-002",
+      "order_no": 54,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-003",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The separation of internal implementation from external functionality",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "abstraction",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-003",
+      "order_no": 55,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-004",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A general sequential storage structure",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "list",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-004",
+      "order_no": 56,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-005",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A LIFO storage structure",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "stack",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-005",
+      "order_no": 57,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-006",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A FIFO storage structure",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "queue",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-006",
+      "order_no": 58,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-007",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “rectangular” storage structure that does not change in size or shape",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "array",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-007",
+      "order_no": 59,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-008",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage structure that may contain siblings.",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "tree",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-008",
+      "order_no": 60,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-009",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage structure template built by combining primitive types",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "user-defined data type",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-009",
+      "order_no": 61,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-010",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A custom-built data type including both data and operations",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "abstract data type",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-010",
+      "order_no": 62,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-011",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “type” whose instances are objects",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "class",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-011",
+      "order_no": 63,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-012",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An entity conforming to a type",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "instance",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-012",
+      "order_no": 64,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-013",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A data storage system in which items are connected via pointers",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "linked structure",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-013",
+      "order_no": 65,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-014",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The “head” of a stack",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "top",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-014",
+      "order_no": 66,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-015",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The top node of a tree",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "root",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-015",
+      "order_no": 67,
+      "source_pdf_page": 80
+    },
+    {
+      "question_id": "q-ch08-matching-016",
+      "chapter_id": 8,
+      "chapter_code": "ch08",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Indicates the end",
+      "options": [
+        {
+          "label": "T01",
+          "text": "abstract data type",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "abstraction",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "address polynomial",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "array",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "class",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "instance",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "linked structure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "list",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "NIL pointer",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "pointer",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "root",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "stack",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "top",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "tree",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "user-defined data type",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "NIL pointer",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 80 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch08-matching-016",
+      "order_no": 68,
+      "source_pdf_page": 80
+    }
+  ]
+}

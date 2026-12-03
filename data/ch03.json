@@ -28,7 +28,11 @@
   ],
   "questions": [
     {
-      "ext_id": "q-ch03-001",
+      "question_id": "q-ch03-001",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following components of an operating system maintains the directory system?",
       "options": [
         {
@@ -47,21 +51,80 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "目录系统记录文件的名称、位置等信息，由文件管理器（file manager）维护。设备驱动负责具体外设，内存管理器负责主存分配。",
-      "knowledge_point": {
-        "code": "kp-ch03-files"
-      },
       "knowledge_point_ids": [
         "kp-ch03-files",
         "kp-ch03-components"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 1",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch03-001",
+      "order_no": 0,
+      "source_pdf_page": 22,
+      "knowledge_point": {
+        "code": "kp-ch03-files"
+      }
     },
     {
-      "ext_id": "q-ch03-002",
+      "question_id": "q-ch03-single-002",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following components of an operating system handles the details associated with particular\nperipheral equipment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Device drivers",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "File manager",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Memory manager",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-002",
+      "order_no": 1,
+      "source_pdf_page": 22
+    },
+    {
+      "question_id": "q-ch03-002",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following components of an operating system is not part of the kernel?",
       "options": [
         {
@@ -80,20 +143,36 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "内核通常包含文件管理器、调度器等核心程序。Shell 负责和用户交互，是内核之外的接口，不属于内核。",
-      "knowledge_point": {
-        "code": "kp-ch03-components"
-      },
       "knowledge_point_ids": [
         "kp-ch03-components"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 3",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-002",
+      "order_no": 2,
+      "source_pdf_page": 22,
+      "knowledge_point": {
+        "code": "kp-ch03-components"
+      }
     },
     {
-      "ext_id": "q-ch03-003",
+      "question_id": "q-ch03-003",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Multitasking in a computer with only one CPU is accomplished by a technique called",
       "options": [
         {
@@ -112,20 +191,36 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
       "explanation": "只有一颗 CPU 时，操作系统用多道程序设计（multiprogramming）在进程之间快速切换，造成“同时运行”的假象，这就是多任务的实现方式。引导和批处理并不是实现多任务的技术。",
-      "knowledge_point": {
-        "code": "kp-ch03-processes"
-      },
       "knowledge_point_ids": [
         "kp-ch03-processes"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 4",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch03-003",
+      "order_no": 3,
+      "source_pdf_page": 22,
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      }
     },
     {
-      "ext_id": "q-ch03-004",
+      "question_id": "q-ch03-004",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Execution of an operating system is initiated by a program called the",
       "options": [
         {
@@ -144,20 +239,79 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
       "explanation": "计算机加电后先运行固化在 ROM 中的引导程序（bootstrap），由它把操作系统装入主存并交出控制权。窗口管理器和调度器是系统启动之后才工作的部分。",
-      "knowledge_point": {
-        "code": "kp-ch03-bootstrap"
-      },
       "knowledge_point_ids": [
         "kp-ch03-bootstrap"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 5",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-004",
+      "order_no": 4,
+      "source_pdf_page": 22,
+      "knowledge_point": {
+        "code": "kp-ch03-bootstrap"
+      }
     },
     {
-      "ext_id": "q-ch03-005",
+      "question_id": "q-ch03-single-006",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The end of a time slice is indicted by the occurrence of a signal called",
+      "options": [
+        {
+          "label": "A",
+          "text": "An interrupt",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "A semaphore",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "A login",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-006",
+      "order_no": 5,
+      "source_pdf_page": 22
+    },
+    {
+      "question_id": "q-ch03-005",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "A section of a program that should be executed by at most one process at a time is called a",
       "options": [
         {
@@ -176,20 +330,79 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "临界区（critical region）是同一时刻最多只允许一个进程执行的程序片段，用来保护共享资源。实用程序和特权指令不是这个含义。",
-      "knowledge_point": {
-        "code": "kp-ch03-sync"
-      },
       "knowledge_point_ids": [
         "kp-ch03-sync"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 22 页 · 原题 7",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-005",
+      "order_no": 6,
+      "source_pdf_page": 22,
+      "knowledge_point": {
+        "code": "kp-ch03-sync"
+      }
     },
     {
-      "ext_id": "q-ch03-006",
+      "question_id": "q-ch03-single-008",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not an attempt to provide security?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Passwords",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Multitasking",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 22 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-008",
+      "order_no": 7,
+      "source_pdf_page": 22
+    },
+    {
+      "question_id": "q-ch03-006",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following items of information would not be contained in an operating system's process table?",
       "options": [
         {
@@ -213,20 +426,79 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "进程表记录进程的内存位置、优先级、就绪或等待等调度信息，并不存放该进程正在执行的机器指令本身。指令在进程自己的内存空间里。",
-      "knowledge_point": {
-        "code": "kp-ch03-processes"
-      },
       "knowledge_point_ids": [
         "kp-ch03-processes"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 9",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-006",
+      "order_no": 8,
+      "source_pdf_page": 23,
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      }
     },
     {
-      "ext_id": "q-ch03-007",
+      "question_id": "q-ch03-single-010",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following events is detrimental to an operating system’s performance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Deadlock",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Booting",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-010",
+      "order_no": 9,
+      "source_pdf_page": 23
+    },
+    {
+      "question_id": "q-ch03-007",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is a technique for controlling access to a critical region?",
       "options": [
         {
@@ -250,20 +522,36 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
       "explanation": "信号量（semaphore）是控制进程进入临界区的经典手段。假脱机、分时和引导都不承担这种互斥控制功能。",
-      "knowledge_point": {
-        "code": "kp-ch03-sync"
-      },
       "knowledge_point_ids": [
         "kp-ch03-sync"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 11",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-007",
+      "order_no": 10,
+      "source_pdf_page": 23,
+      "knowledge_point": {
+        "code": "kp-ch03-sync"
+      }
     },
     {
-      "ext_id": "q-ch03-008",
+      "question_id": "q-ch03-008",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is not involved in a context switch?",
       "options": [
         {
@@ -287,20 +575,127 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "上下文切换通常由中断触发，分派器借助进程表保存和恢复现场。Shell 只负责和用户交互，不参与这次切换。",
-      "knowledge_point": {
-        "code": "kp-ch03-processes"
-      },
       "knowledge_point_ids": [
         "kp-ch03-processes"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 12",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-008",
+      "order_no": 11,
+      "source_pdf_page": 23,
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      }
     },
     {
-      "ext_id": "q-ch03-009",
+      "question_id": "q-ch03-single-013",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following concepts is not associated with critical regions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semaphores",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bootstrap",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-013",
+      "order_no": 12,
+      "source_pdf_page": 23
+    },
+    {
+      "question_id": "q-ch03-single-014",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a role of a typical operating system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Control the allocation of the machine’s resources",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Control access to the machine",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Maintain records regarding files stored in mass storage",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Assist the computer user in the task of processing digital photographs",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-014",
+      "order_no": 13,
+      "source_pdf_page": 23
+    },
+    {
+      "question_id": "q-ch03-009",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is a task that is not performed by the kernel of an operating system?",
       "options": [
         {
@@ -324,20 +719,84 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "进程调度、资源分配和避免死锁都是内核的职责。和用户对话由 Shell 完成，Shell 不属于内核。",
-      "knowledge_point": {
-        "code": "kp-ch03-components"
-      },
       "knowledge_point_ids": [
         "kp-ch03-components"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 23 页 · 原题 15",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-009",
+      "order_no": 14,
+      "source_pdf_page": 23,
+      "knowledge_point": {
+        "code": "kp-ch03-components"
+      }
     },
     {
-      "ext_id": "q-ch03-010",
+      "question_id": "q-ch03-single-016",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of performing multiple activities at the same time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Virtual memory",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Multiple processors",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C (Caution: This problem uses terminology from Chapter 1.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 23 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-016",
+      "order_no": 15,
+      "source_pdf_page": 23
+    },
+    {
+      "question_id": "q-ch03-010",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following components of an operating system is executed as the result of an interrupt signal?",
       "options": [
         {
@@ -356,18 +815,2973 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "时间片结束等中断到来后，需要由分派器（dispatcher）选择下一个进程并完成切换。内存管理器和文件管理器不负责响应这类调度中断。",
-      "knowledge_point": {
-        "code": "kp-ch03-processes"
-      },
       "knowledge_point_ids": [
         "kp-ch03-processes",
         "kp-ch03-components"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 24 页 · 原题 17",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 24 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-010",
+      "order_no": 16,
+      "source_pdf_page": 24,
+      "knowledge_point": {
+        "code": "kp-ch03-processes"
+      }
+    },
+    {
+      "question_id": "q-ch03-single-018",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following would be a concern of the file manager in a multi-user computer system that\nwould not be a concern in a single-user system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Maintain records regarding the location of files",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Maintain records regarding the ownership of files",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Maintain records regarding the size of files",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "None of the above",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 24 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-018",
+      "order_no": 17,
+      "source_pdf_page": 24
+    },
+    {
+      "question_id": "q-ch03-single-019",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following would not require real-time processing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Typing a document with a word processor",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Navigation of an aircraft",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Forecasting word-wide trade for the next five year period",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Maintaining a airline reservation system",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 24 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-019",
+      "order_no": 18,
+      "source_pdf_page": 24
+    },
+    {
+      "question_id": "q-ch03-single-020",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following statements is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allowing several processes to share time in a multiprogramming system is less efficient than executing each of them to completion one after the other.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The use of passwords provides an impenetrable safeguard.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Both A and B",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Neither A not B",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 24 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-single-020",
+      "order_no": 19,
+      "source_pdf_page": 24
+    },
+    {
+      "question_id": "q-ch03-short_answer-001",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose an operating system allocates time slices in 10 millisecond units and the time required for a\ncontext switch is negligible.\nA. How many processes can obtain a time slice in one second?\n____________\nB. How many processes can obtain a time slice in one second if half of them use only half of their\nslice?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 100 B. 150",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 24 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-001",
+      "order_no": 20,
+      "source_pdf_page": 24
+    },
+    {
+      "question_id": "q-ch03-short_answer-002",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If it takes one microsecond to perform a context switch and processes use only half of their allotted 10\nmillisecond time slices, what percent of a CPUs time is spent performing context switches rather than\nexecuting processes?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": ".02% (1/5000)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 25 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-002",
+      "order_no": 21,
+      "source_pdf_page": 25
+    },
+    {
+      "question_id": "q-ch03-short_answer-003",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In contrast to early batch processing techniques, ____________________ allows the user to\ncommunicate with the computer while the user’s application is being executed. In turn, this type of\nprocessing requires that the computer’s responses to its environment be performed in a timely manner, a\nrequirement known as _______________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Interactive processing, Real-time processing",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 25 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-003",
+      "order_no": 22,
+      "source_pdf_page": 25
+    },
+    {
+      "question_id": "q-ch03-short_answer-004",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks below with the part on the operating system (file manager, memory manager, device\ndrivers, window manager, scheduler, dispatcher) that performs the activity described.\nA. _______________ Maintains a record of what is displayed on the computer’s screen\nB. _______________ Performs the switching from one process to another\nC. _______________ Maintains the directory system\nD. _______________ Creates virtual memory",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Window manager B. Dispatcher C. File manager D. Memory manager",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 25 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-004",
+      "order_no": 23,
+      "source_pdf_page": 25
+    },
+    {
+      "question_id": "q-ch03-short_answer-005",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks below with the part on the operating system (file manager, memory manager, device\ndrivers, window manager, scheduler, dispatcher) that performs the activity described.\nA. _______________ Places new entries in the process table\nB. _______________ Performs the actual communication with I/O units\nC. _______________ Maintains a record of memory allocations\nD. _______________ Protects files from unauthorized access",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Scheduler B. Device drivers C. Memory manager D. File Manager",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 25 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-005",
+      "order_no": 24,
+      "source_pdf_page": 25
+    },
+    {
+      "question_id": "q-ch03-short_answer-006",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks below with the part on the operating system (file manager, memory manager, device\ndrivers, window manager, scheduler, dispatcher) that performs the activity described.\nA. _______________ Executes each time a time slice terminates\nB. _______________ Removes entries from the process table\nC. _______________ Maintains a record of available mass storage space\nD. _______________ Displays icons on the computer screen",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Dispatcher B. Scheduler C. File manager D. Window manager",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 25 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-006",
+      "order_no": 25,
+      "source_pdf_page": 25
+    },
+    {
+      "question_id": "q-ch03-short_answer-007",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each blank below write a term that might be considered the opposite of the term next to the blank.\nA. _______________ Interactive processing\nB. _______________ System software\nC. _______________ Waiting process",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Batch processing B. Application software C. Ready process",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 26 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-007",
+      "order_no": 26,
+      "source_pdf_page": 26
+    },
+    {
+      "question_id": "q-ch03-short_answer-008",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What action is performed as a result of executing each of the following types of instructions?\nA. Test-and-set ______________________________________________________\nB. Interrupt disable ___________________________________________________\nC. Interrupt enable ___________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Checks to see if the contents of a memory cell is 0 or 1 and sets the value to a 1.\nB. Causes the CPU to not recognize incoming interrupts.\nC. Causes the CPU to begin recognizing incoming interrupts.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 26 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-008",
+      "order_no": 27,
+      "source_pdf_page": 26
+    },
+    {
+      "question_id": "q-ch03-short_answer-009",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Which necessary condition for deadlock is removed by each of the following.\nA. Require processes to request all required resources at once.\n________________________________________________________________\nB. Allow only one process at a time in the process table.\n________________________________________________________________\nC. Take all resources from processes when deadlock occurs and restart the processes.\n________________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Resources must be requested on a partial basis.\nB. There must be competition for nonshareable resources.\nC. Resources cannot be forcibly retrieved.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 26 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-009",
+      "order_no": 28,
+      "source_pdf_page": 26
+    },
+    {
+      "question_id": "q-ch03-short_answer-010",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List four resources whose access an operating system should coordinate.\nA. ___________________________ B. _____________________________\nC. ___________________________ D. _____________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: Memory space, mass storage space, printers, space in process table,\nCPU time, and many more",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 26 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-010",
+      "order_no": 29,
+      "source_pdf_page": 26
+    },
+    {
+      "question_id": "q-ch03-short_answer-011",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What problem could occur if, to allow more processes to share time in a multiprogramming\nenvironment, an operating system is designed to use very short time slices?\n________________________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The time spent switching between processes could become significant when compared to the\ntime spent actually executing processes.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 26 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-011",
+      "order_no": 30,
+      "source_pdf_page": 26
+    },
+    {
+      "question_id": "q-ch03-short_answer-012",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What is meant by the term load balancing in the context of multiprocessor computers?\n________________________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Load balancing refers to the task of assigning tasks to the processors in a way that leads to\nefficient use of all processors.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-012",
+      "order_no": 31,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-short_answer-013",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A ______________ is a set of instructions. In contrast, a ________________ is the activity of\nexecuting those instructions.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "program, process",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-013",
+      "order_no": 32,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-short_answer-014",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List three features provided by modern CPUs that are used by operating systems to implement\nmultitasking environments.\nA. ___________________\nB. ___________________\nC. ___________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: privilege levels, privileged instructions, test-and-set instructions,\nmemory limit registers, and others.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-014",
+      "order_no": 33,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-short_answer-015",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List three popular operating systems.\nA. ___________________\nB. ___________________\nC. ___________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: UNIX, LINX, and Microsoft’s Windows series",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-short_answer-015",
+      "order_no": 34,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-essay-001",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the difference between application software and system software.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "System software provides the infrastructure required by the application software. It includes the\noperating system and utilities. Application software provides the unique functionality required to perform\nthe particular tasks for with the computer is used. Examples include word processors, spreadsheet systems,\ndatabase systems, and image processing systems.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-001",
+      "order_no": 35,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-002",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe a scenario that leads to deadlock in a computer system.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "There are many possible answers. One would be the case of two processes in a\nmultiprogramming environment, each of which needs to spawns additional processes to complete its task\neven though the process table is full. In this case, each process would hold a nonshareable resource (space\nin the process table) that the other needed to progress resulting in deadlock.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-002",
+      "order_no": 36,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-003",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What conditions are necessary for deadlock to occur?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "There must be competition for nonshareable resources, resources must be requested on a\npiecemeal basis, and resources, once allocated, cannot be forcibly retrieved.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-003",
+      "order_no": 37,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-004",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What are privileged instructions?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Privileged instructions are machine language instructions that request activities that general\napplication programs should not be allowed to perform. These instructions can only be executed when the\nCPU is operating in “privileged mode.” Examples of privileged instructions include requests to change the\nCPU’s current privilege level and requests to alter registers that control memory access limits.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-004",
+      "order_no": 38,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-005",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the difference between a process that is waiting as opposed to a process that is ready?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A process that is waiting would not be able to advance if given a time slice (perhaps because it\nis waiting for a peripheral device to complete a task) whereas a process that is ready would be able to\ncontinue execution if given a time slice.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-005",
+      "order_no": 39,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-006",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the bootstrap process.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "When the computer is first turned on, the bootstrap program stored in ROM is executed. This\nprogram directs the computer to load the operating system into main memory from mass storage. The\nbootstrap then executes a jump to the operating system, the operating system takes over.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-006",
+      "order_no": 40,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-essay-007",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Why is a “test-and-set” instruction included in most machine languages for CPUs designed for\nmultitasking environments?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The “test-and-set” instruction are useful when bits in main memory are used to record whether\nvarious nonshareable resources have been allocated because they allow memory cells to be read and altered\nwithout fear of interruption.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 29 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-007",
+      "order_no": 41,
+      "source_pdf_page": 29
+    },
+    {
+      "question_id": "q-ch03-essay-008",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why the average length of a time slice would be reduced if the processes in an operating system’s\nprocess table perform lots of I/O operations.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Once a process requests an I/O operation, its time slice will be terminated, it will be labeled as a\nwaiting process, and another process will be allowed to start another time slice. Thus, the first process’s\neffective time slice would be reduced.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 29 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-008",
+      "order_no": 42,
+      "source_pdf_page": 29
+    },
+    {
+      "question_id": "q-ch03-essay-009",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In the sense of the term virtual memory, give an argument that multiprogramming creates virtual CPUs.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The term virtual memory refers to the illusion of a memory space that is larger than that actually\npresent. This illusion is created by the operating system. Multiprogramming is a technique used by\noperating systems to create the illusion of more CPUs than are actually present.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 29 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-009",
+      "order_no": 43,
+      "source_pdf_page": 29
+    },
+    {
+      "question_id": "q-ch03-essay-010",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe concerns that occur when designing a time-sharing/multitasking operating system that do not\noccur in the case of a single tasking system.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: The implementation of multiprogramming, the need to protect each\nprocess from malicious behavior of other processes, and the need to deal with the possibility of deadlock.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 29 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-essay-010",
+      "order_no": 44,
+      "source_pdf_page": 29
+    },
+    {
+      "question_id": "q-ch03-matching-001",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The part of an operating system that communicates with the user",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "shell",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-001",
+      "order_no": 45,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-002",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A technique that allows multiprocessing on a computer with a single CPU",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "multiprogramming",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-002",
+      "order_no": 46,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-003",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The act of more than one user using a computer at the same time",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "time sharing",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-003",
+      "order_no": 47,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-004",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The activity of executing a program",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "process",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-004",
+      "order_no": 48,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-005",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A storage system in which the first entry in is the first entry out",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "queue",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-005",
+      "order_no": 49,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-006",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Extended storage space created by the memory manager",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "virtual memory",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 27 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-006",
+      "order_no": 50,
+      "source_pdf_page": 27
+    },
+    {
+      "question_id": "q-ch03-matching-007",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Memory area whose contents cannot be altered",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "ROM",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-007",
+      "order_no": 51,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-008",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The phenomenon of a user performing more than one activity at the same time",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "multitasking",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-008",
+      "order_no": 52,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-009",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Allows the user to communicate with the computer system while the user’s application is being performed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "interactive processing",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-009",
+      "order_no": 53,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-010",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A situation in which activities find themselves waiting on each other",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "deadlock",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-010",
+      "order_no": 54,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-011",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of communicating with a computer user by means of images rather than words",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "GUI",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-011",
+      "order_no": 55,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-012",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The requirement that a process complete a block of instructions before another process is allowed to start the block",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "mutual exclusion",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-012",
+      "order_no": 56,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-013",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The program first executed when a computer is turned on",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "bootstrap",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-013",
+      "order_no": 57,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-014",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A sequence of folders each containing the next",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "directory path",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-014",
+      "order_no": 58,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-015",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The heart of an operating system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "kernel",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-015",
+      "order_no": 59,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-016",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A signal that suspends the CPU’s current activities",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "interrupt",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-016",
+      "order_no": 60,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-017",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A tool used to monitor a computer system’s activities",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "auditing software",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-017",
+      "order_no": 61,
+      "source_pdf_page": 28
+    },
+    {
+      "question_id": "q-ch03-matching-018",
+      "chapter_id": 3,
+      "chapter_code": "ch03",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of restricting the capabilities of different processes",
+      "options": [
+        {
+          "label": "T01",
+          "text": "auditing software",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bootstrap",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "deadlock",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "directory path",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "GUI",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "interactive processing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interrupt",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "kernel",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "multiprogramming",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "multitasking",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "mutual exclusion",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "privilege levels",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "process",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "queue",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "ROM",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "shell",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "time sharing",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "virtual memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "privilege levels",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 28 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch03-matching-018",
+      "order_no": 62,
+      "source_pdf_page": 28
     }
   ]
 }

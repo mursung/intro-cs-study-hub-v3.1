@@ -175,5 +175,12 @@
     "file": "Behavior Learning from Surperivsed to Reinforcement Learning.pdf",
     "status": "目录初稿",
     "points": []
+  },
+  {
+    "id": "tb12",
+    "title": "计算理论（补充题库）",
+    "file": "TheoryOfComputation.pdf",
+    "status": "题库补充专题，与课程第十二章区分；知识点待整理",
+    "points": []
   }
 ]

@@ -32,7 +32,11 @@
   ],
   "questions": [
     {
-      "ext_id": "q-ch02-001",
+      "question_id": "q-ch02-001",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is not contained in a CPU?",
       "options": [
         {
@@ -56,20 +60,40 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "指令寄存器、程序计数器和通用寄存器都在 CPU 内部。内存单元属于主存，不在 CPU 中。",
-      "knowledge_point": {
-        "code": "kp-ch02-cpu"
-      },
       "knowledge_point_ids": [
         "kp-ch02-cpu"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 1",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch02-001",
+      "order_no": 0,
+      "source_pdf_page": 11,
+      "knowledge_point": {
+        "code": "kp-ch02-cpu"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-002",
+      "question_id": "q-ch02-002",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions (as described in the language description table) changes the contents of a memory cell?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
       "options": [
         {
@@ -93,21 +117,41 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
       "explanation": "30AB 的操作码是 3，表示 STORE，会把寄存器 0 的内容写入地址 AB 的内存单元。1xxx 和 2xxx 是把内存或立即数装入寄存器，4xxx 是寄存器之间传送，都不会改写内存。",
-      "knowledge_point": {
-        "code": "kp-ch02-data-transfer"
-      },
       "knowledge_point_ids": [
         "kp-ch02-data-transfer",
         "kp-ch02-machine-lang"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 2",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch02-002",
+      "order_no": 1,
+      "source_pdf_page": 11,
+      "knowledge_point": {
+        "code": "kp-ch02-data-transfer"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-003",
+      "question_id": "q-ch02-003",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions (as described in the language description table) places 00000000 in register A?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
       "options": [
         {
@@ -131,21 +175,93 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "2A00 的操作码是 2，表示把立即数 00 装入寄存器 A，所以寄存器 A 变成 00000000。1A00 装入的是内存 00 号单元的内容，不一定是 0；3A00 是写内存；200A 写入的是寄存器 0。",
-      "knowledge_point": {
-        "code": "kp-ch02-data-transfer"
-      },
       "knowledge_point_ids": [
         "kp-ch02-data-transfer",
         "kp-ch02-machine-lang"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 3",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-003",
+      "order_no": 2,
+      "source_pdf_page": 11,
+      "knowledge_point": {
+        "code": "kp-ch02-data-transfer"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-004",
+      "question_id": "q-ch02-single-004",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following instructions (as described in the language description table) places 00000000 in\nregister 5?",
+      "options": [
+        {
+          "label": "A",
+          "text": "25FF",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "9555",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "15FF",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "8555",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-004",
+      "order_no": 3,
+      "source_pdf_page": 11,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-004",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions (as described in the language description table) will not change the contents of register 5?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
       "options": [
         {
@@ -169,21 +285,41 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "A508 表示把寄存器 5 循环右移 8 次。寄存器是 8 位，右移整整 8 位后位模式回到原样，所以内容不变。前三条都会改写寄存器 5。",
-      "knowledge_point": {
-        "code": "kp-ch02-alu-ops"
-      },
       "knowledge_point_ids": [
         "kp-ch02-alu-ops",
         "kp-ch02-machine-lang"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 5",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-004",
+      "order_no": 4,
+      "source_pdf_page": 11,
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-005",
+      "question_id": "q-ch02-005",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions (as described in the language description table) is equivalent to requesting that register A be rotated to the left by three bits?\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
       "options": [
         {
@@ -207,21 +343,93 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "教材里的旋转指令只提供循环右移。8 位寄存器循环左移 3 位，等价于循环右移 5 位，对应指令 AA05。",
-      "knowledge_point": {
-        "code": "kp-ch02-alu-ops"
-      },
       "knowledge_point_ids": [
         "kp-ch02-alu-ops",
         "kp-ch02-machine-lang"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 11 页 · 原题 6",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-005",
+      "order_no": 5,
+      "source_pdf_page": 11,
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-006",
+      "question_id": "q-ch02-single-007",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following instructions (as described in the language description table) changes the contents of\nregister 7?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4077",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "4075",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "4057",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "37BB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 11 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-007",
+      "order_no": 6,
+      "source_pdf_page": 11,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-006",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is not a form of parallel processing?",
       "options": [
         {
@@ -240,20 +448,87 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "SISD 是单指令单数据，属于传统的串行处理。SIMD 和 MIMD 才是并行处理的常见分类。",
-      "knowledge_point": {
-        "code": "kp-ch02-architecture"
-      },
       "knowledge_point_ids": [
         "kp-ch02-architecture"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 8",
-      "review_status": "ok",
-      "sample": true
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": true,
+      "ext_id": "q-ch02-006",
+      "order_no": 7,
+      "source_pdf_page": 12,
+      "knowledge_point": {
+        "code": "kp-ch02-architecture"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-007",
+      "question_id": "q-ch02-single-009",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In which of the following locations is information most readily available for manipulation by the CPU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "General-purpose registers",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Main memory",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "y C. Mass storage",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-009",
+      "order_no": 8,
+      "source_pdf_page": 12,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-007",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "The bus in a computer is an example of which form of communication?",
       "options": [
         {
@@ -272,20 +547,40 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "教材中的计算机总线在同一时刻用多条线路并行传送一个字的各位，因此属于并行通信。",
-      "knowledge_point": {
-        "code": "kp-ch02-architecture"
-      },
       "knowledge_point_ids": [
         "kp-ch02-architecture"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 10",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-007",
+      "order_no": 9,
+      "source_pdf_page": 12,
+      "knowledge_point": {
+        "code": "kp-ch02-architecture"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-008",
+      "question_id": "q-ch02-008",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions does not fall in the category of arithmetic/logic instructions?",
       "options": [
         {
@@ -309,21 +604,140 @@
           "is_correct": true
         }
       ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
       "explanation": "ROTATE、ADD、OR 都属于算术或逻辑运算。JUMP 用来改变程序执行顺序，是控制类指令，不是算术/逻辑指令。",
-      "knowledge_point": {
-        "code": "kp-ch02-machine-lang"
-      },
       "knowledge_point_ids": [
         "kp-ch02-machine-lang",
         "kp-ch02-control-flow"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 11",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-008",
+      "order_no": 10,
+      "source_pdf_page": 12,
+      "knowledge_point": {
+        "code": "kp-ch02-machine-lang"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-009",
+      "question_id": "q-ch02-single-012",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following instructions falls in the category of data transfer instructions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "LOAD",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "AND",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ROTATE",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "JUMP",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-012",
+      "order_no": 11,
+      "source_pdf_page": 12,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-single-013",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a component of a machine instruction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Op-code",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Port",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Operand",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-013",
+      "order_no": 12,
+      "source_pdf_page": 12,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-009",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following is not an activity performed entirely within a CPU?",
       "options": [
         {
@@ -347,20 +761,144 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
       "explanation": "做布尔运算、算术运算，以及在寄存器之间搬数据，都可以在 CPU 内部完成。取指令需要访问主存，不能完全在 CPU 内部完成。",
-      "knowledge_point": {
-        "code": "kp-ch02-cpu"
-      },
       "knowledge_point_ids": [
         "kp-ch02-cpu"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 12 页 · 原题 14",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-009",
+      "order_no": 13,
+      "source_pdf_page": 12,
+      "knowledge_point": {
+        "code": "kp-ch02-cpu"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
     },
     {
-      "ext_id": "q-ch02-010",
+      "question_id": "q-ch02-single-015",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What mask in register F would cause the instruction 8AAF (refer to the language description table) to put\na 0 in the most significant bit of register A without disturbing the other bits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11111110",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "00000001",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "10000000",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "011111111",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "needs_review",
+      "review_notes": "原题 D 写成 9 位 011111111，和 8 位机器字长不符；掩码应为 01111111。保留原排版，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-015",
+      "order_no": 14,
+      "source_pdf_page": 12,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-single-016",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "What mask in register F would cause the instruction 7AAF (refer to the language description table) to put\na 1 in the most significant bit of register A without disturbing the other bits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11111110",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "00000001",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "10000000",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "011111111",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 12 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-016",
+      "order_no": 15,
+      "source_pdf_page": 12,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-010",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
       "stem": "Which of the following instructions will not produce the same result as the other two? (Refer to the language description table.)\n\n指令表参考（本题采用 8 位寄存器，数字均为十六进制）：\n1RXY：把内存地址 XY 的内容装入寄存器 R。\n2RXY：把立即数 XY 装入寄存器 R。\n3RXY：把寄存器 R 的内容写入内存地址 XY。\n40RS：把寄存器 R 的内容复制到寄存器 S。\nAR0X：把寄存器 R 循环右移 X 位。",
       "options": [
         {
@@ -379,18 +917,3953 @@
           "is_correct": false
         }
       ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
       "explanation": "这三条都是对寄存器 5 做循环右移。A502 右移 2 次；A50A 右移 10 次，10 除以 8 余 2，和右移 2 次相同。A506 右移 6 次，结果不同。",
-      "knowledge_point": {
-        "code": "kp-ch02-alu-ops"
-      },
       "knowledge_point_ids": [
         "kp-ch02-alu-ops",
         "kp-ch02-machine-lang"
       ],
-      "source_file": "brookshear-test-bank.pdf",
-      "source_page": "brookshear-test-bank.pdf · PDF 第 13 页 · 原题 17",
-      "review_status": "ok",
-      "sample": false
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-010",
+      "order_no": 16,
+      "source_pdf_page": 13,
+      "knowledge_point": {
+        "code": "kp-ch02-alu-ops"
+      },
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-single-018",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following instructions will not produce the same result as the other two? (Refer to the\nlanguage description table.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "9555",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2500",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "1500",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-018",
+      "order_no": 17,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-single-019",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If register A contained the pattern 00000000, which of the following instructions could alter the contents\nof register 0? (Refer to the language description table.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "700A",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "800A",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "900A",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-019",
+      "order_no": 18,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-single-020",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following instructions (as described in the language description table) is essentially an\nunconditional jump?",
+      "options": [
+        {
+          "label": "A",
+          "text": "B033",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "B133",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "B233",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "B333",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-single-020",
+      "order_no": 19,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-001",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If register 0 contains the pattern 01101001 before executing the instruction A003 (see the language\ndescription table), what bit pattern will be in register 0 after the instruction is executed?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "00101101",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-001",
+      "order_no": 20,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-002",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If registers 5 and 6 contain the bit patterns 5A and 58 respectively, what bit pattern will be in register 4 after\nexecuting the instruction 5456? (See language description table.)\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "B2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-002",
+      "order_no": 21,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-003",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If registers 5 and 6 contain the bit patterns 5A and 58 respectively, what bit pattern will be in register 4 after\nexecuting the instruction 6456? (See language description table and assume a floating-point format in which\nthe most significant bit is the sign bit, the next three bits represent the exponent field in excess notation, and\nthe last four bits represent the mantissa.)\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "69",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 13 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-003",
+      "order_no": 22,
+      "source_pdf_page": 13,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-004",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Write the answer to each of the following logic problems.\n10101010 10101010 10101010\nAND 11110000 OR 11110000 XOR 11110000",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "10100000, 11111010, and 01011010",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-004",
+      "order_no": 23,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-005",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose registers E and F contained AA and CC, respectively. What bit pattern would be in register D after\nexecuting each of the following instructions (see language description table)?\nA. 7DEF __________\nB. 8DEF __________\nC. 9DEF __________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. EE B. 88 C. 66",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-005",
+      "order_no": 24,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-006",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If registers 0, 1, and 2 contain the patterns A5, A5, and B7, respectively, which of the following\ninstructions will result in a jump to location AA? (Refer to the language description table.)\nA. B0AA B. B1AA C. B2AA\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A and B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-006",
+      "order_no": 25,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-007",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "If registers 0 and 1 contain the patterns B5 and F0, respectively, what will be in register 1 after executing\neach of the following instructions? (Refer to the language description table.)\nA. A102 __________\nB. 4001 __________\nC. 4010 __________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 3C B. B5 C. F0",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-007",
+      "order_no": 26,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-008",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the instruction B1A5 (as described in the language description table) is stored in main memory at\naddresses E0 and E1. Moreover, suppose registers 0 and 1 both contain the pattern FF. What value will be in\nthe CPU’s program counter immediately after executing the instruction?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A5",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-008",
+      "order_no": 27,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-009",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the instruction B1A5 (as described in the language description table) is stored in main memory at\naddresses E0 and E1. Moreover, suppose registers 0 and 1 contain the patterns FF and 75, respectively. What\nvalue will be in the CPU’s program counter immediately after executing the instruction?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "E2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 14 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-009",
+      "order_no": 28,
+      "source_pdf_page": 14,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-010",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Encode each of the following commands in terms of the machine language described in the language\ndescription table.\nA. __________ LOAD register 7 with the value A5.\nB. __________ LOAD register 7 with the contents of the memory cell at address A5.\nC. __________ ADD the contents of registers 5 and 6 as thought they were values in two’s\ncomplement notation and leave the result in register 4.\nD. __________ OR the contents of registers 5 and 6, leaving the result in register 4.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 27A5 B. 17A5 C. 5456 (or 5465) D. 7456 (or 7465)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 15 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-010",
+      "order_no": 29,
+      "source_pdf_page": 15,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-011",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Encode each of the following commands in terms of the machine language described in the language\ndescription table.\nA. __________ ROTATE the contents of register 7 to the right 5 bit positions.\nB. __________ JUMP to the instruction at address B2 if the content of register 2 equals that of\nregister 0.\nC. __________ ADD the contents of registers 5 and 6 as thought they were values in floating-\npoint notation and leave the result in register 4.\nD. __________ AND the contents of registers 5 and 6, leaving the result in register 4.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. A705 B. B2B2 C. 6456 (or 6465) D. 8456 (or 8465)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 15 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-011",
+      "order_no": 30,
+      "source_pdf_page": 15,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-012",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Decode each of the following instructions that were encoded using the language description table.\nA. 4034 ___________________________________________________________\nB. 8023 ___________________________________________________________\nC. B288 ___________________________________________________________\nD. 2345 ___________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. MOVE the contents of register 3 to register 4.\nB. AND the contents of registers 2 and 3, leaving the result in register 0.\nC. JUMP to the instruction at address 88 if the contents of register 2 equals that of register 0.\nD. LOAD register 3 with the pattern 45.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 15 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-012",
+      "order_no": 31,
+      "source_pdf_page": 15,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-013",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Decode each of the following instructions that were encoded using the language description table.\nA. A004 ___________________________________________________________\nB. 1234 ___________________________________________________________\nC. 5678 ___________________________________________________________\nD. C000 ___________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. ROTATE the contents of register 0 to the right by four bit positions.\nB. LOAD register 2 with the bit pattern from the memory cell at address 34.\nC. ADD the contents of registers 7 and 8 as though they represented values encoded in two’s\ncomplement notation and leave the result in register 6.\nD. HALT.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 15 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-013",
+      "order_no": 32,
+      "source_pdf_page": 15,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-014",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content\n00 21\n01 0B\n02 14\n03 04\n04 C0\n05 00\nA. What bit pattern will be in register 4 when the machine halts?\n___________\nB. What bit pattern will be in register 1 when the machine halts?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. C0 B. 0B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 16 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-014",
+      "order_no": 33,
+      "source_pdf_page": 16,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-015",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content address content\n00 10 07 00\n01 02 08 C0\n02 24 09 00\n03 04 0A C0\n04 B4 0B 00\n05 0A 0C C0\n06 C0 0D 00\nA. What bit pattern will be in register 0 when the machine halts?\n___________\nB. What bit pattern will be in register 4 when the machine halts?\n___________\nC. What bit pattern will be in the program counter when the machine halts?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 24 B. 04 C. 08",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 16 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-015-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-015",
+      "order_no": 34,
+      "source_pdf_page": 16,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-016",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content address content\n00 25 07 00\n01 03 08 C0\n02 20 09 00\n03 F9 0A C0\n04 53 0B 00\n05 05 0C C0\n06 33 0D 00\nA. What bit pattern will be in register 5 when the machine halts?\n____________\nB. What bit pattern will be in register 0 when the machine halts?\n____________\nC. What bit pattern will be in register 3 when the machine halts?\n____________\nD. What bit pattern will be at memory location 00 when the machine halts?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 03 B. F9 C. FC D. FC",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 17 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-016",
+      "order_no": 35,
+      "source_pdf_page": 17,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-017",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content address content\n00 25 07 00\n01 03 08 34\n02 A5 09 04\n03 02 0A B0\n04 35 0B 03\n05 03 0C C0\n06 24 0D 00\nA. What bit pattern will be in register 5 when the machine halts?\n____________\nB. What bit pattern will be in the program counter when the machine halts?\n____________\nC. What bit pattern will be at memory location 04 when the machine halts?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. C0 B. 05 C. 00",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 17 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-017-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-017",
+      "order_no": 36,
+      "source_pdf_page": 17,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-018",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Below is a short routine written in the machine language described in the language description table and\nstored in a machine's memory beginning at address 50. What must be in the memory cell at address 40 to\navoid an unending loop?\nAddress Instruction\n50 2001\n52 1340\n54 8330\n56 B352\n58 ...\n________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Any bit pattern whose least significant bit is 0",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 18 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-018-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-018",
+      "order_no": 37,
+      "source_pdf_page": 18,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-019",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content address content\n00 B0 07 C0\n01 03 08 00\n02 25 09 23\n03 B0 0A B0\n04 0C 0B 03\n05 C0 0C B0\n06 00 0D 07\nA. How many instructions will be executed before the machine halts?\n____________\nB. What bit pattern will be in the program counter when the machine halts?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 4 B. 09",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 18 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-019-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-019",
+      "order_no": 38,
+      "source_pdf_page": 18,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-short_answer-020",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. Answer the questions below assuming that the machine is started\nwith its program counter containing 00.\naddress content address content\n00 20 07 12\n01 02 08 B2\n02 21 09 0C\n03 01 0A B0\n04 22 0B 06\n05 01 0C C0\n06 52 0D 00\nA. What bit pattern will be in register 2 when the machine halts?\n___________\nB. How many times will the instruction at address 06 be executed before the machine halts?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 02 B. 2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 18 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-short_answer-020-prompt-1.png",
+        "bank/q-ch02-short_answer-020-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-short_answer-020",
+      "order_no": 39,
+      "source_pdf_page": 18,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-001",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the machine cycle.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Fetch an instruction and increment the program counter, decode the instruction, and execute the\ninstruction.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-001",
+      "order_no": 40,
+      "source_pdf_page": 19,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-002",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the concept of throughput and techniques by which throughput is increased.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Throughput measures the amount of “work” performed by a computer rather than the speed with\nwhich the computer executes instructions. Throughput is increased by introducing parallel processing\ntechniques such as pipeling or parallel processing via multiprocessor designs.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 20 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-002",
+      "order_no": 41,
+      "source_pdf_page": 20,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-003",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the difference between a conditional jump instruction and an unconditional jump instruction?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A conditional jump instruction will result in a “jump” to another location only under certain\nconditions whereas an unconditional jump instruction will result in a “jump” to another location under all\nconditions.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 20 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-003",
+      "order_no": 42,
+      "source_pdf_page": 20,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-004",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The following is a routine encoded in the machine language described in the language description table.\nExplain (in a single sentence) what the routine does. (Explain what the entire routine does as a unit rather than\nreciting what each instruction does.)\n12A0\n32B0\n12A1\n32B1\n12A2\n32B2",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It copies the contents of memory cells A0 through A2 to memory cells B0 through B2.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 20 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-004",
+      "order_no": 43,
+      "source_pdf_page": 20,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-005",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The following is a routine encoded in the machine language described in the language description table.\nExplain (in a single sentence) what the routine does. (Explain what the entire routine does as a unit rather than\nreciting what each instruction does.)\n210F\n12A0\n8212\n32A0",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It places 0s in the four most significant bits of memory cell A0 without disturbing the other four\nbits.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 20 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-005",
+      "order_no": 44,
+      "source_pdf_page": 20,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-006",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The following table shows a portion of a machine's memory containing a program written in the language\ndescribed in the language description table. What will happen if the machine is started with its program\ncounter containing 00?\naddress content\n00 21\n01 B0\n02 31\n03 04\n04 C0\n05 00",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The machine will change the last instruction to a jump instruction and continue to repeat the same\nroutine over and over.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 20 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch02-essay-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch02-essay-006",
+      "order_no": 45,
+      "source_pdf_page": 20,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-007",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Using the machine language described in the language description table, write a sequence of instructions\nthat will place the pattern FF in the memory cell at address A0.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2XFF, 3XA0 (where X can be any register but must be the same in both instructions)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 21 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-007",
+      "order_no": 46,
+      "source_pdf_page": 21,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-008",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Using the machine language described in the language description table, write a sequence of instructions\nthat will place a 1 in the most significant bit of the memory cell at address A0 without disturbing the other\nbits.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2X80, 1YA0, 7YXY, 3YA0 (where X and Y can be any distinct registers)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 21 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-008",
+      "order_no": 47,
+      "source_pdf_page": 21,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-009",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Using the machine language described in the language description table, write a sequence of instructions\nthat will add five to the value (represented in two’s complement notation) stored at memory address A0.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2X05, 1YA0, 5YXY, 3YA0 (where X and Y can be any distinct registers)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 21 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-009",
+      "order_no": 48,
+      "source_pdf_page": 21,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-010",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Using the machine language described in the language description table, write a sequence of instructions\nthat will subtract one from the value (represented in two’s complement notation) stored at memory address\nA0.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2XFF, 1YA0, 5YXY, 3YA0 (where X and Y can be any distinct registers)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 21 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-010",
+      "order_no": 49,
+      "source_pdf_page": 21,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-essay-011",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Using the machine language described in the language description table, write a sequence of instructions\nthat will shift the contents of the memory cell at address A0 three bit positions to the right while filling the\nholes at the left end with 0s.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1XA0, AX03, 2Y1F, 8XXY, 3XA0 (where X and Y can be any distinct registers)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 21 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-essay-011",
+      "order_no": 50,
+      "source_pdf_page": 21,
+      "context_images": [
+        "bank/language-table-1.png",
+        "bank/language-table-2.png"
+      ]
+    },
+    {
+      "question_id": "q-ch02-matching-001",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The part of a machine instruction that identifies the basic operation to be performed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "op-code",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-001",
+      "order_no": 51,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-002",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of encoding instructions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "machine language",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-002",
+      "order_no": 52,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-003",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The process of fetching and executing instructions that is repeated over and over by the CPU",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "machine cycle",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-003",
+      "order_no": 53,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-004",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A location within a CPU for temporary data storage",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": true
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "register",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-004",
+      "order_no": 54,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-005",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of isolating particular bits within a bit pattern",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "masking",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-005",
+      "order_no": 55,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-006",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The communication path between a CPU and main memory",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "bus",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-006",
+      "order_no": 56,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-007",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The technique of communicating with peripheral devices as though they were memory cells",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "memory-mapped I/O",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-007",
+      "order_no": 57,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-008",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of processing more than one instruction at a time",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "pipeling",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-008",
+      "order_no": 58,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-009",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A technique of recording programs in main memory from where they can be accessed and executed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": true
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T20",
+      "reference_answer": "stored-program concept",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-009",
+      "order_no": 59,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-010",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Used by the CPU to keep its place in the program being executed main memory from where they can be retrieved and executed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "program counter",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-010",
+      "order_no": 60,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-011",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The interface between “a computer” and a peripheral device",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "controller",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-011",
+      "order_no": 61,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-012",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Modulator-demodulator",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "modem",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-012",
+      "order_no": 62,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-013",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The “connection” through which a CPU communicates with a peripheral device",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "port",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-013",
+      "order_no": 63,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-014",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A communication system by which a variety of peripheral devices can be connected to a computer",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T21",
+      "reference_answer": "USB",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-014",
+      "order_no": 64,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-015",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Used to synchronize the operations within a computer",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "clock",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-015",
+      "order_no": 65,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-016",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means by which a peripheral device reports its condition",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": true
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T19",
+      "reference_answer": "status word",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-016",
+      "order_no": 66,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-017",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of measuring the rate of data transfer",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "bps",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-017",
+      "order_no": 67,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-018",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A computer whose machine language contains many complex instructions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "CISC",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-018",
+      "order_no": 68,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-019",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Refers to the two-way communication that takes place between a computer an a peripheral device",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "handshaking",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-019",
+      "order_no": 69,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-020",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Refers to a communication path’s maximum capacity for transferring data",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "bandwidth",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-020",
+      "order_no": 70,
+      "source_pdf_page": 19
+    },
+    {
+      "question_id": "q-ch02-matching-021",
+      "chapter_id": 2,
+      "chapter_code": "ch02",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The ability of a peripheral device to communicate directly with a computer’s main memory",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bandwidth",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "bps",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "bus",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "CISC",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "clock",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "controller",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "DMA",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "handshaking",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "machine cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "machine language",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "masking",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "memory-mapped I/O",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "modem",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "op-code",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "pipeling",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "port",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "program counter",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "register",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "status word",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "stored-program concept",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "USB",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "DMA",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 19 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch02-matching-021",
+      "order_no": 71,
+      "source_pdf_page": 19
     }
   ]
 }

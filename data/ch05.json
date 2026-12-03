@@ -1,0 +1,2922 @@
+{
+  "chapter": {
+    "code": "ch05",
+    "title": "算法",
+    "order_no": 5
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch05-single-001",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an activity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Program",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Process",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-001",
+      "order_no": 0,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-002",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a representation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Program",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Process",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-002",
+      "order_no": 1,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-003",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following set of instructions defines an algorithm in the formal, strict sense?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-003-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-003",
+      "order_no": 2,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-004",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of repeating a block of instructions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Posttest loop",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Recursion",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Assignment statement",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-004",
+      "order_no": 3,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-005",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "When searching within the list\nLewis, Maurice, Nathan, Oliver, Pat, Quincy, Roger, Stan, Tom\nwhich of the following entries will be found most quickly using the sequential search algorithm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lewis",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Pat",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Tom",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-005",
+      "order_no": 4,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-006",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "When searching within the list\nLewis, Maurice, Nathan, Oliver, Pat, Quincy, Roger, Stan, Tom\nwhich of the following entries will be found most quickly using the binary search algorithm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lewis",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Pat",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Tom",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-006",
+      "order_no": 5,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-007",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following lists would not be obtained at some point when applying the insertion sort\nalgorithm to the list below?\nSylvia\nNancy\nLois\nAlice",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nancy, Sylvia, Lois, Alice",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Alice, Lois, Nancy, Sylvia",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Alice, Sylvia, Nancy, Lois",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Lois, Nancy, Sylvia, Alice",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 39 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-007",
+      "order_no": 6,
+      "source_pdf_page": 39
+    },
+    {
+      "question_id": "q-ch05-single-008",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In general, an algorithm in which of the following categories is considered more efficient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-008",
+      "order_no": 7,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-009",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The insertion sort algorithm is an example of an algorithm in which of the following classes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-009-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-009",
+      "order_no": 8,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-010",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The binary search algorithm is an example of an algorithm in which of the following classes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-010",
+      "order_no": 9,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-011",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Under the assumption that X takes on only integer values, which of the following is the termination\ncondition for the following loop?\nwhile (X < 5) do\n( . . . )",
+      "options": [
+        {
+          "label": "A",
+          "text": "X < 5",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "X > 4",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "X < 4",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-011-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-011",
+      "order_no": 10,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-012",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Under the assumption that X takes on only integer values, which of the following is the termination\ncondition for the following loop?\nrepeat ( . . . )\nuntil (X < 5)",
+      "options": [
+        {
+          "label": "A",
+          "text": "X < 5",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "X > 4",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "X > 5",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-012",
+      "order_no": 11,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-013",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Under the assumption that N takes on only integer values, which of the following is the termination\ncondition in the following recursive procedure?\nprocedure xxx (N)\nif (N < 5) then (apply the procedure xxx to the value N + 1)\nelse (print the value of N)",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 40 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-013-prompt-1.png",
+        "bank/q-ch05-single-013-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-013",
+      "order_no": 12,
+      "source_pdf_page": 40
+    },
+    {
+      "question_id": "q-ch05-single-014",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Under the assumption that N takes on only integer values, which of the following is the termination\ncondition in the following recursive procedure?\nprocedure xxx (N)\nif (N < 5) then (print the value of N)\nelse (apply the procedure xxx to the value N - 1)",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 41 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-014",
+      "order_no": 13,
+      "source_pdf_page": 41
+    },
+    {
+      "question_id": "q-ch05-single-015",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a loop invariant at the point at which the test for termination is performed in\nthe following loop structure?\n←\nX 3;\nwhile (X < 5) do\n←\n(X X + 2)",
+      "options": [
+        {
+          "label": "A",
+          "text": "X > 5",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "X < 5",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "X ≥ 5",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "X ≤ 5",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 41 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-015-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-015",
+      "order_no": 14,
+      "source_pdf_page": 41
+    },
+    {
+      "question_id": "q-ch05-single-016",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a loop invariant at the point at which the test for termination is performed in\nthe following loop structure?\n←\nX 3;\n←\nrepeat (X X + 2)\nuntil (X > 5)",
+      "options": [
+        {
+          "label": "A",
+          "text": "X > 5",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "X < 8",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "X ≥ 5",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "X ≤ 6",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 41 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-016",
+      "order_no": 15,
+      "source_pdf_page": 41
+    },
+    {
+      "question_id": "q-ch05-single-017",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the base case in the recursive procedure below?\nprocedure xxx (N)\nif (N = 0) then (print the value of N)\nelse (apply the procedure xxx to the value N - 1)",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 41 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-017-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-017",
+      "order_no": 16,
+      "source_pdf_page": 41
+    },
+    {
+      "question_id": "q-ch05-single-018",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Preconditions, postconditions, and loop invariants are examples of which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Iterative structures",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Assertions",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Recursion",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 41 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-018",
+      "order_no": 17,
+      "source_pdf_page": 41
+    },
+    {
+      "question_id": "q-ch05-single-019",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following does not print the same sequence of numbers as the others?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 42 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch05-single-019-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-single-019",
+      "order_no": 18,
+      "source_pdf_page": 42
+    },
+    {
+      "question_id": "q-ch05-single-020",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a way of representing algorithms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stepwise refinement",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Flowchart",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Programming language",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 42 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-single-020",
+      "order_no": 19,
+      "source_pdf_page": 42
+    },
+    {
+      "question_id": "q-ch05-short_answer-001",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Define each of the following terms.\nA. Algorithm _______________________________________________________________\nB. Program _______________________________________________________________\nC. Process _______________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. An ordered collection of unambiguous, executable steps that defines a terminating process\nB. A representation of an algorithm (perhaps nonterminating algorithm)\nC. The action of executing a program (or algorithm)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 42 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-001",
+      "order_no": 20,
+      "source_pdf_page": 42
+    },
+    {
+      "question_id": "q-ch05-short_answer-002",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List three of the primitives in the pseudocode developed in this chapter.\n____________________\n____________________\n____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: the assignment statement using ←, the if-then-else statement, the\nwhile statement, the repeat statement, and the definition and activation of procedures.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 42 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [
+        "bank/q-ch05-short_answer-002-answer-1.png"
+      ],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-002",
+      "order_no": 21,
+      "source_pdf_page": 42
+    },
+    {
+      "question_id": "q-ch05-short_answer-003",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of values will be printed when the following instructions are executed?\n←\nX 5;\nif (X < 7) then (print the value 6;\n←\nY 6)\nelse (print the value 4;\n←\nY 4)\nif (Y < 5) then (print the value 3)\nelse (print the value 2)\n_______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "6, 2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 42 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-003-prompt-1.png",
+        "bank/q-ch05-short_answer-003-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-003",
+      "order_no": 22,
+      "source_pdf_page": 42
+    },
+    {
+      "question_id": "q-ch05-short_answer-004",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of values will be printed when the following instructions are executed?\n←\nX 5;\nwhile (X < 7) do\n(print the value of X;\n←\nX X + 1)\nprint the value of X;\nwhile (X > 2) do\n(print the value of X;\n←\nX X - 2)\n_______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "5, 6, 7, 7, 5, 3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 43 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-004",
+      "order_no": 23,
+      "source_pdf_page": 43
+    },
+    {
+      "question_id": "q-ch05-short_answer-005",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of values would be printed if the procedure xxx described below were executed with the\nvalue of N being 9?\nprocedure xxx (N)\nif (N < 4) then (print the value of N;\napply the procedure yyy to the value 7)\nelse (apply the procedure yyy to the value 2;\nprint the value of N)\nprocedure yyy (N)\nif (N < 5) then (print the value of N;\napply the procedure zzz to the value 6)\nelse (apply the procedure zzz to the value 5)\nprocedure zzz (N)\nif (N = 5) then (print the value 7)\nelse (print the value 8)\n________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2, 8, 9",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 43 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-005-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-005",
+      "order_no": 24,
+      "source_pdf_page": 43
+    },
+    {
+      "question_id": "q-ch05-short_answer-006",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "When searching for the entry X within the list\nR, S, T, U, V, W, Z\nhow many entries will be considered before discovering that the entry is not present? (Note that the list is in\nalphabetical order.)\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 43 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-006",
+      "order_no": 25,
+      "source_pdf_page": 43
+    },
+    {
+      "question_id": "q-ch05-short_answer-007",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "When searching for the entry X within the list\nR, S, T, U, V, W, Z\nhow many entries will be considered before discovering that the entry is not present? (Note that the list is in\nalphabetical order.)\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "7",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 43 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-007",
+      "order_no": 26,
+      "source_pdf_page": 43
+    },
+    {
+      "question_id": "q-ch05-short_answer-008",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the binary search algorithm was being used to search for the entry Tom in the list\nNathan, Oliver, Pat, Quincy, Rodger, Stan, Tom\nA. What would be the first entry in the list to be considered? _____________\nB. What would be the second entry in the list to be considered? _____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Quincy B. Stan",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-008",
+      "order_no": 27,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-009",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "At most, how many entries in a list of 5000 names will be interrogated when using the binary search\nalgorithm?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "13",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-009",
+      "order_no": 28,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-010",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "At most, how many entries in a list of 5000 names will be interrogated when using the sequential search\nalgorithm?\n___________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "5000",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-010",
+      "order_no": 29,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-011",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Which of the sequential or binary search algorithms would find the name Kelly in the list\nJohn, Kelly, Lewis, Maurice, Nathan, Oliver, Pat, Quincy, Roger, Stan, Tom\nmore quickly?\n_______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Sequential",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-011",
+      "order_no": 30,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-012",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Which of the sequential or binary search algorithms would find the name Roger in the list\nJohn, Kelly, Lewis, Maurice, Nathan, Oliver, Pat, Quincy, Roger, Stan, Tom\nmore quickly?\n_______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Binary",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-012",
+      "order_no": 31,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-013",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What would be printed if the following instructions were executed?\n←\nX 3;\nprint the value of X;\n←\nY 5;\nif (X < Y) then (print the value 6)\nelse (print the value 7)\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3, 6",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 44 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-013-prompt-1.png",
+        "bank/q-ch05-short_answer-013-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-013",
+      "order_no": 32,
+      "source_pdf_page": 44
+    },
+    {
+      "question_id": "q-ch05-short_answer-014",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What would be printed if the following instructions were executed?\n←\nX 3;\nwhile (X > 0) do\n(print the value of X;\n←\nX X - 1)\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3, 2, 1",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 45 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-014",
+      "order_no": 33,
+      "source_pdf_page": 45
+    },
+    {
+      "question_id": "q-ch05-short_answer-015",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Answer the following questions in terms of the procedure xxx below.\nprocedure xxx (N)\nif (N < 7) then (print the value of N)\nelse (add 3 to the value of N and\nprint the value of N)\nA. What value would be printed if the following procedure were executed with the value of N\nbeing 4?\n____________\nB. What value would be printed if the following procedure were executed with the value of N\nbeing 9?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 4 B. 12",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 45 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-015-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-015",
+      "order_no": 34,
+      "source_pdf_page": 45
+    },
+    {
+      "question_id": "q-ch05-short_answer-016",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of numbers would be printed if the following procedure were executed with the value of\nN being 0?\nprocedure xxx (N)\nwhile (N < 4) do\n(print the value of N;\n←\nN N + 2;\nprint the value of N\n)\n__________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "0, 2, 2, 4",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 45 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-016",
+      "order_no": 35,
+      "source_pdf_page": 45
+    },
+    {
+      "question_id": "q-ch05-short_answer-017",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of numbers would be printed if the following procedure were executed with the value of\nN being 0?\nprocedure xxx (N)\nprint the value of N;\nif (N < 5) then (apply the procedure xxx to the value N + 2);\nprint the value of N\n__________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "0, 2, 4, 6, 6, 4, 2, 0",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 45 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-017-prompt-1.png",
+        "bank/q-ch05-short_answer-017-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-017",
+      "order_no": 36,
+      "source_pdf_page": 45
+    },
+    {
+      "question_id": "q-ch05-short_answer-018",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of numbers would be printed if the following procedure were executed with the value of\nN being 0?\nprocedure xxx (N)\nprint the value of N;\nif (N < 2) then (apply the procedure xxx to the value N + 1)\nelse (print the value of N)\nprint the value of N\n__________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "0, 1, 2, 2, 2, 1, 0",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 46 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-018-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-018",
+      "order_no": 37,
+      "source_pdf_page": 46
+    },
+    {
+      "question_id": "q-ch05-short_answer-019",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What sequence of numbers would be printed if the procedure named xxx as described below were\nexecuted with the value of N being 2?\nprocedure xxx (N) procedure yyy (N)\nprint the value of N; print the value of N;\nif (N < 3) apply the procedure xxx to the value 5;\nthen (apply procedure yyy print the value of N\nto the value 4);\nprint the value of N\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2, 4, 5, 4, 2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 46 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-019-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-019",
+      "order_no": 38,
+      "source_pdf_page": 46
+    },
+    {
+      "question_id": "q-ch05-short_answer-020",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Circle the portion of the program below in which control of the loop is initialized. Draw a rectangle\naround the portion in which the test for termination is performed. Underline the portion in which the state of\nthe loop is moved toward the termination condition.\n←\nX 3;\nwhile (X < 9) do\n←\n(X X + 1)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Circle: ← , Rectangle: , Underline: ←\nX 3 while (X < 9) X X + 1",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 46 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-020-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-020",
+      "order_no": 39,
+      "source_pdf_page": 46
+    },
+    {
+      "question_id": "q-ch05-short_answer-021",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blank in the procedure below so that the procedure prints the integers from 0 up to the integer\nvalue it was given for N. That is, if the procedure is executed with the value of N being 3, it should print 0,\n1, 2, 3.\nprocedure xxx (N)\nif (_________) then (apply the procedure xxx to the value N - 1);\nprint the value of N)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "N > 0",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 46 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-021-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-021",
+      "order_no": 40,
+      "source_pdf_page": 46
+    },
+    {
+      "question_id": "q-ch05-short_answer-022",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify a loop invariant associated with the point in the loop below at which a test for termination is\nperformed.\n←\nX 0;\nrepeat (print the value of X;\n←\nX X + 2)\nuntil (X > 6)\n___________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: X > 0, X < 9, X is an even integer, and others",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 46 页 · 原题 22",
+      "source_question_number": 22,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-short_answer-022-prompt-1.png",
+        "bank/q-ch05-short_answer-022-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-short_answer-022",
+      "order_no": 41,
+      "source_pdf_page": 46
+    },
+    {
+      "question_id": "q-ch05-essay-001",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Rewrite the following routine using a prettest while statement.\nrepeat (print the value of X;\n←\nX X + 1)\nuntil (X > 5)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One possible solution is:\nprint the value of X;\n←\nX X + 1;\n≤\nwhile (X 5) do\n(print the value of X;\n←\nX X + 1)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-001-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch05-essay-001-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-001",
+      "order_no": 42,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-essay-002",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "If numeric values are represented in two’s complement notation, does the following program represent an\ninfinite process? Explain your answer.\n←\nX 2\nwhile (X > 0) do\n←\n(X X + 1)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "(CAUTION: This problem relies on material from Chapter 1.) No, the process will terminate\nbecause X will become negative due to overflow.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-002-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-002",
+      "order_no": 43,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-003",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Identify a flaw in the control of the following loop.\n←\nX 3\n≠\nwhile (X 8) do\n←\n(X X + 2)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The termination condition will never be reached because X will always be odd.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-003-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-003",
+      "order_no": 44,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-004",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Do the following instructions define an algorithm? Explain your answer.\nWrite down all the positive odd integers.\nSelect the integer in the middle of the list.\nPrint the even integer that is one less than the selected odd integer.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "No, the instructions are not executable (not effective).",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-004",
+      "order_no": 45,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-005",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Use a repeat loop structure to produce a non-recursive program segment that prints the same sequence of\nnumbers as the following recursive procedure.\nprocedure xxx (N)\nprint the value of N:\nif (N < 5) then (apply the procedure xxx to the value N + 1)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "repeat (print the value of N;\n←\nN N + 1)\nuntil (N > 6)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-005-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch05-essay-005-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-005",
+      "order_no": 46,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-006",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Use a while loop structure to produce a non-recursive program segment that prints the same sequence of\nnumbers as the following recursive procedure.\nprocedure xxx (N)\nprint the value of N:\nif (N < 5) then (apply the procedure xxx to the value N + 1)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "print the value of N;\nwhile (N < 6) do\n(print the value of N;\n←\nN N + 1)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-006-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch05-essay-006-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-006",
+      "order_no": 47,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-007",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Use a repeat loop rather than a while loop to accomplish the same results as the following program\nsegment. Assume that X will have only integer values. (You may also use an if statement if you like.)\nwhile (X < 5) do\n(print the value of X;\n←\nX X + 1)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "if (X < 5) then (repeat (print the value of X;\n←\nX X + 1)\nuntil (X = 5))",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 48 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-007-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch05-essay-007-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-007",
+      "order_no": 48,
+      "source_pdf_page": 48
+    },
+    {
+      "question_id": "q-ch05-essay-008",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Suppose the statement “X is an integer and X < 5” is a loop invariant at the point at which the test for\ntermination is performed in the loop outlined below. What can be concluded about the value of X\nimmediately after the loop is terminated?\nrepeat ( . . . )\nuntil (X > 3)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "X = 4",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 49 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-008",
+      "order_no": 49,
+      "source_pdf_page": 49
+    },
+    {
+      "question_id": "q-ch05-essay-009",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The pseudocode used in this chapter included both an if-then statement and an if-then-else statement.\nShow how the statement\nif (X = 5) then ( . . . )\nelse ( . . . )\ncan be simulated with a program segment using only if-then statements.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First pick a variable that does not already appear in the program. Call it Y. Then the following\nis a solution:\n←\nY X\nif (Y = 5) then ( . . . )\n≠\nif (Y 5) then ( . . . )\n(Note that “ ≠ ” is not correct since the first then\nif (X = 5) then (…); if (X 5) then (…)\nclause may change the value of X.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 49 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-009-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch05-essay-009-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-009",
+      "order_no": 50,
+      "source_pdf_page": 49
+    },
+    {
+      "question_id": "q-ch05-essay-010",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "The following procedure was designed to compute the largest integer whose square is no greater than N,\nwhere N is assumed to be a positive number. (If N is 5, then the procedure should report the value 2.) Find\nand correct the error.\nprocedure squareroot (N)\n←\nX 0;\n≤\nwhile (X2 N) do\n←\n(X X + 1);\nreport the value of X",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The value reported should be X - 1.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 49 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch05-essay-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch05-essay-010",
+      "order_no": 51,
+      "source_pdf_page": 49
+    },
+    {
+      "question_id": "q-ch05-matching-001",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The fundamental concept in computer science",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "algorithm",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-001",
+      "order_no": 52,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-002",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An informal notation for representing algorithms",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "pseudocode",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-002",
+      "order_no": 53,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-003",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of saving the result of a computation for future use",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "assignment statement",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-003",
+      "order_no": 54,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-004",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of producing different actions depending on a condition",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "if-then-else statement",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-004",
+      "order_no": 55,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-005",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A divide and conquer approach to problem solving",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "stepwise refinement",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-005",
+      "order_no": 56,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-006",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A statement that is true each time a specific point in a repetitive process is reached",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "loop invariant",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-006",
+      "order_no": 57,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-007",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A program segment isolated as a unit",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "procedure",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-007",
+      "order_no": 58,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-008",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The technique of applying a program segment within itself",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "recursion",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-008",
+      "order_no": 59,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-009",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Looks before it leaps",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "pretest loop",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-009",
+      "order_no": 60,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-010",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A formal means of verifying software",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "proof of correctness",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-010",
+      "order_no": 61,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-011",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Less efficient than the binary method",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "sequential search",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-011",
+      "order_no": 62,
+      "source_pdf_page": 47
+    },
+    {
+      "question_id": "q-ch05-matching-012",
+      "chapter_id": 5,
+      "chapter_code": "ch05",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A basic building block",
+      "options": [
+        {
+          "label": "T01",
+          "text": "algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "assignment statement",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "if-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "loop invariant",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "pretest loop",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "primitive",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "procedure",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "proof of correctness",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "pseudocode",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "recursion",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "sequential search",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "stepwise refinement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "primitive",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 47 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch05-matching-012",
+      "order_no": 63,
+      "source_pdf_page": 47
+    }
+  ]
+}

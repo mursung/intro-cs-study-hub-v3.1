@@ -1,5 +1,7 @@
 # 成员四题库审核与学习页接入
 
+> 本文保留 2026-12-02 的首批交付审核记录。完整题库及多题型、知识点映射现状以 [完整题库接入说明](full-question-bank.md) 为准。
+
 本次基于本地 main 快照 42713c1 检查，原始交付保存在 data/member4 和 docs/member4 中。正式导入采用网站已有 schema.sql、init_db.py 与根目录 quiz.db。
 
 ## 审核结果

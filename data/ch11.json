@@ -1,0 +1,3756 @@
+{
+  "chapter": {
+    "code": "ch11",
+    "title": "人工智能",
+    "order_no": 11
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch11-single-001",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an example of procedural knowledge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Knowing the rate of growth of the world’s population",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Knowing how to tie your shoes",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Knowing your name",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Knowing the exchange rate of different national currencies",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-001",
+      "order_no": 0,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-002",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a component of a production system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Control system",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Collection of states",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Associative memory",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Collection of productions",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-002",
+      "order_no": 1,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-003",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is actually constructed during a heuristic search?",
+      "options": [
+        {
+          "label": "A",
+          "text": "State graph",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Search tree",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Production system",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-003",
+      "order_no": 2,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-004",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "A heuristic is applied during a search process in hopes of producing a",
+      "options": [
+        {
+          "label": "A",
+          "text": "Depth-first search",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Breadth-first search",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-004",
+      "order_no": 3,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-005",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If the heuristic being used is the-number-of-tiles-out-of-place, which of the following eight-puzzle will be\ngiven priority for further consideration by a heuristic search?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-005-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-005",
+      "order_no": 4,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-006",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If a heuristic search is used to solve the eight-puzzle from the starting configuration below using the-\nnumber-of-tiles-out-of-place as the heuristic, which of the following nodes will not be considered during the\nsearch?\n1 2\n4 5 3\n7 8 6",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 102 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-006",
+      "order_no": 5,
+      "source_pdf_page": 102
+    },
+    {
+      "question_id": "q-ch11-single-007",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following learning technique results in an agent merely performing a pre-recorded sequence\nof steps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Imitation",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Supervised training",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Reinforcement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-007",
+      "order_no": 6,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-008",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In an artificial neural network, which of the following pairs of weights would cause a processing unit with\ntwo inputs and a threshold value of 3 to produce an output of 1 only when both of its inputs are 1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0, 0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2, 0",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0, 2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "2, 2",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-008",
+      "order_no": 7,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-009",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In an artificial neural network, which of the following pairs of weights would cause a processing unit with\ntwo inputs and a threshold value of 2 to produce an output of 0 only when both of its inputs are 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0, 0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "3, 0",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0, 3",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "3, 3",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-009",
+      "order_no": 8,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-010",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In an artificial neural network, what must be true about the threshold value of a processing unit that\nprocesses an output of 1 when all of its inputs are 0?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is less than -2.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "It is not positive.",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Both A and B are true.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Nothing can be determined without knowing the weights.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-010",
+      "order_no": 9,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-011",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "A memory system that is able to provide related information is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Read-only memory (ROM)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Associative memory",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "An artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Main memory",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-011",
+      "order_no": 10,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-012",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In an artificial neural network, what input values will cause the processing unit below to produce an\noutput of 1.",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 103 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-012",
+      "order_no": 11,
+      "source_pdf_page": 103
+    },
+    {
+      "question_id": "q-ch11-single-013",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "In an artificial neural network, which of the Boolean operations AND, OR, and XOR can a single\nprocessing unit with two inputs be programmed to compute?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AND only",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "OR only",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "XOR only",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "AND and OR only",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 104 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-013",
+      "order_no": 12,
+      "source_pdf_page": 104
+    },
+    {
+      "question_id": "q-ch11-single-014",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The diagram below represents an associative memory as described in the text. If each unit has a\nthreshold value of 0.5, what stable state will the system reach if it is initiated with the top and bottom units\nexcited and the others inhibited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 104 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-014-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-014",
+      "order_no": 13,
+      "source_pdf_page": 104
+    },
+    {
+      "question_id": "q-ch11-single-015",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The diagram below represents an associative memory as described in the text. If each unit has a\nthreshold value of 0.5, what stable state will the system reach if it is initiated with the top and left-most units\nexcited and the others inhibited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 104 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-015-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-015",
+      "order_no": 14,
+      "source_pdf_page": 104
+    },
+    {
+      "question_id": "q-ch11-single-016",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The diagram below represents an associative memory as describe in the text. If the center unit has a\nthreshold value of 2.5, under what condition will it become excited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "原题选项 D（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 104 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch11-single-016-prompt-1.png",
+        "bank/q-ch11-single-016-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-single-016",
+      "order_no": 15,
+      "source_pdf_page": 104
+    },
+    {
+      "question_id": "q-ch11-single-017",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following programming methodologies seeks to develop software by a “trial and error”\napproach?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Object-oriented programming",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Evolutionary programming",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Declarative programming",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 105 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-017",
+      "order_no": 16,
+      "source_pdf_page": 105
+    },
+    {
+      "question_id": "q-ch11-single-018",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "At what “stage” of analysis is the meaning of a pronoun such as he or she identified?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Syntactic analysis",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Semantic analysis",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Contextual analysis",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 105 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-018",
+      "order_no": 17,
+      "source_pdf_page": 105
+    },
+    {
+      "question_id": "q-ch11-single-019",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "At what “stage” of analysis are the sentences\nThere were exactly twelve books on the table.\nand\nThere were twelve books on the table, no more and no less.\nrecognized as saying the same thing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Syntactic analysis",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Semantic analysis",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Contextual analysis",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 105 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-019",
+      "order_no": 18,
+      "source_pdf_page": 105
+    },
+    {
+      "question_id": "q-ch11-single-020",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "At what “stage” of analysis is the meaning of the word ball in the following sentence determined?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Syntactic analysis",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Semantic analysis",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Contextual analysis",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 105 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "needs_review",
+      "review_notes": "原题提到“following sentence”但未提供句子，缺少判断语境。仅供核对，不自动判分。",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-020",
+      "order_no": 19,
+      "source_pdf_page": 105
+    },
+    {
+      "question_id": "q-ch11-single-021",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a statement of the closed-world assumption?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The database contains only partial information.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The database contains only true statements.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "If a statement is not a consequence of information in the database, then the statement is false.",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "The database contains all the information known to humans.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 105 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-single-021",
+      "order_no": 20,
+      "source_pdf_page": 105
+    },
+    {
+      "question_id": "q-ch11-short_answer-001",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List two types of agent actions/responses that are more complex than mere reflect actions.\n_________________\n_________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: goal-directed actions and knowledge-based actions.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 106 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 106
+    },
+    {
+      "question_id": "q-ch11-short_answer-002",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each blank below place a P or an S to indicate whether the associated activity is performance oriented\n(P) or simulation oriented (S).\n____ Writing a program that applies a particular economic theory to see if that theory leads to\nrealistic consequences.\n____ Writing a program to allow a database system to receive requests verbally.\n____ Writing a program to control an automated aircraft landing system.\n____ Writing a program to handle a university’s registration system.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "S, P, P, P",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 106 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 106
+    },
+    {
+      "question_id": "q-ch11-short_answer-003",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in the blanks below that are associated with tasks that could likely be performed by means of\nrelatively simple pattern matching methods as opposed to requiring advanced image analysis techniques.\n____ Identifying characters on a printed page\n____ Identifying one domino from another\n____ Distinguishing the parts of a photograph that represent living organic entities as opposed\nto inert objects.\n____ Distinguishing photographs of family outings from those of business meetings",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "First and second",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 106 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 106
+    },
+    {
+      "question_id": "q-ch11-short_answer-004",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A production system consists of a collection of ___________ representing various configurations of the\nproblem at hand, a collection of ______________ representing potential steps from one “configuration” to\nanother, and a ____________________ whose task is to find a solution to the problem at hand.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "States, productions, control system",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 106 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 106
+    },
+    {
+      "question_id": "q-ch11-short_answer-005",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the task of solving the equation 3x + 2 = 17 were analyzed as a production system.\nA. What would be the goal state?\n__________\nB. What would be the production that would probably be applied first?\n______________________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Any set of valid equations containing x = 5.\nB. The most likely answer would be “subtract 2 from both sides of the equation.” Another\npossibility is “divide both sides of the equation by 3.”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 106 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 106
+    },
+    {
+      "question_id": "q-ch11-short_answer-006",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "How many nodes would be in the search tree generated by a heuristic search when solving the eight-\npuzzle from the starting configuration below if the-number-of-tiles-out-of-place were used as the heuristic?\n1 2\n4 5 3\n7 8 6\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "7 or 8 (depending on whether the student counts both of the final options or stops with only\nthe goal)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 107 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-006-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 107
+    },
+    {
+      "question_id": "q-ch11-short_answer-007",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose the search tree below is being constructed to solve the eight-puzzle using the-number-of-tiles-\nout-of-place as the heuristic. In each blank under a terminal node, write the heuristic value of the associated\nnode. Then, circle the node that the search would pursue next.\n1 3\n4 2 6\n7 5 8\n/ | \\\n1 3 1 2 3 1 3\n4 2 6 4 6 4 2 6\n7 5 8 7 5 8 7 5 8\n___ ___ ___",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "4, 2, 4. Circle: center node",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 107 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-007-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 107
+    },
+    {
+      "question_id": "q-ch11-short_answer-008",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What is the effective input of an artificial neuron whose inputs are 1, 0, 1 and whose associated weights\nare 3, -3, -1, respectively?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 107 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 107
+    },
+    {
+      "question_id": "q-ch11-short_answer-009",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blank at the output end of each processing unit in the artificial neural network below to show\nthe output value of the corresponding unit.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Input units are both 1, output unit is 0.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 107 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-009-prompt-1.png",
+        "bank/q-ch11-short_answer-009-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 107
+    },
+    {
+      "question_id": "q-ch11-short_answer-010",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks with input values that will cause the artificial neural network below to produce an\noutput of 1.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Upper input: 0, lower input: 1",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 108 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-010-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 108
+    },
+    {
+      "question_id": "q-ch11-short_answer-011",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the weights in the processing unit below so that the unit produces an output of 1 only when the\nupper input is 1 and the lower input is 0.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1, -1 is a possible answer.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 108 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-011-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 108
+    },
+    {
+      "question_id": "q-ch11-short_answer-012",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the weights in the processing unit below so that the unit produces an output of 1 only when the\nupper two inputs are 1 and the lower input is 0.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1, 1, -1 is a possible answer.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 108 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-012-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 108
+    },
+    {
+      "question_id": "q-ch11-short_answer-013",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The diagram below represents an associative memory as described in the text. What threshold value\ncould be assigned to all the units to ensure that no unit would ever be excited by the others?\n_________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Any value bigger than 1",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 108 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-013-prompt-1.png",
+        "bank/q-ch11-short_answer-013-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 108
+    },
+    {
+      "question_id": "q-ch11-short_answer-014",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The field of research known as _______________________ seeks to apply survival-of-the-fittest\ntheories to the problem solving process. In particular, _________________________ is the subfield that\nseeks to apply such evolutionary principles to the programming process.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Genetic algorithms, evolutionary programming",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 109 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 109
+    },
+    {
+      "question_id": "q-ch11-short_answer-015",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each blank below, write syntactic, semantic, or contextual to indicate which form of analysis is\nrequired to perform the associated task.\n______________ Identify the subject in the sentence “John ate the ice cream.”\n______________ Recognize that the sentence “John ate the ice cream” means the same as the\nsentence “The ice cream was eaten by John.”\n______________ Identify the object in the sentence “John ate the ice cream.”\n______________ Identify the person referred to by the pronoun he in the sentence “He ate the\nice cream.”",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Syntactic, semantic, syntactic, contextual",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 109 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 109
+    },
+    {
+      "question_id": "q-ch11-short_answer-016",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blank entries in the semantic net below to reflect the meaning of the sentence “Dumbo ate\npeanuts.”",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The type is “eat,” and the object is “peanuts.”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 109 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-short_answer-016-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 109
+    },
+    {
+      "question_id": "q-ch11-short_answer-017",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in each blank below that is associated with a conclusion that would require the closed-world\nassumption in the context of a database that contained a list of subscribers to the New York Times.\n_____ John Doe subscribes to the New York Times.\n_____ John Doe does not subscribe to the New York Times.\n_____ Either Mary Doe or John Doe does not subscribe to the New York Times.\n_____ Either Mary Doe or John Doe subscribes to the New York Times.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Second and third",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 109 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 109
+    },
+    {
+      "question_id": "q-ch11-short_answer-018",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Place an X in each blank below that is associated with a statement that would be considered true by a\nclosed-world database containing only the statement “Kermit is a frog OR Miss Piggy is an actress.”\n_____ Kermit is a frog.\n_____ Miss Piggy is not an actress.\n_____ Kermit is not a frog AND Miss Piggy is not an actress.\n_____ Kermit is not a frog.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Second, third, and fourth",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-essay-001",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between declarative knowledge and procedural knowledge.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Declarative knowledge is knowing facts, whereas procedural knowledge is being able to\nperform a task.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 111 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-001",
+      "order_no": 39,
+      "source_pdf_page": 111
+    },
+    {
+      "question_id": "q-ch11-essay-002",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between image processing and image analysis.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Image processing deals with the issue of clarifying the image such as removing flaws and\nidentifying regions. Image analysis deals with the issues of extracting information from the image.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 111 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-002",
+      "order_no": 40,
+      "source_pdf_page": 111
+    },
+    {
+      "question_id": "q-ch11-essay-003",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the distinction between a state graph and a search tree.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A state graph is a picture of the entire “problem space” whereas a search tree contains only the\npart of the “problem space” relevant to the problem at hand.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 111 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-003",
+      "order_no": 41,
+      "source_pdf_page": 111
+    },
+    {
+      "question_id": "q-ch11-essay-004",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Draw the search tree that would be generated by a heuristic search when solving the eight-puzzle from\nthe starting configuration below assuming that “the number of tiles out of place” were used as the heuristic.\n1 2 3\n5 6\n4 7 8",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "1 2 3\n5 6\n4 7 8\n/ | \\\n2 3 1 2 3 1 2 3\n1 5 6 4 5 6 5 6\n4 7 8 7 8 4 7 8\n|\n1 2 3\n4 5 6\n7 8\n/ \\\n1 2 3 1 2 3\n4 6 4 5 6\n7 5 8 7 8",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 111 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-essay-004-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch11-essay-004-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-essay-004",
+      "order_no": 42,
+      "source_pdf_page": 111
+    },
+    {
+      "question_id": "q-ch11-essay-005",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Draw the search tree that would be generated by a breadth-first search when solving the eight-puzzle\nfrom the starting configuration below.\n1 2 3\n4 5 6\n7 8",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "(The order of the rows may vary.)\n1 2 3\n4 5 6\n7 8\n/ \\\n1 2 3 1 2 3\n5 6 4 5 6\n4 7 8 7 8\n/ \\ / \\\n2 3 1 2 3 1 2 3 1 2 3\n1 5 6 5 6 4 6 4 5 6\n4 7 8 4 7 8 7 5 8 7 8",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 111 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-essay-005-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch11-essay-005-answer-1.png",
+        "bank/q-ch11-essay-005-answer-2.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-essay-005",
+      "order_no": 43,
+      "source_pdf_page": 111
+    },
+    {
+      "question_id": "q-ch11-essay-006",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between weak AI and strong AI.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Weak AI is the conjecture that machines can be programmed to appear to be intelligent. Strong\nAI is the conjecture that machines can be programmed to be intelligent.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 112 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-006",
+      "order_no": 44,
+      "source_pdf_page": 112
+    },
+    {
+      "question_id": "q-ch11-essay-007",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Why would the search process used in the text to solve the eight-puzzle not be applicable in cases of\ncompetitive games such as chess or checkers?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "In a competitive game, the “puzzle solver” does not get to choose every move but must alternate\nwith an opponent who is trying to reach different goals.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 112 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-007",
+      "order_no": 45,
+      "source_pdf_page": 112
+    },
+    {
+      "question_id": "q-ch11-essay-008",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Suppose the eight-puzzle was extended to a four-by-four tray containing 11 tiles with the solved puzzle\nappearing as below.\n1 2 3 4\n5 6 7 8\n9 10 11 12\n13 14 15\nWhat problem would occur if our heuristic search (using the-number-of-tiles-out-of-place) was applied to\nsolve the puzzle start from the configuration below? How could that problem be overcome?\n1 11 15 12\n5 6 7 8\n9 10 2 3\n13 14 4",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The search will repeatedly move the 2, 3, and 4 tiles around in the bottom right corner\nbecause doing otherwise would cause an additional tile to be moved out of its correct position. A solution is\nto rate the various options by the sum of the heuristic value and the number of moves required to reach the\ncurrent position rather than merely the heuristic. This allows moves that increase the heuristic to ultimately\nlook better than continuing to repeat moves that do not increase the heuristic.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 112 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch11-essay-008-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch11-essay-008",
+      "order_no": 46,
+      "source_pdf_page": 112
+    },
+    {
+      "question_id": "q-ch11-essay-009",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "How does the process of “programming” an artificial neural network differ from the traditional\nprogramming process?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The traditional programming process involves giving a machine specific instructions as to what\nit is to do, whereas “programming” an artificial neural network is a training process involving numerous\ntrail-and-error steps.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 112 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-009",
+      "order_no": 47,
+      "source_pdf_page": 112
+    },
+    {
+      "question_id": "q-ch11-essay-010",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "When trying to understand a natural language, what are the distinctions between syntactic analysis,\nsemantic analysis, and contextual analysis?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Syntactic analysis seeks to identify the grammatical role of each word, semantic analysis seeks\nto identify the meaning of the sentence, and contextual analysis seeks to resolve ambiguities in meaning by\nconsidering the context of the sentence.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 112 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-010",
+      "order_no": 48,
+      "source_pdf_page": 112
+    },
+    {
+      "question_id": "q-ch11-essay-011",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Do you believe the weak AI conjecture, the strong AI conjecture, or neither? Support your choice.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Answers will vary but all should reflect an understanding of what the conjectures are.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 113 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-011",
+      "order_no": 49,
+      "source_pdf_page": 113
+    },
+    {
+      "question_id": "q-ch11-essay-012",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the frame problem?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It is the problem of keeping information up-to-date in an environment in which changes have\nindirect consequences.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 113 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-essay-012",
+      "order_no": 50,
+      "source_pdf_page": 113
+    },
+    {
+      "question_id": "q-ch11-matching-001",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A responsive entity",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "agent",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-001",
+      "order_no": 51,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-002",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of measuring a machine’s ability to perform like a human",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "Turing test",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-002",
+      "order_no": 52,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-003",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The task of understanding an image",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "image analysis",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-003",
+      "order_no": 53,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-004",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "To identify by comparing to predefined patterns",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "template matching",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-004",
+      "order_no": 54,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-005",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “universal” approach to the construction of reasoning systems",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "production system",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-005",
+      "order_no": 55,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-006",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A tool for simulating intuition",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "heuristic",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-006",
+      "order_no": 56,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-007",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The result of considering all options equally important",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "breadth-first search",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-007",
+      "order_no": 57,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-008",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “picture” of all states and productions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "state graph",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-008",
+      "order_no": 58,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-009",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of obtaining a statement that is a logical consequence of other statements",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "inference rule",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-009",
+      "order_no": 59,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-010",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The “database” used by an intelligent system to support its reasoning",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "real-world knowledge",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-010",
+      "order_no": 60,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-011",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A multiprocessor computer consisting of many simple processors",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "artificial neural network",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-011",
+      "order_no": 61,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-012",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A field of artificial intelligence that applies evolutionary theories to the software development process",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "genetic algorithms",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-012",
+      "order_no": 62,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-013",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The ability to recall related information",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "associative memory",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-013",
+      "order_no": 63,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-014",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A software package for solving problems within a particular field",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "expert system",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-014",
+      "order_no": 64,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-015",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of representing knowledge",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "semantic net",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-015",
+      "order_no": 65,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-016",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "To relate a sentence to its environment",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "contextual analysis",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-016",
+      "order_no": 66,
+      "source_pdf_page": 110
+    },
+    {
+      "question_id": "q-ch11-matching-017",
+      "chapter_id": 11,
+      "chapter_code": "ch11",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The study of human communication",
+      "options": [
+        {
+          "label": "T01",
+          "text": "agent",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "artificial neural network",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "associative memory",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "breadth-first search",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "contextual analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "expert system",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "genetic algorithms",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "heuristic",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "image analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "inference rule",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "linguistics",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "production system",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "real-world knowledge",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "semantic net",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "state graph",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "template matching",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "Turing test",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "linguistics",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 110 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch11-matching-017",
+      "order_no": 67,
+      "source_pdf_page": 110
+    }
+  ]
+}

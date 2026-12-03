@@ -1,0 +1,4664 @@
+{
+  "chapter": {
+    "code": "ch07",
+    "title": "软件工程",
+    "order_no": 7
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch07-single-001",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following software engineering methodologies is the most rigid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Incremental model",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Waterfall model",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Extreme programming",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Evolutionary prototyping",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-001",
+      "order_no": 0,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-002",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a notational system for representing object-oriented designs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "UML",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Structure charts",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Modular designs",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Dataflow diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-002",
+      "order_no": 1,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-003",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an attempt to construct software from off-the-shelf components as is done in\nother engineering fields?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Extreme programming",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Evolutionary prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Component architecture",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "e D. Open-source development",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-003",
+      "order_no": 2,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-004",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is most likely an example of a one-to-one relationship?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Subscribers and magazines",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Birth dates and people",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Planets and their moons",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "s D. Dinner guests and table settings",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-004",
+      "order_no": 3,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-005",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is most likely an example of a many-to-many relationship?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Subscribers and magazines",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Birth dates and people",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Planets and their moons",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "s D. Dinner guests and table settings",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-005",
+      "order_no": 4,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-006",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a feature of UML?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use case diagrams",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Class diagrams",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Dataflow diagrams",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Sequence diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-006",
+      "order_no": 5,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-007",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The use of design patterns in software engineering was adopted from what other field?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Business administration",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "n B. Architecture",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Biology",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Chemistry",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-007",
+      "order_no": 6,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-008",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a form of glass-box testing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "basis path testing",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Boundary value analysis",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Beta testing",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 60 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-008",
+      "order_no": 7,
+      "source_pdf_page": 60
+    },
+    {
+      "question_id": "q-ch07-single-009",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a means of controlling the complexity of a software system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CRC cards",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Modularity",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Specifications",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Beta testing",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-009",
+      "order_no": 8,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-010",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a way of testing the design of a software system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Entity-relationship diagram",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Class diagram",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Structured walkthrough",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-010",
+      "order_no": 9,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-011",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not related to the others?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Structure Chart",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Imperative paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Class diagram",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Procedure",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-011",
+      "order_no": 10,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-012",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the method proposed by UML for representing sequences of communication\nbetween objects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class diagram",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Sequence diagram",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Generalization",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-012",
+      "order_no": 11,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-013",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not represented in a class diagram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Generalizations",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The methods within a class",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "The attributes within a class",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "The number of instances each class will have",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-013",
+      "order_no": 12,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-014",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is least related to the Pareto principle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "When it rains, it pours.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Birds of a feather flock together.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Better late than never.",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-014",
+      "order_no": 13,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-015",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The Pareto principle is traditionally applied during which phase of software development?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Analysis",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Design",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Implementation",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Testing",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-015",
+      "order_no": 14,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-016",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the oldest approach to software development?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Waterfall model",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Extreme programming",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 61 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-016",
+      "order_no": 15,
+      "source_pdf_page": 61
+    },
+    {
+      "question_id": "q-ch07-single-017",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a tool for designing modular systems?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Structure charts",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Data dictionaries",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Class diagrams",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Sequence diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-017",
+      "order_no": 16,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-single-018",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a stronger form of cohesion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Functional cohesion",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Logical cohesion",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-018",
+      "order_no": 17,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-single-019",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following appears to be the most functionally cohesive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A module that handles all of a customers banking needs",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "A module that handles only transactions related to checking accounts",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "A module that only records deposits to checking accounts",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "A module that collects data for monthly statements",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-019",
+      "order_no": 18,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-single-020",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "If a class diagram indicates a one-to-one relationship between class X and class Y, then",
+      "options": [
+        {
+          "label": "A",
+          "text": "there will be only one object in the system of “type” X.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "each object of “type” X will be associated with only one object of “type” Y.",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "there will be exactly one object of “type” X and exactly one object of “type” Y.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "an object of “type” Y cannot occur without first constructing an object of “type” X.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-020",
+      "order_no": 19,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-single-021",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Copyright laws were established",
+      "options": [
+        {
+          "label": "A",
+          "text": "to allow authors to distribute their work while maintaining certain ownership rights.",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "to allow authors to maintain ownership of their ideas.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "to restrict access to publications to certain groups within society.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "to allow ideas to be traced back to their origins.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-single-021",
+      "order_no": 20,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-short_answer-001",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify the stage of software development in which each of the following activities is performed.\nA. _____________________ Programming is conducted.\nB. _____________________ Class diagrams are drawn.\nC. _____________________ User needs are analyzed.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Implementation B. Design C. Analysis",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 62 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 62
+    },
+    {
+      "question_id": "q-ch07-short_answer-002",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "During the analysis stage of software development, user needs are identified in the form of non-\ntechnical ________________ that are then converted into technical __________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "requirements, specifications",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 63 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 63
+    },
+    {
+      "question_id": "q-ch07-short_answer-003",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Prototyping occurs in two forms. In one, called __________________ prototyping the original\nprototype is slowly enhanced to become the final product. In the other, called _______________\nprototyping, the original prototype is used as an “experimental” system that is ultimately discarded.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Evolutionary, throwaway",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 63 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 63
+    },
+    {
+      "question_id": "q-ch07-short_answer-004",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Answer the following questions in terms of the structure chart below.\nA. What modules directly use the services of module E?\n____________\nB. The services of which modules are directly used by module A?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. C and D B. B, C, and D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 63 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch07-short_answer-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 63
+    },
+    {
+      "question_id": "q-ch07-short_answer-005",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Based on the structure chart below, in which module does the data item w originate?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 63 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch07-short_answer-005-prompt-1.png",
+        "bank/q-ch07-short_answer-005-prompt-2.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 63
+    },
+    {
+      "question_id": "q-ch07-short_answer-006",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In an object-oriented design using UML, __________ diagrams are used to represent classes and their\nbasic relationships, whereas _____________ diagrams are used to represent communication between\nobjects.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Class, sequence",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-007",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each of the following, indicate whether the information would be represented within a use case\ndiagram, a class diagram, or a sequence diagram.\nA. __________________ The methods within a class\nB. __________________ The ways in which the system will interact with its environment\nC. __________________ The manner in which its internal objects will interact\nD. __________________ Relationships among classes",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Class diagram B. Use case diagram C. Sequence diagram D. Class diagram",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-008",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "____________ is a notational system for representing object-oriented designs. It includes standards for\nrepresenting _______________ diagrams that show how users interact with the proposed system as well\nas ______________diagrams that show how objects within the proposed system will interact.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "UML, use case, sequence",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-009",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Give an example of a one-to-many relationship.\n____________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Answers may vary. Examples include: classrooms to chairs (a classroom has many chairs but\neach chair is in only one classroom), mothers to children (a mother may have many children but each child\nhas only one mother), and many others.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-010",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the activity relates to a structure chart or a class diagram.\nA. ___________________ Identifying actions to be performed\nB. ___________________ Identifying the types of objects in a system\nC. ___________________ Identifying relationships between “types” of objects\nD. ___________________ Identifying how activities performed by different procedures relate to\none another",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Structure chart B. Class diagram C. Class diagram D. Structure chart",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-011",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the activity relates to a sequence diagram or a dataflow diagram.\nA. ___________________ Identifying messages passed between objects\nB. ___________________ Identifying how data items are combined to produce new items\nC. ___________________ Identifying how tasks are performed via object interactions\nD. ___________________ Identifying how information and leaves a system",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Sequence diagram B. Dataflow diagram C. Sequence diagram D. Dataflow\ndiagram",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 64 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 64
+    },
+    {
+      "question_id": "q-ch07-short_answer-012",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the phrase relates to coupling or cohesion.\nA. ___________________ The interaction between modules\nB. ___________________ Passing data from one module to another\nC. ___________________ Ensuring that a module performs a unique task in its entirety",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Coupling B. Coupling C. Cohesion",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 65 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 65
+    },
+    {
+      "question_id": "q-ch07-short_answer-013",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify two forms of inter-module coupling.\n______________________\n______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Data coupling and control coupling",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 65 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 65
+    },
+    {
+      "question_id": "q-ch07-short_answer-014",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the activity is a form of glass-box testing or black-box testing.\nA. ___________________ Basis path testing\nB. ___________________ Boundary value analysis\nC. ___________________ Beta testing",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Glass-box testing B. Black-box testing C. Black-box testing",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 65 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 65
+    },
+    {
+      "question_id": "q-ch07-short_answer-015",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the activity relates to glass-box testing or black-box testing.\nA. ___________________ Testing to see if the system performs in a timely manner\nB. ___________________ Designing test data to ensure that each instruction is executed at least\nonce\nC. ___________________ Testing to see if the software system meets the requirements\nidentified during original analysis",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Black-box testing B. Glass-box testing C. Black-box testing",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 65 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 65
+    },
+    {
+      "question_id": "q-ch07-short_answer-016",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "State the Pareto principle in the context of software engineering.\n__________________________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Errors in a software system tend to be concentrated in relatively small areas.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 65 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 65
+    },
+    {
+      "question_id": "q-ch07-short_answer-017",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each case below indicate whether the activity is primarily top-down or bottom-up.\nA. ___________________ Building software from previously constructed components\nB. ___________________ Dividing a module into smaller modules to obtain greater cohesion\nC. ___________________ Designing a dataflow diagram by successively adding more\nspecificity",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Bottom-up B. Top-down C. Top-down",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-short_answer-018",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "As a general rule, one should strive to ____________________ (maximize or minimize) coupling\nbetween modules and to ____________________ (maximize or minimize) cohesion within modules.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "minimize, maximize",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-short_answer-019",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Give two examples of recent advances in software engineering.\n_____________________\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "There are many possible answers (and they vary depending on the interpretation of “recent.”\nAnswers include: component architecture, the application of design patterns, open-source development,\nextreme programming, the use of prototypes, CASE tools, the development of UML, and others.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-019",
+      "order_no": 39,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-short_answer-020",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify two legal techniques that have been applied to protect a software developer’s ownership rights.\n_____________________\n_____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include copyright law, patent law, and nondisclosure agreements.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-short_answer-020",
+      "order_no": 40,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-essay-001",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Identify two distinctions between software engineering and other traditional fields of engineering.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: In contrast to traditional fields of engineering, there is a lack of\nmetrics for measuring quantities in software engineering. Software engineering does not involve tolerances\nin the sense of traditional engineering. Traditional engineering builds products from off-the-shelf\ncomponents; this is still a goal in software engineering.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-001",
+      "order_no": 41,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-essay-002",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In what sense is the software life cycle different from the life cycle of other products?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Software does not wear out so rather than needing maintenance in the traditional sense, software\nrequires modification due to changing environments or detection of errors.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-002",
+      "order_no": 42,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-essay-003",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between open-source development and beta testing.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Open-source development involves “testers” to modify software whereas beta testing allows\nthem only to report errors.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-003",
+      "order_no": 43,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-essay-004",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the data coupling represented by the following structure chart.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The modules B, A, D, and E are coupled via the data item w. B creates w and passes it to A, A\npasses it to D, and D passes it to E.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch07-essay-004-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch07-essay-004",
+      "order_no": 44,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-essay-005",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the control coupling represented by the following structure chart.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Module A can pass control to modules B, C, and D. Each of modules C and D can pass\ncontrol to E.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch07-essay-005-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch07-essay-005",
+      "order_no": 45,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-006",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Describe the process of a structured walkthrough.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A structured walkthrough is a “theatrical” exercise in which people play the roles of various\nsoftware modules in order to identify flaws in the system’s design.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-006",
+      "order_no": 46,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-007",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In what sense is the object-oriented paradigm ideal for implementing design patterns?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The object-oriented paradigm uses classes as templates for constructing objects. This\n“template” approach is a natural means of implementing design patterns.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-007",
+      "order_no": 47,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-008",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Give an argument supporting the statement that modularity is the most important principle in software\nengineering.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Modularity, which is found in all software engineering paradigms, is the primary means of\ndealing with complexity.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-008",
+      "order_no": 48,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-009",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between structure charts and class diagrams.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The two are used in different design paradigms. Structure charts are used to represent the\nrelationship between procedural modules in an imperative design. Class diagrams are used to represent the\nrelationship between classes in an object-oriented design.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-009",
+      "order_no": 49,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-010",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain some of the ways in which software engineering has benefited from the development of the\nobject-oriented paradigm.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The concept of classes and objects provides an excellent modularizing tool. Moreover, it has\nprovided a means of implementing design patterns so that software can be constructed from prefabricated\nunits.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-010",
+      "order_no": 50,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-011",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the role of each of the following forms of documentation: user documentation, technical\ndocumentation, and system documentation.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "User documentation explains how to use a system as an abstract tool. Technical documentation\nexplains how to install a system, how to update the system, and perhaps how to customize the system.\nSystem documentation explains the internal construction of the system to support internal modifications.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 68 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-011",
+      "order_no": 51,
+      "source_pdf_page": 68
+    },
+    {
+      "question_id": "q-ch07-essay-012",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why inheritance may not be the best way of implementing generalizations among classes.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Inheritance introduces a strong coupling between classes that may cease to be valid in later\nsoftware modifications.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 69 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-essay-012",
+      "order_no": 52,
+      "source_pdf_page": 69
+    },
+    {
+      "question_id": "q-ch07-matching-001",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of quantifying",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "metric",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-001",
+      "order_no": 53,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-matching-002",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Develop, use, modify",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "software life cycle",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-002",
+      "order_no": 54,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-matching-003",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An older, rather rigid approach to software development",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T21",
+      "reference_answer": "waterfall model",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-003",
+      "order_no": 55,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-matching-004",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An approach to software development in which partial systems are constructed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "prototyping",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 66 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-004",
+      "order_no": 56,
+      "source_pdf_page": 66
+    },
+    {
+      "question_id": "q-ch07-matching-005",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of constructing software from prefabricated units",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "component architecture",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-005",
+      "order_no": 57,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-006",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of representing procedural dependencies",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "structure chart",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-006",
+      "order_no": 58,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-007",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The “glue” that holds a module together",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "cohesion",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-007",
+      "order_no": 59,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-008",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A diagram representing communication between objects",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "sequence diagram",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-008",
+      "order_no": 60,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-009",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A diagram representing communication between a system and its users",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": true
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T20",
+      "reference_answer": "use case diagram",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-009",
+      "order_no": 61,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-010",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A standard notational system for representing object-oriented designs",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": true
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T19",
+      "reference_answer": "UML",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-010",
+      "order_no": 62,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-011",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of implementing implicit coupling",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "global data",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-011",
+      "order_no": 63,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-012",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of managing complexity within a large software system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "modularity",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-012",
+      "order_no": 64,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-013",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of testing a design before it is implemented",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "structured walkthrough",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-013",
+      "order_no": 65,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-014",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Allows potential users to experiment with preliminary versions of software",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "beta testing",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-014",
+      "order_no": 66,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-015",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Confirms that the internal structure of a software system is reliable",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "glass-box testing",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-015",
+      "order_no": 67,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-016",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A somewhat renegade methodology for software development",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "open-source development",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-016",
+      "order_no": 68,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-017",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The beginning of the software development phase",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "analysis",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-017",
+      "order_no": 69,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-018",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "System requirements translated into technical context",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "specifications",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-018",
+      "order_no": 70,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-019",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A central warehouse of information regarding data throughout a system",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "data dictionary",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-019",
+      "order_no": 71,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-020",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "General to specific (as opposed to specific to general)",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": true
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "top-down",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-020",
+      "order_no": 72,
+      "source_pdf_page": 67
+    },
+    {
+      "question_id": "q-ch07-matching-021",
+      "chapter_id": 7,
+      "chapter_code": "ch07",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A type of relationship between entities",
+      "options": [
+        {
+          "label": "T01",
+          "text": "analysis",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "beta testing",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "cohesion",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "component architecture",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "data dictionary",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "glass-box testing",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "global data",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "metric",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "modularity",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "one-to-many",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "open-source development",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "prototyping",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "sequence diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "software life cycle",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specifications",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "structure chart",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "structured walkthrough",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "top-down",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "UML",
+          "is_correct": false
+        },
+        {
+          "label": "T20",
+          "text": "use case diagram",
+          "is_correct": false
+        },
+        {
+          "label": "T21",
+          "text": "waterfall model",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "one-to-many",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 67 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch07-matching-021",
+      "order_no": 73,
+      "source_pdf_page": 67
+    }
+  ]
+}

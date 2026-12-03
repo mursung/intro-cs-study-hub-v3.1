@@ -1,0 +1,3844 @@
+{
+  "chapter": {
+    "code": "ch10",
+    "title": "计算机图形学",
+    "order_no": 10
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch10-single-001",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not associated with a parallel projection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Projection plane",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Projectors",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Center of projection",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "All of the above",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C (Note that a parallel projection is produced by drawing projectors that are parallel to the\nprojection plane.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-001",
+      "order_no": 0,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-002",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The image is stored in the",
+      "options": [
+        {
+          "label": "A",
+          "text": "Image window",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Z-buffer",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Center of projection",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Frame buffer",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-002",
+      "order_no": 1,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-003",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The shape of an object is usually represented by",
+      "options": [
+        {
+          "label": "A",
+          "text": "A sphere",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "A polygonal mesh",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "A triangle",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "A texture map",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-003",
+      "order_no": 2,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-004",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "A polygonal mesh consists of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Planer patches",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Pixels",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Spheres",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Bezier curves",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-004",
+      "order_no": 3,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-005",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a way of constructing a polygonal mesh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Digitizing",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Texture mapping",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Particle system",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-005",
+      "order_no": 4,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-006",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not contained in a scene graph?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Models of the objects in the scene",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Information about the camera",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Information about lighting",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "The view volume",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-006",
+      "order_no": 5,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-007",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The incidence angle is measured relative to",
+      "options": [
+        {
+          "label": "A",
+          "text": "The line normal to the surface",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "A line parallel to the surface",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "The line followed by the reflected ray",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "None of the above",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 95 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-007",
+      "order_no": 6,
+      "source_pdf_page": 95
+    },
+    {
+      "question_id": "q-ch10-single-008",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The phenomenon of a light ray bending as it passes through materials of different density is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reflection",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Incidence",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Refraction",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Ray tracing",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-008",
+      "order_no": 7,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-009",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not naturally handled by a local lighting model?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Specular light",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Ambient light",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Shadows",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-009",
+      "order_no": 8,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-010",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a step in the traditional rendering pipeline?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Rasterization",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "In-betweening",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Clipping",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-010",
+      "order_no": 9,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-011",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is associated with clipping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Phong shading",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The view volume",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Bump mapping",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-011",
+      "order_no": 10,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-012",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not associated with scan conversion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A z-buffer",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Digitizing",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Pixel positions",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-012",
+      "order_no": 11,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-013",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Another name for scan conversion is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rasterization",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Digitizing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Ray tracing",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 96 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-013",
+      "order_no": 12,
+      "source_pdf_page": 96
+    },
+    {
+      "question_id": "q-ch10-single-014",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Hidden-surface removal is the process of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discarding those objects that fall outside the view volume",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Applying a parallel projection rather than a perspective projection",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Identifying parts of surfaces that are in a shadow",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Identifying surfaces that are blocked from the camera’s view",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-014",
+      "order_no": 13,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-015",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the simplest shading technique?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Phong shading",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Flat shading",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Gouraud shading",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Bump mapping",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-015",
+      "order_no": 14,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-016",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an advantage of ray tracing over the traditional rendering pipeline?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is less time consuming.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "It implements a local lighting model.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "It can be implemented in real time.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "It implements a global lighting model.",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-016",
+      "order_no": 15,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-017",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which is not a feature of radiosity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Objects tend to appear dull rather than shiny.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Moving the camera position does not require massive changes.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Specular light is easily simulated.",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "It is a computationally complex undertaking.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-017",
+      "order_no": 16,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-018",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a property of the rendering pipeline?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It relies on recursive ray tracing.",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "It implements a local lighting model.",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "It is often implemented in firmware.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Its use leads to efficient rendering systems.",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-018",
+      "order_no": 17,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-019",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Producing a sequence of frames to fill the gap between key frames is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Storyboarding",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Morphing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "In-betweening",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Motion capture",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-019",
+      "order_no": 18,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-020",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Motion capture is a means of applying",
+      "options": [
+        {
+          "label": "A",
+          "text": "A global lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "A local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Kinematics",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 97 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-020",
+      "order_no": 19,
+      "source_pdf_page": 97
+    },
+    {
+      "question_id": "q-ch10-single-021",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Avars are used to",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adjust a character’s shape",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Simulate textured surfaces",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Locate objects in a scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Reposition the camera",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-single-021",
+      "order_no": 20,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-001",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The subfield of computer graphics that involves producing images of virtual worlds is called _______.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "3D graphics",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-002",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The modeling process concludes with the construction of a ______________, which is a data structure\ncontaining models of all the objects in a scene as well as camera information.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Scene graph",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-003",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The shape of an object is typically represented by means of a ____________, which represents the shape\nas a collection of flat surfaces.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Polygonal mesh",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-004",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Suppose each row below represents the vertices of a planar patch. What three vertices would describe a\nplanar patch that would complete the polygonal mesh?\n_________ __________ _________\n(0, 0, 0) (1, 0, 0) (0, 0, 1)\n(0, 0, 0) (0, 1, 0) (0, 0, 1)\n(0, 0, 0) (0, 1, 0) (1, 0, 0)",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "(1, 0, 0) (0, 1, 0) (0, 0, 1) (Note: Order is not important.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-005",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A _________ is a procedural model that uses numerous small particles to simulate an object.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Particle system",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-006",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The shading technique called __________ produces a faceted image.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Flat shading",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-007",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Bright highlights on an object are produced by __________ light.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Sepcular",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-008",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Clipping is the process of restricting attention to objects (or parts of objects) that are within the\n___________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "View volume",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 98 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 98
+    },
+    {
+      "question_id": "q-ch10-short_answer-009",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Another name for scan conversion is ____________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Rasterization",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-010",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The ____________ represents the portion of the projection plane that will contribute to the final image.\nA bit map of that image is stored in the ___________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Image window, Frame buffer",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-011",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A storage area called a __________ is often used to record distance information to be used in hidden-\nsurface removal.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Z-buffer",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-012",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The ________ algorithm is a simple approach to performing hidden-surface removal.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Painter’s",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-013",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A line perpendicular to a surface is called a __________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Normal (or perhaps a normal line)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-014",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "An alternative to flat shading is ______________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Any of the following are acceptable: Gouraud shading, Phong shading, bump mapping.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-015",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The steps of clipping, hidden-surface removal, and shading are often referred to collectively as the\n_______________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Rendering pipeline",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-016",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Although __________ implements a global lighting model, it is time consuming and gives undue\nemphasis to specular light.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Ray tracing",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-017",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Although __________ implements a global lighting model, it is time consuming and gives undue\nemphasis to diffuse light.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Radiosity",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-018",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Each of the images used to produce an animated sequence is called a _________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Frame",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-019",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "An animation project usually starts by constructing a _________, which consists of a collection of\nimages that represent significant points in the sequence.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Storyboard",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-019",
+      "order_no": 39,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-020",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Producing animation frames by computing the effects of forces is an application of __________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Dynamics",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 99 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-020",
+      "order_no": 40,
+      "source_pdf_page": 99
+    },
+    {
+      "question_id": "q-ch10-short_answer-021",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Producing animation frames by simulating the movements of joints and appendages is an application of\n___________.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Kinematics",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-short_answer-021",
+      "order_no": 41,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-essay-001",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Design a polygonal mesh for a cube. Represent each planar patch as a list of vertices in traditional\nrectangular coordinates.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The most obvious answer would be something like this:\n(0, 0, 0) (1, 0, 0) (1, 1, 0) (0, 1, 0)\n(0, 0, 0) (1, 0, 0) (1, 0, 1) (0, 0, 1)\n(0, 0, 0) (0, 1, 0) (0, 1, 1) (0, 0, 1)\n(0, 0, 1) (1, 0, 1) (1, 1, 1) (0, 1, 1)\n(0, 1, 0) (0, 1, 1) (1, 1, 1) (1, 1, 0)\n(1, 0, 0) (1, 1, 0) (1, 1, 1) (1, 0, 1)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-essay-001",
+      "order_no": 42,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-essay-002",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Compare the application of dynamics and kinematics in the field of animation.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Dynamics is based on laws of physics whereas kinematics is based on the possible positions of\njoints and appendages.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-essay-002",
+      "order_no": 43,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-essay-003",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Compare various approaches to shading.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Topics that the student might address include flat shading, Gouraud shading, Phong shading,\nand bump mapping.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 101 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-essay-003",
+      "order_no": 44,
+      "source_pdf_page": 101
+    },
+    {
+      "question_id": "q-ch10-essay-004",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Summarize the rendering pipeline.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The student should display an understanding of clipping, scan conversion, and shading, and\nperhaps should mention the efficiency gained by implementing the pipeline in firmware.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 101 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-essay-004",
+      "order_no": 45,
+      "source_pdf_page": 101
+    },
+    {
+      "question_id": "q-ch10-essay-005",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Discuss some fundamental differences between the process of constructing models and assembling a\nscene graph as opposed to rendering the scene.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "One significant distinction is that the former is largely a creative process whereas the latter is\na computational intense process.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 101 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-essay-005",
+      "order_no": 46,
+      "source_pdf_page": 101
+    },
+    {
+      "question_id": "q-ch10-matching-001",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The region of the projection plane containing the image",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "image window",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-001",
+      "order_no": 47,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-002",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Contains a bit map of the image",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "frame buffer",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-002",
+      "order_no": 48,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-003",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Represents an object’s shape",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "polygonal mesh",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-003",
+      "order_no": 49,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-004",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of constructing an object’s shape",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "procedural model",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-004",
+      "order_no": 50,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-005",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of associating a predetermined image with a surface",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "texture mapping",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-005",
+      "order_no": 51,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-006",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Contains models of all the objects in a scene",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "scene graph",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-006",
+      "order_no": 52,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-007",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Produces the appearance of bright highlights on a surface",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "specular light",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-007",
+      "order_no": 53,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-008",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Light that is reflected in many directions",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "diffuse light",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-008",
+      "order_no": 54,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-009",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A collection of relatively standard rendering activities",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "rendering pipeline",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-009",
+      "order_no": 55,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-010",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Reducing attention to only those objects that may appear in an image",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "clipping",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-010",
+      "order_no": 56,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-011",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Associating pixel positions with points in a scene",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "scan conversion",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-011",
+      "order_no": 57,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-012",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An elementary means of hidden surface removal",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "painter’s algorithm",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-012",
+      "order_no": 58,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-013",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Contains information regarding distance from camera to objects",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "z-buffer",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-013",
+      "order_no": 59,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-014",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of simulating texture by varying the orientation of a surface",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "bump mapping",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-014",
+      "order_no": 60,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-015",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Disregards light interactions among objects",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "local lighting model",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-015",
+      "order_no": 61,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-016",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of implementing a global lighting model",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "ray tracing",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-016",
+      "order_no": 62,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-017",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of outlining an entire animation sequence",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "storyboard",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-017",
+      "order_no": 63,
+      "source_pdf_page": 100
+    },
+    {
+      "question_id": "q-ch10-matching-018",
+      "chapter_id": 10,
+      "chapter_code": "ch10",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of analyzing motion based on laws of physics",
+      "options": [
+        {
+          "label": "T01",
+          "text": "bump mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "clipping",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "diffuse light",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dynamics",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "frame buffer",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "image window",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "local lighting model",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "painter’s algorithm",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "polygonal mesh",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "procedural model",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "ray tracing",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "rendering pipeline",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "scan conversion",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "scene graph",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "specular light",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "storyboard",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "texture mapping",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "z-buffer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "dynamics",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 100 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch10-matching-018",
+      "order_no": 64,
+      "source_pdf_page": 100
+    }
+  ]
+}

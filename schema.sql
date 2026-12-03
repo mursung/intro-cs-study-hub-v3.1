@@ -50,3 +50,19 @@ CREATE TABLE IF NOT EXISTS submissions (
 CREATE UNIQUE INDEX IF NOT EXISTS ux_options_one_correct ON options(question_id) WHERE is_correct = 1;
 CREATE INDEX IF NOT EXISTS idx_questions_chapter ON questions(chapter_id);
 CREATE INDEX IF NOT EXISTS idx_options_question ON options(question_id);
+
+-- Full-bank extensions keep all existing question IDs and submission history.
+CREATE TABLE IF NOT EXISTS question_details (
+    question_id INTEGER PRIMARY KEY REFERENCES questions(id) ON DELETE CASCADE,
+    reference_answer TEXT NOT NULL DEFAULT '',
+    metadata_json TEXT NOT NULL DEFAULT '{}'
+);
+CREATE TABLE IF NOT EXISTS question_knowledge_points (
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
+    knowledge_point_id INTEGER NOT NULL REFERENCES knowledge_points(id) ON DELETE CASCADE,
+    PRIMARY KEY(question_id, knowledge_point_id)
+);
+CREATE TABLE IF NOT EXISTS submission_reviews (
+    submission_id INTEGER PRIMARY KEY REFERENCES submissions(id) ON DELETE CASCADE,
+    assessment TEXT NOT NULL CHECK(assessment IN ('mastered', 'revisit'))
+);

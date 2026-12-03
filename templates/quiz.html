@@ -3,13 +3,15 @@
 {% block content %}
 <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz.css') }}">
 <script src="{{ url_for('static', filename='js/quiz.js') }}" defer></script>
-<section class="quiz-page" data-chapters-url="{{ url_for('quiz.list_chapters') }}" data-submit-url="{{ url_for('quiz.submit') }}">
+<section class="quiz-page" data-chapters-url="{{ url_for('quiz.list_chapters') }}" data-submit-url="{{ url_for('quiz.submit') }}" data-review-url="{{ url_for('quiz.self_review') }}">
   <header class="quiz-heading">
-    <div><p class="quiz-eyebrow">章节练习</p><h1>让知识，真正被掌握。</h1><p>选择一章开始练习，完成作答后回看解析。</p></div>
+    <div><p class="quiz-eyebrow">课程题库</p><h1>让知识，真正被掌握。</h1><p>按题型与章节练习，从一道题回到一处知识点。</p></div>
     <a class="quiz-text-link" href="{{ url_for('chapters') }}">知识点学习 ↗</a>
   </header>
   <noscript><p>请启用 JavaScript 后刷新页面。</p></noscript>
   <section id="quiz-chapters" class="quiz-panel" aria-labelledby="quiz-chapters-title">
+    <nav id="quiz-types" class="quiz-types" aria-label="选择练习题型"></nav>
+    <div id="quiz-filter" class="quiz-filter" hidden><span id="quiz-filter-text"></span><button id="quiz-clear-filter" type="button">查看全部知识点</button></div>
     <div class="quiz-section-head"><h2 id="quiz-chapters-title" tabindex="-1">选择章节</h2><span id="quiz-bank-count"></span></div>
     <p id="quiz-empty" class="quiz-message" role="status">正在加载章节…</p>
     <div id="quiz-chapter-list" class="quiz-chapter-list"></div>
@@ -18,7 +20,7 @@
   <section id="quiz-practice" aria-labelledby="quiz-practice-title" hidden>
     <div class="quiz-workspace">
       <aside class="quiz-panel quiz-sidebar">
-        <p class="quiz-eyebrow">本章练习</p><h2 id="quiz-practice-title" tabindex="-1"></h2>
+        <p id="quiz-practice-kind" class="quiz-eyebrow">本章练习</p><h2 id="quiz-practice-title" tabindex="-1"></h2>
         <p id="quiz-progress-text" role="status"></p>
         <progress id="quiz-progress" aria-label="作答进度" value="0" max="1"></progress>
         <nav id="quiz-numbers" class="quiz-numbers" aria-label="题号导航"></nav>
@@ -26,11 +28,13 @@
         <button type="button" data-quiz-back>返回章节选择</button>
       </aside>
       <div class="quiz-panel quiz-question-panel">
-        <div class="quiz-section-head"><span id="quiz-position" class="quiz-eyebrow"></span><span>单选题</span></div>
+        <div class="quiz-section-head"><span id="quiz-position" class="quiz-eyebrow"></span><span id="quiz-question-kind"></span></div>
+        <p id="quiz-question-note" class="quiz-hint"></p>
         <form id="quiz-form">
-          <fieldset><legend id="quiz-stem" tabindex="-1"></legend><div id="quiz-options" class="quiz-options"></div></fieldset>
+          <fieldset><legend id="quiz-stem" tabindex="-1"></legend><div id="quiz-original"></div><div id="quiz-context"></div><div id="quiz-options" class="quiz-options"></div></fieldset>
           <p id="quiz-error" class="quiz-message" role="alert"></p>
-          <div class="quiz-actions"><button type="button" id="quiz-previous">← 上一题</button><button type="button" id="quiz-next">下一题 →</button><button type="submit" class="quiz-primary" id="quiz-submit">提交练习</button></div>
+          <div class="quiz-actions"><button type="button" id="quiz-previous">上一题</button><button type="button" id="quiz-next">下一题</button><button type="button" id="quiz-check">核对本题</button><button type="submit" class="quiz-primary" id="quiz-submit">提交练习</button></div>
+          <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -41,7 +45,7 @@
     <div class="quiz-actions"><button type="button" data-quiz-back>选择其他章节</button><a class="quiz-text-link" href="{{ url_for('chapters') }}">返回知识点学习 ↗</a></div>
   </section>
   <dialog id="quiz-confirm" class="quiz-dialog" aria-labelledby="quiz-confirm-title">
-    <h2 id="quiz-confirm-title">提交本次练习？</h2><p>提交后由题库判分，完成后可查看逐题解析。</p>
+    <h2 id="quiz-confirm-title">提交本次练习？</h2><p>选择和配对题自动判分；简答、综合及有勘误的题目请对照参考答案自评。</p>
     <form method="dialog" class="quiz-actions"><button value="cancel" autofocus>继续检查</button><button class="quiz-primary" value="submit">确认提交</button></form>
   </dialog>
 </section>

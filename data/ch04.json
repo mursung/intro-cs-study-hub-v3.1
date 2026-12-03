@@ -1,0 +1,4279 @@
+{
+  "chapter": {
+    "code": "ch04",
+    "title": "网络与互联网",
+    "order_no": 4
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch04-single-001",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a way of classifying networks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "WAN versus LAN",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Closed versus open",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Router versus bridge",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Star versus bus",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-001",
+      "order_no": 0,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-002",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Ethernet is a means of implementing which of the following network topologies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Star",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "WiFi",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bus",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-002",
+      "order_no": 1,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-003",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following connects existing networks to form an internet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bridge",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Router",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Switch",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Repeater",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-003",
+      "order_no": 2,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-004",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a protocol for controlling the right to transmit a message in a network?",
+      "options": [
+        {
+          "label": "A",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "CSMA/CD",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "TCP",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "FTP",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-004",
+      "order_no": 3,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-005",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of performing interprocess communication over a network?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Client/server",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ICANN",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Peer-to-peer",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-005",
+      "order_no": 4,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-006",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is assigned the task of providing individual users access to the Internet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tier-1 ISPs",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Tier-2 ISPs",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Access ISPs",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "ICANN",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-006",
+      "order_no": 5,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-007",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not an application of the Internet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Email",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Telnet",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "CERT",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-007",
+      "order_no": 6,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-008",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "The primary purpose of which of the following is not the enhancement of security?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ICANN",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Firewall",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Encryption",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "CERT",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-008",
+      "order_no": 7,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-009",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is used to translate between IP addresses and mnemonic addresses?",
+      "options": [
+        {
+          "label": "A",
+          "text": "File server",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Mail server",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Name server",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "FTP server",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 30 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-009",
+      "order_no": 8,
+      "source_pdf_page": 30
+    },
+    {
+      "question_id": "q-ch04-single-010",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of connecting networks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Switch",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Server",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Router",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Bridge",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-010",
+      "order_no": 9,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-011",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy actually transmits a message?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-011",
+      "order_no": 10,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-012",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy chops messages into units whose size is compatible with the\nInternet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-012",
+      "order_no": 11,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-013",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy decides the direction in which message segments are transferred\nacross the Internet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-013",
+      "order_no": 12,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-014",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy decides which application should receive an incoming message?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-014",
+      "order_no": 13,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-015",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy presents incoming messages to the computer user?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-015",
+      "order_no": 14,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-016",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy reassembles messages as their pieces arrive at the destination?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-016",
+      "order_no": 15,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-017",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which layer of the TCP/IP hierarchy is responsible for obtaining the correct address for a message’s\ndestination?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Transport",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Network",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Link",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 31 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-017",
+      "order_no": 16,
+      "source_pdf_page": 31
+    },
+    {
+      "question_id": "q-ch04-single-018",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following identifies the application to which a message arriving from the Internet should\nbe given?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Protocol",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Port number",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Domain",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Hop count",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-018",
+      "order_no": 17,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-single-019",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which standards organization produced the OSI reference model for internet communication?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ANSI",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "I B. IEEE",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ISO",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-019",
+      "order_no": 18,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-single-020",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an Internet application that is named after its underlying protocol?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Email",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "l B. World Wide Web",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "FTP",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "UDP",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-020",
+      "order_no": 19,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-single-021",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a means of implementing server-side activities?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CGI",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "JSP",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "ASP",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Applets",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-021",
+      "order_no": 20,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-single-022",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a protocol used in the basic TCP/IP software hierarchy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "POP3",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "3 B. UDP",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "TCP",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "IP",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 22",
+      "source_question_number": 22,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-single-022",
+      "order_no": 21,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-short_answer-001",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List two network topologies.\nA. _____________\nB. _____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "star and bus",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-001",
+      "order_no": 22,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-short_answer-002",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What are two protocols for implementing the transport level in the “TCP/IP hierarchy”?\nA. _____________ B. ______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "TCP and UDP",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-002",
+      "order_no": 23,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-short_answer-003",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Draw a circle the portion of the URL below that identifies the directory containing the file being\naddressed. Underline the portion that identifies the protocol that should be used when accessing the file.\nDraw a rectangle around the portion that identifies the file name itself.\nhttp://batcave.metropolis.com/heroes/superheroes/batpage.html",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Circle: superheroes, underline: http, rectangle: batpage.html (or just batpage)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 32 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-003",
+      "order_no": 24,
+      "source_pdf_page": 32
+    },
+    {
+      "question_id": "q-ch04-short_answer-004",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Underline the portion of the URL below that identifies the classification (top-level domain) of the\nregistered domain in which the pertinent Web server resides. Draw a rectangle around the portion that\nindicates the directory path the server should follow to find the designated document.\nhttp://batcave.metropolis.com/heroes/superheroes/batpage.html",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Underline: com, rectangle: heroes/superheroes",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-004",
+      "order_no": 25,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-005",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Draw a rectangle around the portion of the email address below that identifies the “person” who should\nreceive the message. Underline the portion that identifies the location of the mail server that handles the\nmail for that person.\nFido@dogmail.zoo.org",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Rectangle: Fido, underline: dogmail.zoo.org",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-005",
+      "order_no": 26,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-006",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What bit pattern is represented by 33.42.18 in dotted decimal notation?\n__________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "00100001 00101010 00010010 (212A12 in hexadecimal)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-006",
+      "order_no": 27,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-007",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Express the bit pattern 0001001000001100 in dotted decimal notation.\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "18.12",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-007",
+      "order_no": 28,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-008",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The main purpose of _______ and ________ ISPs is to provide a system of high-speed routers that serve\nas the Internet’s communication backbone, whereas _________ ISPs concentrate on providing Internet\naccess to the Internet’s users.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Tier-1, tier-2, access",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-008",
+      "order_no": 29,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-009",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Name three kinds of servers.\nA. ___________________________\nB. ___________________________\nC. ___________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: name server, file server, mail server, Web server, etc.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-009",
+      "order_no": 30,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-010",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List four top-level domains.\nA. _____________ B. _______________\nC. _____________ D. _______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include com, org, edu, gov, net, uk, ca, etc.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 33 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-010",
+      "order_no": 31,
+      "source_pdf_page": 33
+    },
+    {
+      "question_id": "q-ch04-short_answer-011",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What terms in the following HTML document are linked to other documents?\n<html>\n<head>\n<title>This is the title</title>\n</head>\n<body>\n<h1>Favorite Animals</h1>\n<p>Of all the animals in the world, the\n<a href=”http://pigs.org/pigs.html”>pig</a> is\nperhaps the most charming.</p><p>However, the\n<a href=”http://hippopotamuscity.org/hippo.html”>\nhippopotamus</a> is also cute.</p>\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "pig, hippopotamus",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 34 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-011",
+      "order_no": 32,
+      "source_pdf_page": 34
+    },
+    {
+      "question_id": "q-ch04-short_answer-012",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks in the HTML document below so that the term “Earth” will be linked to the HTML\ndocument “earthinfo.html” in the directory “earthdir” at “earthnews.com.”\n<html>\n<head>\n<title>Earth page</title>\n</head>\n<body>\n<p>The planet we live on is called\n_________________________________________ Earth ____________\n</p>\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "<a href=”http://earthnews.com/earthdir/earthinfo.html”>, </a>",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 34 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-012",
+      "order_no": 33,
+      "source_pdf_page": 34
+    },
+    {
+      "question_id": "q-ch04-short_answer-013",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blanks with the missing tags to the following HTML document.\n<html>\n<head>\n______ Title </title>\n</head>\n_______\n<p>Click on\n<a href=”http://this..org”> this. _______\n______\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The following tags are missing: , , , , and\n<title> > <body> </a> </p>.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 34 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-013",
+      "order_no": 34,
+      "source_pdf_page": 34
+    },
+    {
+      "question_id": "q-ch04-short_answer-014",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Fill in the blank in the following HTML document so that the image called dog.jpg will be displayed at\nthe top of the page.\n<body>\n______________________\n<p>Above is a picture of Fido.</p>\n</body>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "<img src = “dog.jpg”>",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 34 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-014",
+      "order_no": 35,
+      "source_pdf_page": 34
+    },
+    {
+      "question_id": "q-ch04-short_answer-015",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List two features of HTML that conform to the XML style.\nA. _____________________________\nB. _____________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answer include: Tags are surrounded by < and >, tags that close an item are the same as\nthe opening tag except that / is added, tag name are in lower case, and others.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-015",
+      "order_no": 36,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-016",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify two protocols used in networks to determine the right to transmit an original message.\nA. _________________ B. _________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "CSMA/CD and CSMA/CA",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-016",
+      "order_no": 37,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-017",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Identify a protocol used in the implementation of the network layer in the TCP/IP hierarchy.\n______________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "IP",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-017",
+      "order_no": 38,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-018",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In each blank below write the HTML tag that performs the indication function.\nA. __________ Begins the part that describes what will appear on the computer screen\nB. __________ Marks the end of the HTML document\nC. __________ Marks the beginning of a paragraph\nD. __________ Marks the end of a term that is linked to another document",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. B. C. D.\n<body> </html> <p> </a>",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-018",
+      "order_no": 39,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-019",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The client/server model refers to a form of interprocess communication in which one process, known as\nthe ________________ , runs continuously so that it can be contacted by other processes, known as\n________________ , as needed. In contrast is the ____________________ model of interprocess\ncommunication in which two processes communicate as equals.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "server, clients, peer-to-peer",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-019",
+      "order_no": 40,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-020",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Where would be the most likely place to put a firewall to provide each of the following services?\nA. ___________________ Protect an entire domain from attacks from the cloud\nB. ___________________ Protect an entire domain from spam\nC. ___________________ Protect an individual machine from worms and viruses",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. At the gateway B. At the domain’s mail server C. At the individual machine",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 35 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-020",
+      "order_no": 41,
+      "source_pdf_page": 35
+    },
+    {
+      "question_id": "q-ch04-short_answer-021",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Write the entire URL required to retrieve the Web document named bulldogs.html from the Web server\nat animals.org assuming that the document is stored in the directory named dogs.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "http://animals.org/dogs/bulldogs.html",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-short_answer-021",
+      "order_no": 42,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-essay-001",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the difference between a repeater and a bridge?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Both repeaters and bridges are used to connect two buses, but a repeater transfers all messages\nwhereas a bridge transfers only those messages destined for the other side.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-001",
+      "order_no": 43,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-essay-002",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What is the difference between hubs, switches, and routers?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A hub is merely a central (short) bus to which computers are connected to form a bus network.\nA switch connects several bus networks to form a larger network. A router connects two networks to form\nan internet in which the original two networks continue to function as independent networks.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-002",
+      "order_no": 44,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-essay-003",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Many people use the terms Internet and world-wide web interchangeably. What is the difference between\nthe Internet and the world-wide web?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The Internet is the infrastructure used by the world-wide web. That is, the world-wide web is\nonly one application of the Internet. Other applications include email, ftp, and telnet.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-003",
+      "order_no": 45,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-essay-004",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What are HTML and XML?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "HTML is an actual markup language. XML is not a markup language itself. Instead it is a\nmarkup language “style.”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 37 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-004",
+      "order_no": 46,
+      "source_pdf_page": 37
+    },
+    {
+      "question_id": "q-ch04-essay-005",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What are some distinctions between UDP and TCP?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "UDP is a connectionless protocol whereas TCP establishes a two way communication between\nthe origin and destination of a message. TCP is a reliable protocol in that the origin and destination work\ntogether to confirm that the entire message was successfully transferred. In contrast, UDP merely transmits\nthe message without confirming it reception.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 37 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-005",
+      "order_no": 47,
+      "source_pdf_page": 37
+    },
+    {
+      "question_id": "q-ch04-essay-006",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "As an encryption system, what is unique about public-key encryption (that is, why is public-key\nencryption so named)?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "In a public-key encryption system, knowing the encryption key does not allow one to decipher a\nmessage. Thus, the encryption key can be public knowledge without violating security.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 37 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-006",
+      "order_no": 48,
+      "source_pdf_page": 37
+    },
+    {
+      "question_id": "q-ch04-essay-007",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Draw a sketch showing how the following HTML document would appear on the computer screen when\ndisplayed by a browser.\n<html>\n<head>\n<title>This is the title</title>\n</head>\n<body>\n<h1>Mud Art</h1>\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The displayed page contains only the words “Mud Art” displayed as a major heading. The\nwords “This is the title” are NOT part of the displayed page.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 37 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-007",
+      "order_no": 49,
+      "source_pdf_page": 37
+    },
+    {
+      "question_id": "q-ch04-essay-008",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Draw a sketch showing how the following HTML document would appear on the computer screen when\ndisplayed by a browser.\n<html>\n<head>\n<title>This is the title</title>\n</head>\n<body>\n<h1>Favorite Animals</h1>\n<p>Of all the animals in the world, the\n<a href=”http://pigs.org/pigs.html”>pig</a> is\nperhaps the most charming.</p><p>However, the\n<a href=”http://hippopotamuscity.org/hippo.html”>\nhippopotamus</a> is also cute.</p>\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Something like this:\nFavorite Animals\nOf all the animals in the world, the pig\nis perhaps the most charming.\nHowever, the hippopotamus is also cute.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 37 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-008",
+      "order_no": 50,
+      "source_pdf_page": 37
+    },
+    {
+      "question_id": "q-ch04-essay-009",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What would happen if a user clicked the mouse on the term “pig” while viewing the HTML document\nshown below?\n<html>\n<head>\n<title>This is the title</title>\n</head>\n<body>\n<h1>Favorite Animals</h1>\n<p>Of all the animals in the world, the\n<a href=”http://pigs.org/pigs.html”>pig</a> is\nperhaps the most charming.</p><p>However, the\n<a href=”http://hippopotamuscity.org/hippo.html”>\nhippopotamus</a> is also cute.</p>\n</body>\n</html>",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The browser would retrieve and display the document pigs.html.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 38 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-009",
+      "order_no": 51,
+      "source_pdf_page": 38
+    },
+    {
+      "question_id": "q-ch04-essay-010",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "To what do the terms “server side” and “client side” refer?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "They indicate whether the identified activity is performed by the client or the server when using\nthe client/server model for interprocess communication.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 38 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-010",
+      "order_no": 52,
+      "source_pdf_page": 38
+    },
+    {
+      "question_id": "q-ch04-essay-011",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What assumptions are made when a URL is denoted by merely zoo.org?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It is assumed that the protocol is http and that the document desired is the default document in\nthe default directory.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 38 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-011",
+      "order_no": 53,
+      "source_pdf_page": 38
+    },
+    {
+      "question_id": "q-ch04-essay-012",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Briefly summarize the steps performed by each of the four layers in the TCP/IP hierarchy at the\ncomputer at which a message originates.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Application layer: originates the message and obtains destination’s IP address. Transport layer:\nchops message into segments and assigns sequence numbers. Network layer: determines intermediate\naddress. Link layer: transmits message segments.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 38 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-essay-012",
+      "order_no": 54,
+      "source_pdf_page": 38
+    },
+    {
+      "question_id": "q-ch04-matching-001",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A network of networks",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "internet",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-001",
+      "order_no": 55,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-002",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An organization that provides the Internet’s communication backbone",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": true
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "tier-1 ISP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-002",
+      "order_no": 56,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-003",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "An organization that provides access to the Internet",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "access ISP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-003",
+      "order_no": 57,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-004",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A name registered with ICANN for identification purposes",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "domain",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-004",
+      "order_no": 58,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-005",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A governing set of rules",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "protocol",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-005",
+      "order_no": 59,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-006",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The portion of the Internet lying outside one’s domain",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "cloud",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-006",
+      "order_no": 60,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-007",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Identifies a machine on the Internet",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "IP address",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-007",
+      "order_no": 61,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-008",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A notational system for indicating how a Web document is to be displayed by a browser",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "HTML",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-008",
+      "order_no": 62,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-009",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of blocking undesired messages",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "firewall",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-009",
+      "order_no": 63,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-010",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A message segment that is transmitted over the Internet independently",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "packet",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-010",
+      "order_no": 64,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-011",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “format” for markup languages",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T19",
+      "reference_answer": "XML",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-011",
+      "order_no": 65,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-012",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A protocol for transferring files",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "FTP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-012",
+      "order_no": 66,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-013",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of connecting networks to form an internet",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "router",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-013",
+      "order_no": 67,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-014",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A notational system for representing bit patterns",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "dotted decimal",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-014",
+      "order_no": 68,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-015",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of identifying a document on the Web",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": true
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T18",
+      "reference_answer": "URL",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-015",
+      "order_no": 69,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-016",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of finding relevant information on the Web",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "search engine",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-016",
+      "order_no": 70,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-017",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of implementing a network with the bus topology",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "Ethernet",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-017",
+      "order_no": 71,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-018",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A protocol for the transport layer",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": true
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T17",
+      "reference_answer": "UDP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-018",
+      "order_no": 72,
+      "source_pdf_page": 36
+    },
+    {
+      "question_id": "q-ch04-matching-019",
+      "chapter_id": 4,
+      "chapter_code": "ch04",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A protocol for the network layer",
+      "options": [
+        {
+          "label": "T01",
+          "text": "access ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "cloud",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "domain",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "dotted decimal",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "Ethernet",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "firewall",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "FTP",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "HTML",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "internet",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "IP",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "IP address",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "packet",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "protocol",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "router",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "search engine",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "tier-1 ISP",
+          "is_correct": false
+        },
+        {
+          "label": "T17",
+          "text": "UDP",
+          "is_correct": false
+        },
+        {
+          "label": "T18",
+          "text": "URL",
+          "is_correct": false
+        },
+        {
+          "label": "T19",
+          "text": "XML",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "IP",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 36 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch04-matching-019",
+      "order_no": 73,
+      "source_pdf_page": 36
+    }
+  ]
+}

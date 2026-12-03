@@ -1,0 +1,3646 @@
+{
+  "chapter": {
+    "code": "ch06",
+    "title": "程序设计语言",
+    "order_no": 6
+  },
+  "knowledge_points": [],
+  "questions": [
+    {
+      "question_id": "q-ch06-single-001",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an example of a language that is based on the functional paradigm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "LISP",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "PROLOG",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "C",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "C++",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-001",
+      "order_no": 0,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-002",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is an example of a language that is based on the object-oriented paradigm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "LISP",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "PROLOG",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "C",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "C++",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-002",
+      "order_no": 1,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-003",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Most machine languages are based on the",
+      "options": [
+        {
+          "label": "A",
+          "text": "Imperative paradigm",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Declarative paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Functional paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Object-oriented paradigm",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-003",
+      "order_no": 2,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-004",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a type of statement found in a typical high-level imperative programming\nlanguage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Imperative statement",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Exclamatory statement",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Declarative statement",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Comment statement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-004",
+      "order_no": 3,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-005",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following does not require a Boolean structure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "While loop statement",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Assignment statement",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "For loop statement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-005",
+      "order_no": 4,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-006",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a control statement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "While loop statement",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Assignment statement",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "For loop statement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-006",
+      "order_no": 5,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-007",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a control statement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If-then-else statement",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "While loop statement",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Assignment statement",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "For loop statement",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-007",
+      "order_no": 6,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-008",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a step in the process of translating a program?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Executing the program",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Parsing the program",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Lexical analysis",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Code generation",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 50 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-008",
+      "order_no": 7,
+      "source_pdf_page": 50
+    },
+    {
+      "question_id": "q-ch06-single-009",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not associated with object-oriented programming?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inheritance",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Resolution",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "Encapsulation",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Polymorphism",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-009",
+      "order_no": 8,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-010",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not associated with the concept of data type?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coercion",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Boolean",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Operator precedence",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Strongly typed language",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-010",
+      "order_no": 9,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-011",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Positions within arrays are identified by means of numbers called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Indices",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Parameters",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Instance variables",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Constants",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-011",
+      "order_no": 10,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-012",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is ignored by a compiler?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Control statements",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Declarations of constants",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Procedure headers",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Comment statements",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-012",
+      "order_no": 11,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-013",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a possible value of the expression 4 + 6 ÷ 2 - 1",
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-013",
+      "order_no": 12,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-014",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a way of referring to a value in a program?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Variable",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Literal",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Constant",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Type",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "D",
+      "reference_answer": "D",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-014",
+      "order_no": 13,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-015",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is the scope of a variable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of characters in the variable’s name",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "The portion of the program in which the variable can be accessed",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "The type associated with the variable",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "The structure associated with the variable",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-015",
+      "order_no": 14,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-016",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a means of nullifying conflicts among data types?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inheritance",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "Parsing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Coercion",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "Code optimization",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 51 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-016",
+      "order_no": 15,
+      "source_pdf_page": 51
+    },
+    {
+      "question_id": "q-ch06-single-017",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not constructed by a typical compiler?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Source code",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Symbol table",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Object program",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 52 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-017",
+      "order_no": 16,
+      "source_pdf_page": 52
+    },
+    {
+      "question_id": "q-ch06-single-018",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is a means of defining similar yet different classes in an object-oriented\nprogram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inheritance",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "Parsing",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "Coercion",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Code optimization",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "A",
+      "reference_answer": "A",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 52 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-018",
+      "order_no": 17,
+      "source_pdf_page": 52
+    },
+    {
+      "question_id": "q-ch06-single-019",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following is not a parse tree of an expression based on the following grammar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "原题选项 A（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "原题选项 B（见上方原题）",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "原题选项 C（见上方原题）",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 52 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [
+        "bank/q-ch06-single-019-prompt-1.png"
+      ],
+      "answer_images": [],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch06-single-019",
+      "order_no": 18,
+      "source_pdf_page": 52
+    },
+    {
+      "question_id": "q-ch06-single-020",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following statements is not a resolvent of the following clauses?\nP OR Q OR ¬R ¬P OR T ¬Q OR T R OR T",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q OR ¬R OR T",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "T OR P",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "P OR ¬R OR T",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "Q OR T",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "B",
+      "reference_answer": "B",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 52 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-020",
+      "order_no": 19,
+      "source_pdf_page": 52
+    },
+    {
+      "question_id": "q-ch06-single-021",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "single_choice",
+      "qtype": "single",
+      "stem": "Which of the following can Prolog conclude from the following program?\nparent(jill, sue).\nparent(jill, sally).\nparent(john, sue).\nparent(john, sally).\nsibling(X, Y) :- parent(Z, X), parent(Z, Y).",
+      "options": [
+        {
+          "label": "A",
+          "text": "parent(jill, john)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "sister(sue, sally)",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "sibling(sue, sally)",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "sibling(jill, sue)",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "C",
+      "reference_answer": "C",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 52 页 · 原题 21",
+      "source_question_number": 21,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-single-021",
+      "order_no": 20,
+      "source_pdf_page": 52
+    },
+    {
+      "question_id": "q-ch06-short_answer-001",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In contrast to _______________ languages such as English and Spanish, programming languages are\nconsidered _______________ languages and are rigorously defined by their grammars.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "natural, formal",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 53 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-001",
+      "order_no": 21,
+      "source_pdf_page": 53
+    },
+    {
+      "question_id": "q-ch06-short_answer-002",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List two disadvantages of both machine languages and assembly languages that are overcome by high-\nlevel programming languages.\n_____________________________________\n_____________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "They are machine dependent and they require that algorithms be expressed in small machine-\nrelated steps rather that larger application-oriented steps.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 53 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-002",
+      "order_no": 22,
+      "source_pdf_page": 53
+    },
+    {
+      "question_id": "q-ch06-short_answer-003",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Indicate how each of the following types of programming languages is classified in terms of generation\n(first generation, second generation, or third generation).\nA. High-level languages _____________\nB. Machine languages _____________\nC. Assembly languages _____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Third generation B. First generation C. Second generation",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 53 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-003",
+      "order_no": 23,
+      "source_pdf_page": 53
+    },
+    {
+      "question_id": "q-ch06-short_answer-004",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List four data types that occur as primitive types in many high-level programming languages.\n____________________ ____________________\n____________________ ____________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: integer, real (or float), Boolean, and character.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 53 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-004",
+      "order_no": 24,
+      "source_pdf_page": 53
+    },
+    {
+      "question_id": "q-ch06-short_answer-005",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What encoding system is commonly used to encode data of each of the following types?\nA. Integer ___________________________\nB. Real __________________________\nC. Character ___________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "(CAUTION: This question relies on material from chapter 1)\nA. Two’s complement\nB. Floating-point\nC. ASCII or Unicode",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 53 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-005",
+      "order_no": 25,
+      "source_pdf_page": 53
+    },
+    {
+      "question_id": "q-ch06-short_answer-006",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "A ___________________ array is an array in which all entries are of the same type whereas entries in\na ________________ array may be of different types.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "homogeneous, heterogeneous",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 54 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-006",
+      "order_no": 26,
+      "source_pdf_page": 54
+    },
+    {
+      "question_id": "q-ch06-short_answer-007",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In programming languages that use + to mean concatenation of character strings, the expression\n“2x” + “3x”\nwill produce what result?\n________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "“2x3x”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 54 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-007",
+      "order_no": 27,
+      "source_pdf_page": 54
+    },
+    {
+      "question_id": "q-ch06-short_answer-008",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Rewrite the following instructions using a single if-then-else statement.\nif (X = 5) goto 50\ngoto 60\n50 print the value of Z\ngoto 100\n60 print the value of Y\n100 . . .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "if (X = 5) then (print the value of Z) else (print the value of Y)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 54 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch06-short_answer-008-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch06-short_answer-008-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-008",
+      "order_no": 28,
+      "source_pdf_page": 54
+    },
+    {
+      "question_id": "q-ch06-short_answer-009",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following is a program segment and the definition of a procedure named sub.\n.\n.\n←\nX 3; procedure sub (Y)\n←\nsub (X); Y 5;\nprint the value of X;\n.\n.\nA. What value will be printed by the program segment if parameters are passed by value?\n____________\nB. What value will be printed by the program segment if parameters are passed by reference?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 3 B. 5",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 54 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-009",
+      "order_no": 29,
+      "source_pdf_page": 54
+    },
+    {
+      "question_id": "q-ch06-short_answer-010",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "The following is a program segment and the definition of a procedure named sub.\n. procedure sub\n. .\n←\nX 8; .\n←\napply procedure sub; X 2;\nprint the value of X; .\n. .\n.\nA. What value will be printed by the program segment if X is a global variable?\n____________\nB. What value will be printed by the program segment if X is a declared as a local variable\nwithin the procedure?\n____________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. 8 B. 2",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 54 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-010",
+      "order_no": 30,
+      "source_pdf_page": 54
+    },
+    {
+      "question_id": "q-ch06-short_answer-011",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "To say that a grammar is ambiguous means that ___________________________________________\n_____________________________________________________________________ .",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "the grammar allows more than one parse tree for a single string",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 55 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-011",
+      "order_no": 31,
+      "source_pdf_page": 55
+    },
+    {
+      "question_id": "q-ch06-short_answer-012",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "List three items of information that would be contained in a typical parser’s symbol table.\n________________________\n________________________\n________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include: names of variables, data types associated with variables, data\nstructures associated with variables, and others.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 55 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-012",
+      "order_no": 32,
+      "source_pdf_page": 55
+    },
+    {
+      "question_id": "q-ch06-short_answer-013",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Give three examples of key words that are often found in high-level imperative or object-oriented\nlanguages.\n___________________ _____________________ ______________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers are numerous and include: if, while, for, class, int, etc.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 55 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-013",
+      "order_no": 33,
+      "source_pdf_page": 55
+    },
+    {
+      "question_id": "q-ch06-short_answer-014",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In addition to the procedure’s name, what other information is contained in a typical procedure header?\n____________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A list of the formal parameters",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 55 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-014",
+      "order_no": 34,
+      "source_pdf_page": 55
+    },
+    {
+      "question_id": "q-ch06-short_answer-015",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In the context of the object-oriented paradigm, ____________ are templates from which\n____________ are constructed. We say that the latter is an instance of the former.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "classes, objects",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 55 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-015",
+      "order_no": 35,
+      "source_pdf_page": 55
+    },
+    {
+      "question_id": "q-ch06-short_answer-016",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "In the context of the object-oriented paradigm, a __________________ is an imperative program unit\nthat describes how an object should react to a particular stimulus.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "method (or member function for C++ programmers)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 56 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-016",
+      "order_no": 36,
+      "source_pdf_page": 56
+    },
+    {
+      "question_id": "q-ch06-short_answer-017",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Based on the sketch of a class definition below, which methods can be invoked from outside an instance\nof the class?\nclass Example\n{public void method1( )\n{ . . . }\nprivate void method2( )\n{ . . . }\npublic void method3( )\n{…}\nprivate void method4( )\n{ . . .}\n}\n_________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "method1 and method3",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 56 页 · 原题 17",
+      "source_question_number": 17,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-017",
+      "order_no": 37,
+      "source_pdf_page": 56
+    },
+    {
+      "question_id": "q-ch06-short_answer-018",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What clause would produce the resolvent\nP OR R OR S\nwhen resolved with the clause\nP OR ¬Q\n__________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Q OR R OR S",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 56 页 · 原题 18",
+      "source_question_number": 18,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-018",
+      "order_no": 38,
+      "source_pdf_page": 56
+    },
+    {
+      "question_id": "q-ch06-short_answer-019",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "What general rule should be added to the Prolog program below so that Prolog can conclude that ice\ncream is better than spinach?\nbetter(icecream, peanutbutter).\nbetter(peanutbutter, spinach).\n___________________________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The equivalent of: .\nbetter(X, Z) :- better(X, Y), better(Y, Z)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 56 页 · 原题 19",
+      "source_question_number": 19,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-019",
+      "order_no": 39,
+      "source_pdf_page": 56
+    },
+    {
+      "question_id": "q-ch06-short_answer-020",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "short_answer",
+      "qtype": "short_answer",
+      "stem": "Based on the Prolog program below, what goal should be used to find the siblings of sue?\nparent(jill, sue).\nparent(jill, sally).\nparent(john, sue).\nparent(john, sally).\nsibling(X, Y) :- parent(Z, X), parent(Z, Y).\n_________________________________________",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Either or\nsibling(X, sue) sibling(sue, X)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 56 页 · 原题 20",
+      "source_question_number": 20,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-short_answer-020",
+      "order_no": 40,
+      "source_pdf_page": 56
+    },
+    {
+      "question_id": "q-ch06-essay-001",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "What does it mean to say that a programming language is machine independent?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "It means that programs written in the language do not refer to properties of a specific machine\nand are therefore compatible with any computer.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-001",
+      "order_no": 41,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-essay-002",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between the imperative and declarative programming paradigms.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The imperative paradigm requires that a programmer describe an algorithm for solving the\nproblem at hand. The declarative paradigm requires that the programmer describe the problem.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-002",
+      "order_no": 42,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-essay-003",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why the generation approach to classifying programming languages fails to capture the full scope\nof today’s languages.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "The generation approach fails to reflect the array of distinct programming paradigms.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-003",
+      "order_no": 43,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-essay-004",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between translating a program (in a high-level language) and interpreting the\nprogram.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "To translate a program is to convert it to another (usually low-level) language without executing\nit. To interpret a program is to execute it directly from its high-level language form.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-004",
+      "order_no": 44,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-essay-005",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Why is the straightforward “goto” statement no longer popular in high-level programming languages?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Its use led to poorly structured programs that were hard to understand.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-005",
+      "order_no": 45,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-006",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between a formal parameter and an actual parameter.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A formal parameter is a term used in a subprogram unit to refer to data that will be given to the\nsubprogram when it is executed. An actual parameter is the data that is given to the subprogram unit when it\nis executed. (A formal parameter is a “place holder” that is “filled in” with an actual parameter when the\nsubprogram unit is executed.)",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-006",
+      "order_no": 46,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-007",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between global and local variables.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A global variable is readily accessible throughout the program whereas a local variable is\naccessible only within a specific area.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-007",
+      "order_no": 47,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-008",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain the distinction between a procedure and a function.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A procedure returns values via parameters and global variables whereas a function returns a\nvalue as “the value of the function.”",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-008",
+      "order_no": 48,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-009",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Based on the grammar below, draw a parse tree showing that the string “drip drip drip” is a Leak.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "参考解答为图示，请查看下方原参考答案。",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch06-essay-009-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch06-essay-009-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch06-essay-009",
+      "order_no": 49,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-010",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Show that the grammar below is ambiguous by drawing two distinct parse trees for the string “drip drip\ndrip.”",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Possible answers include:",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 58 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [
+        "bank/q-ch06-essay-010-prompt-1.png"
+      ],
+      "answer_images": [
+        "bank/q-ch06-essay-010-answer-1.png"
+      ],
+      "show_original": true,
+      "sample": false,
+      "ext_id": "q-ch06-essay-010",
+      "order_no": 50,
+      "source_pdf_page": 58
+    },
+    {
+      "question_id": "q-ch06-essay-011",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "In the context of the object-oriented paradigm, what is a constructor?",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A constructor is a special “method” that is executed when an object is first constructed,\nnormally for the purpose of performing initialization activities.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 59 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-011",
+      "order_no": 51,
+      "source_pdf_page": 59
+    },
+    {
+      "question_id": "q-ch06-essay-012",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Briefly describe the task of each of the following.\nA. Lexical analyzer\nB. Parser\nC. Code Generator",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "A. Groups symbols together to form tokens\nB. Ascertains the grammatical role of program’s components\nC. Constructs object program",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 59 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-012",
+      "order_no": 52,
+      "source_pdf_page": 59
+    },
+    {
+      "question_id": "q-ch06-essay-013",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "essay",
+      "qtype": "essay",
+      "stem": "Explain why key words in a programming language are often reserved words.",
+      "options": [],
+      "correct_option_id": null,
+      "reference_answer": "Key words are used to help the parser identify grammatical structures in a program. Thus, using\nthese words are used for other purposes could confuse the parser.",
+      "explanation": "",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 59 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "self_review",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-essay-013",
+      "order_no": 53,
+      "source_pdf_page": 59
+    },
+    {
+      "question_id": "q-ch06-matching-001",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A step up from machine language",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": true
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T01",
+      "reference_answer": "assembly language",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 1",
+      "source_question_number": 1,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-001",
+      "order_no": 54,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-002",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A program development methodology",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": true
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T11",
+      "reference_answer": "programming paradigm",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 2",
+      "source_question_number": 2,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-002",
+      "order_no": 55,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-003",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A methodology that applies well-designed control structures to produce well-organized software",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": true
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T14",
+      "reference_answer": "structured programming",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 3",
+      "source_question_number": 3,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-003",
+      "order_no": 56,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-004",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "The rules defining the syntax of a programming language",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": true
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T05",
+      "reference_answer": "grammar",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 4",
+      "source_question_number": 4,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-004",
+      "order_no": 57,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-005",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A “pictorial” representation of the grammatical structure of a string",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": true
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T10",
+      "reference_answer": "parse tree",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 5",
+      "source_question_number": 5,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-005",
+      "order_no": 58,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-006",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A program that translates other programs into machine language",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": true
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T02",
+      "reference_answer": "compiler",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 6",
+      "source_question_number": 6,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-006",
+      "order_no": 59,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-007",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A program that executes other programs written in a high-level language without first translating them into machine language",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": true
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T07",
+      "reference_answer": "interpreter",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 7",
+      "source_question_number": 7,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-007",
+      "order_no": 60,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-008",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A notational system for representing algorithms in human compatible terms rather than in the details of machinery",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": true
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T06",
+      "reference_answer": "high-level language",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 8",
+      "source_question_number": 8,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-008",
+      "order_no": 61,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-009",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Meaning as opposed to appearance",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": true
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T12",
+      "reference_answer": "semantics",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 9",
+      "source_question_number": 9,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-009",
+      "order_no": 62,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-010",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Appearance as opposed to meaning",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": true
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T15",
+      "reference_answer": "syntax",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 10",
+      "source_question_number": 10,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-010",
+      "order_no": 63,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-011",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Dictates the order in which operations are performed",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": true
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T08",
+      "reference_answer": "operator precedence",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 11",
+      "source_question_number": 11,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-011",
+      "order_no": 64,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-012",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A conceptual organization of information",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": true
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T03",
+      "reference_answer": "data structure",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 12",
+      "source_question_number": 12,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-012",
+      "order_no": 65,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-013",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A means of passing information to a procedure or function",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": true
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T09",
+      "reference_answer": "parameter",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 13",
+      "source_question_number": 13,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-013",
+      "order_no": 66,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-014",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "Encompasses both an encoding system and a collection of operations",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": true
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T04",
+      "reference_answer": "data type",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 14",
+      "source_question_number": 14,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-014",
+      "order_no": 67,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-015",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A way of representing a grammar",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": false
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": true
+        }
+      ],
+      "correct_option_id": "T16",
+      "reference_answer": "syntax diagrams",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 15",
+      "source_question_number": 15,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-015",
+      "order_no": 68,
+      "source_pdf_page": 57
+    },
+    {
+      "question_id": "q-ch06-matching-016",
+      "chapter_id": 6,
+      "chapter_code": "ch06",
+      "type": "matching",
+      "qtype": "matching",
+      "stem": "A program expressed in a high-level language",
+      "options": [
+        {
+          "label": "T01",
+          "text": "assembly language",
+          "is_correct": false
+        },
+        {
+          "label": "T02",
+          "text": "compiler",
+          "is_correct": false
+        },
+        {
+          "label": "T03",
+          "text": "data structure",
+          "is_correct": false
+        },
+        {
+          "label": "T04",
+          "text": "data type",
+          "is_correct": false
+        },
+        {
+          "label": "T05",
+          "text": "grammar",
+          "is_correct": false
+        },
+        {
+          "label": "T06",
+          "text": "high-level language",
+          "is_correct": false
+        },
+        {
+          "label": "T07",
+          "text": "interpreter",
+          "is_correct": false
+        },
+        {
+          "label": "T08",
+          "text": "operator precedence",
+          "is_correct": false
+        },
+        {
+          "label": "T09",
+          "text": "parameter",
+          "is_correct": false
+        },
+        {
+          "label": "T10",
+          "text": "parse tree",
+          "is_correct": false
+        },
+        {
+          "label": "T11",
+          "text": "programming paradigm",
+          "is_correct": false
+        },
+        {
+          "label": "T12",
+          "text": "semantics",
+          "is_correct": false
+        },
+        {
+          "label": "T13",
+          "text": "source program",
+          "is_correct": true
+        },
+        {
+          "label": "T14",
+          "text": "structured programming",
+          "is_correct": false
+        },
+        {
+          "label": "T15",
+          "text": "syntax",
+          "is_correct": false
+        },
+        {
+          "label": "T16",
+          "text": "syntax diagrams",
+          "is_correct": false
+        }
+      ],
+      "correct_option_id": "T13",
+      "reference_answer": "source program",
+      "explanation": "根据原题库术语与描述表进行配对。",
+      "knowledge_point_ids": [],
+      "knowledge_ids": [],
+      "source_file": "IntroCSTestBank.pdf",
+      "source_page": "IntroCSTestBank.pdf · PDF 第 57 页 · 原题 16",
+      "source_question_number": 16,
+      "review_status": "source_verified",
+      "review_notes": "",
+      "grading_mode": "automatic",
+      "prompt_images": [],
+      "answer_images": [],
+      "show_original": false,
+      "sample": false,
+      "ext_id": "q-ch06-matching-016",
+      "order_no": 69,
+      "source_pdf_page": 57
+    }
+  ]
+}
