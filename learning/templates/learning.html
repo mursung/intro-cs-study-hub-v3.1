@@ -56,6 +56,7 @@
       <button type="button" id="fit-map">适应窗口</button>
     </div>
   </section>
+  <p class="source">参考页按PDF阅读器从1开始的页序计数（包含封面），可能与幻灯片印刷页码不同。点击页码打开对应位置；题库拓展的覆盖范围见各条说明。</p>
   <div class="point-list">
     {% for p in selected.points %}
     <section class="point-card" id="{{p.id}}" tabindex="-1">
@@ -67,10 +68,13 @@
       </dl>
       <footer class="point-footer">
       {% if p.pages %}
-      <p class="source">参考：<a href="{{url_for('learning.pdf',chapter_id=selected.id)}}#page={{p.pages[0]}}" target="_blank" rel="noopener">对应课件 PDF 物理页 {{p.pages|join('、')}}</a>。</p>
-      {% else %}
-      <p class="source">{{'本章为补充题库，暂无对应课程课件。' if selected.id == 'tb12' else (p.source_note if p.source_note is defined else '参考：本章对应课件；本条摘要尚未逐页标注。')}}</p>
+      <p class="source">本章课件参考页：{% for page in p.pages %}<a href="{{url_for('learning.pdf',chapter_id=selected.id)}}#page={{page}}" target="_blank" rel="noopener">{{page}}</a>{{'、' if not loop.last else ''}}{% endfor %}。</p>
       {% endif %}
+      {% for ref in p.references|default([]) %}
+      <p class="source">{{ref.title}}课件（{{ref.scope}}）：{% for page in ref.pages %}<a href="{{url_for('learning.pdf',chapter_id=ref.chapter_id)}}#page={{page}}" target="_blank" rel="noopener">{{page}}</a>{{'、' if not loop.last else ''}}{% endfor %}。</p>
+      {% endfor %}
+      {% if p.source_note is defined %}<p class="source">{{p.source_note}}</p>{% endif %}
+      {% if not p.pages and not p.references|default([]) and p.source_note is not defined %}<p class="source">本知识点尚无课件参考页。</p>{% endif %}
       {% if p.practice_mapped %}
       <a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id,knowledge_id=p.id,type='all')}}">练习这个知识点 · {{p.question_count}} 题</a>
       {% else %}<p class="source">本知识点暂无已关联的练习题。</p>{% endif %}
