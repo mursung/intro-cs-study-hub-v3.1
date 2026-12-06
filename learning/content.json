@@ -3,14 +3,44 @@
     "id": "ch00",
     "title": "绪论",
     "file": "Chapter0_Introduction1.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch00-k01",
+        "title": "算法与程序",
+        "concept": "算法是解决问题的明确步骤；程序是用语言表达算法的实现。",
+        "pitfall": "算法不等于某一种编程语言的代码。",
+        "example": "同一个排序算法可以分别用Python和C实现。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch00-k02",
+        "title": "抽象与层次",
+        "concept": "抽象保留当前任务需要的性质，隐藏实现细节。计算机系统可按硬件、系统软件和应用等层次理解。",
+        "pitfall": "隐藏细节不是删除细节，而是通过接口隔离。",
+        "example": "使用文件时不必直接控制磁盘扇区。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch00-k03",
+        "title": "计算系统与社会",
+        "concept": "硬件提供物理计算能力，软件规定处理步骤；计算技术也涉及隐私、责任和知识产权。",
+        "pitfall": "技术能实现不代表可以不考虑数据授权。",
+        "example": "学习网站使用课件前应确认课程内使用范围。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "基础篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch01",
     "title": "数据表示与存储",
     "file": "Chaptor1_data_representation1.pdf",
-    "status": "首版完整章节，待队友复核",
+    "status": "知识结构初版",
     "points": [
       {
         "id": "ch01-k01",
@@ -23,7 +53,8 @@
           20,
           21,
           22
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k02",
@@ -36,7 +67,8 @@
           8,
           9,
           10
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k03",
@@ -49,7 +81,8 @@
           4,
           29,
           49
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k04",
@@ -59,7 +92,8 @@
         "example": "8位−5：00000101取反加1得到11111011。4位0100+0100=1000，发生溢出。",
         "pages": [
           52
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k05",
@@ -69,7 +103,8 @@
         "example": "0.1在二进制中为无限循环小数，有限精度保存时通常需要舍入。",
         "pages": [
           54
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k06",
@@ -82,7 +117,8 @@
           49,
           60,
           62
-        ]
+        ],
+        "practice_mapped": true
       },
       {
         "id": "ch01-k07",
@@ -95,92 +131,427 @@
           49,
           61,
           62
-        ]
+        ],
+        "practice_mapped": true
       }
-    ]
+    ],
+    "group": "基础篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch02",
     "title": "数据操作",
     "file": "Chaptor2_data_manipulation.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch02-k01",
+        "title": "计算机结构与寄存器",
+        "concept": "CPU中的控制单元组织执行，算术逻辑单元执行运算，寄存器保存高速访问的操作数和状态。",
+        "pitfall": "寄存器、主存和磁盘用途及访问层次不同。",
+        "example": "程序计数器保存下一条待取指令的位置。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch02-k02",
+        "title": "指令与机器周期",
+        "concept": "机器指令包含操作及操作数相关信息；取指、译码、执行组成基本机器周期。",
+        "pitfall": "数据与指令都能以位模式存储，其作用取决于解释方式。",
+        "example": "加法指令读取寄存器操作数，再把结果写回寄存器。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch02-k03",
+        "title": "数据传送与设备通信",
+        "concept": "数据可在寄存器、主存及设备间传送；输入输出由控制器及相关机制协调。",
+        "pitfall": "移动位模式与解释其数值是两件事。",
+        "example": "从主存加载值后，CPU才对寄存器中的值运算。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "基础篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch03",
     "title": "操作系统",
     "file": "Chaptor3_operating_system.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch03-k01",
+        "title": "内核与资源管理",
+        "concept": "操作系统管理处理器、存储、设备和文件，内核提供核心服务。",
+        "pitfall": "图形界面不是操作系统的全部。",
+        "example": "应用请求读文件，由系统协调磁盘访问。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch03-k02",
+        "title": "进程与调度",
+        "concept": "程序是静态描述，进程是运行中的实例。调度器分配CPU，切换时保存和恢复执行上下文。",
+        "pitfall": "并发不一定意味着多个任务在物理上同时执行。",
+        "example": "单核通过时间片交替运行多个进程。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch03-k03",
+        "title": "同步与死锁",
+        "concept": "临界区涉及共享数据；互斥约束同一时刻的访问。循环等待等条件可能导致死锁。",
+        "pitfall": "互斥和死锁不是同一概念。",
+        "example": "两个任务分别占有一把锁并等待对方释放，可形成死锁。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "基础篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch04",
     "title": "网络与互联网",
     "file": "Chaptor4_network_internet.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch04-k01",
+        "title": "网络与协议分层",
+        "concept": "网络连接设备以交换数据；协议约定消息格式和处理规则，分层使不同功能能够组合。",
+        "pitfall": "互联网与万维网不同，Web是互联网上的应用。",
+        "example": "浏览器访问网页涉及应用协议及下层传输和网络机制。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch04-k02",
+        "title": "地址与域名",
+        "concept": "IP地址用于网络层寻址，域名提供便于记忆的名称，DNS支持名称解析。",
+        "pitfall": "域名、IP地址和完整URL不能互相等同。",
+        "example": "URL还包含协议、路径等信息。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch04-k03",
+        "title": "分组与传输",
+        "concept": "数据可分组传输；路由决定网络中的转发路径，传输协议提供端到端服务。",
+        "pitfall": "分组可能经过不同路径，可靠性取决于所用机制。",
+        "example": "TCP通过序号和重传等机制支持可靠有序传输。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "基础篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch05",
     "title": "算法",
     "file": "Chaptor5_algorithm.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch05-k01",
+        "title": "算法与控制结构",
+        "concept": "算法由明确可执行步骤构成，常用顺序、选择、迭代结构表达控制流程。",
+        "pitfall": "算法应讨论终止性和适用输入。",
+        "example": "遍历数组寻找最大值，每次更新当前最大值。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch05-k02",
+        "title": "搜索与排序",
+        "concept": "线性搜索依次检查；二分搜索利用有序数据逐次缩小区间。排序组织数据的顺序。",
+        "pitfall": "二分搜索要求满足有序等前提。",
+        "example": "在有序的16项数组中，二分搜索反复将候选范围减半。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch05-k03",
+        "title": "递归与效率",
+        "concept": "递归把问题转化为规模更小的同类问题；复杂度描述资源消耗随输入规模的增长。",
+        "pitfall": "递归必须有终止条件；大O不是准确运行秒数。",
+        "example": "阶乘使用n!=n×(n−1)!，基例0!=1。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "方法与抽象",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch06",
     "title": "程序设计语言",
     "file": "Chaptor6_programing_language.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch06-k01",
+        "title": "语法与语义",
+        "concept": "语法约束合法表达形式，语义规定其含义。类型约束值及其允许操作。",
+        "pitfall": "语法正确不能保证程序逻辑正确。",
+        "example": "循环条件写反，程序仍可能通过语法检查。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch06-k02",
+        "title": "翻译与执行",
+        "concept": "编译、解释、汇编和链接承担不同转换与执行任务；实际系统也可能组合这些技术。",
+        "pitfall": "不能把某语言简单等同于唯一执行策略。",
+        "example": "编译目标文件后，链接器解析外部符号并组合代码。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch06-k03",
+        "title": "程序设计范式",
+        "concept": "过程式、面向对象和声明式等范式提供不同组织计算的方式。",
+        "pitfall": "对象和类不同：类描述共同结构，对象是实例。",
+        "example": "学生类可创建多名具有不同姓名的学生对象。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "方法与抽象",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch07",
     "title": "软件工程",
     "file": "Chaptor7_softwareEng.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch07-k01",
+        "title": "需求与设计",
+        "concept": "需求说明系统需要满足的行为与约束，设计说明模块和交互如何实现需求。",
+        "pitfall": "增加功能前应确认需求与验收条件。",
+        "example": "学习站需求可写成“答题后能定位对应知识点”。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch07-k02",
+        "title": "开发过程与协作",
+        "concept": "开发需要规划、实现、测试、交付和维护；版本控制记录变更并支持协作。",
+        "pitfall": "分支可以隔离开发，但仍需要审查和集成。",
+        "example": "通过Pull Request审查章节模块后再合并。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch07-k03",
+        "title": "测试与维护",
+        "concept": "测试通过具体输入观察行为，维护包括修复和适应变化。",
+        "pitfall": "测试通过不等于证明不存在所有缺陷。",
+        "example": "同时检查正常章节、空章节和未知章节。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "方法与抽象",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch08",
     "title": "数据抽象",
     "file": "Chaptor8_Data_Abstractions.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch08-k01",
+        "title": "列表、栈与队列",
+        "concept": "列表按顺序组织元素；栈遵循后进先出，队列遵循先进先出。",
+        "pitfall": "抽象访问规则与底层数组或链表实现不同。",
+        "example": "撤销功能可用栈，等待服务任务可用队列。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch08-k02",
+        "title": "树与层次结构",
+        "concept": "树用父子关系组织层次，根没有父节点，叶节点没有子节点。",
+        "pitfall": "二叉树不必是二叉搜索树。",
+        "example": "章节目录可形成课程—章节—知识点的树。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch08-k03",
+        "title": "抽象数据类型",
+        "concept": "抽象数据类型通过操作及其行为定义数据，封装隐藏表示细节。",
+        "pitfall": "接口相同的实现可能有不同效率。",
+        "example": "栈可用数组或链表实现，但push/pop规则保持一致。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "方法与抽象",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch09",
     "title": "数据库",
     "file": "CS10070901_Database.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch09-k01",
+        "title": "关系模型与键",
+        "concept": "关系数据库用表组织记录；主键唯一标识记录，外键建立表间引用。",
+        "pitfall": "外键不一定唯一，主键不能重复。",
+        "example": "题目表通过章节外键关联章节表。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch09-k02",
+        "title": "查询与数据修改",
+        "concept": "SQL用于定义、查询和修改数据；SELECT检索，INSERT新增，UPDATE修改，DELETE删除。",
+        "pitfall": "没有条件的UPDATE或DELETE可能影响全部记录。",
+        "example": "按章节条件查询题目，而不是修改题目所属章节。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch09-k03",
+        "title": "规范化与事务",
+        "concept": "规范化减少不合理冗余与更新异常；事务把相关操作组织成一致的工作单元。",
+        "pitfall": "数据冗余和备份不是同一概念。",
+        "example": "提交作答和更新统计需要考虑失败时的一致性。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "专题篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch10",
     "title": "计算机图形学",
     "file": "CS100709_comptuer_graphics.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch10-k01",
+        "title": "几何与坐标变换",
+        "concept": "图形对象可由几何数据表示，通过平移、旋转、缩放等变换组织场景。",
+        "pitfall": "变换顺序通常影响结果。",
+        "example": "先旋转再平移，通常不同于先平移再旋转。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch10-k02",
+        "title": "投影与光栅化",
+        "concept": "投影将三维场景映射到观察平面；光栅化把几何图元转成像素片段。",
+        "pitfall": "图形生成与从图像识别物体是不同任务。",
+        "example": "透视投影中较远的同尺寸物体通常显得更小。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch10-k03",
+        "title": "颜色与可见性",
+        "concept": "颜色模型编码颜色；可见性处理决定哪些表面出现在图像中，光照影响明暗。",
+        "pitfall": "像素分辨率和几何复杂度不是同一指标。",
+        "example": "深度缓冲比较深度以处理表面遮挡。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "专题篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch11",
     "title": "人工智能",
     "file": "CS10070903_Artificial Intelligence1.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch11-k01",
+        "title": "搜索与知识表示",
+        "concept": "人工智能可将问题表示为状态、动作和目标，通过搜索寻找解；表示方式影响求解。",
+        "pitfall": "搜索策略影响效率，不代表所有策略都保证最优。",
+        "example": "路径规划从起点状态寻找通向目标的动作序列。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch11-k02",
+        "title": "机器学习与泛化",
+        "concept": "机器学习从数据中拟合规律，泛化描述对未见数据的表现。训练和测试数据承担不同作用。",
+        "pitfall": "训练准确率高不能单独证明泛化能力好。",
+        "example": "用未参与训练的样本评估分类器。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch11-k03",
+        "title": "神经网络与优化",
+        "concept": "神经网络由可训练参数和非线性计算组成，损失函数描述预测误差，优化算法更新参数。",
+        "pitfall": "参数更新不等于记住每条规则；过拟合仍可能发生。",
+        "example": "分类训练通过降低损失改善预测。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "专题篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "ch12",
     "title": "从监督学习到强化学习",
     "file": "Behavior Learning from Surperivsed to Reinforcement Learning.pdf",
-    "status": "目录初稿",
-    "points": []
+    "status": "知识结构初版",
+    "points": [
+      {
+        "id": "ch12-k01",
+        "title": "监督学习与行为模仿",
+        "concept": "监督学习利用输入和目标输出；行为克隆学习示范中的状态到动作映射。",
+        "pitfall": "模仿学习中的示范质量和分布偏移会影响结果。",
+        "example": "机器人根据专家轨迹学习转向动作。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch12-k02",
+        "title": "强化学习与MDP",
+        "concept": "智能体观察状态、选择动作并获得奖励。MDP用状态、动作、转移、奖励和折扣等要素描述决策。",
+        "pitfall": "单步奖励与累计回报不同。",
+        "example": "行走智能体可能为未来稳定前进而接受短期代价。",
+        "pages": [],
+        "practice_mapped": false
+      },
+      {
+        "id": "ch12-k03",
+        "title": "价值、策略与探索",
+        "concept": "策略决定如何行动，价值估计未来回报；探索获取信息，利用选择当前认为好的动作。",
+        "pitfall": "价值函数和策略不是同一个函数。",
+        "example": "Actor-Critic用策略网络行动，用价值估计辅助更新。",
+        "pages": [],
+        "practice_mapped": false
+      }
+    ],
+    "group": "专题篇",
+    "source_note": "依据对应课件整理的复习摘要；例子为辅助讲解。"
   },
   {
     "id": "tb12",
     "title": "计算理论（补充题库）",
     "file": "TheoryOfComputation.pdf",
-    "status": "题库补充专题，与课程第十二章区分；知识点待整理",
-    "points": []
+    "status": "补充题库：未提供对应课件",
+    "points": [],
+    "group": "专题篇",
+    "source_note": "仅保留已有补充题库入口，未提供课程课件。"
   }
 ]

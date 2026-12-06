@@ -1,0 +1,12 @@
+成员5导图版交付
+用途：知识点页面用于结构复习；课程课件页面仅提供原始PDF，不重复知识点正文。
+本次基于用户12月6日下载的main；未修改quiz后端、判分或原题库。基础内容13章43个主题；tb12为既有补充题库，缺对应课件及导图，不冒充完成。
+第一章沿用7个原知识点ID。后续章节编号是新增提案，需成员4确认。新章尚无knowledge_ids，显示整章练习，不承诺精确筛题。
+内容是复习摘要，不是课件全量逐页翻译。非第一章尚未逐页标注；发布前由小组核对课程口径和覆盖范围。参考HTML的折叠缩放思路已改为可复用模板；未照搬其中尚待核对的页码及术语列表。
+运行：在本机项目虚拟环境中安装requirements.txt，再python app.py，打开/chapters。可直接用原项目.venv解释器运行新目录的app.py。
+文件：learning/templates/learning.html、learning/content.json、static/css/mindmap.css、static/js/mindmap.js；learning/slides含13份用户原PDF，供授权课程内使用。
+只替换以上四份文件，并将PDF放入learning/slides，不用覆盖app.py、数据库、quiz或其他队友文件。上传前先下载最新main核对差异。PDF单独提交，避免浏览器单文件大小限制；不要上传.venv或__pycache__。
+回跳：/chapters/ch01#ch01-k04；hash变化时展开并标记对应节点，滚动并聚焦详情。首次进入同样处理。
+待成员4：给各题填写真实knowledge_ids，禁止按题号或顺序猜测映射。对接后更新content.json的practice_mapped为true，才显示精确练习入口。
+待成员6：测试导图展开收起、缩放平移、手机布局、键盘导航、搜索、13章PDF、从题目结果返回知识点。
+测试状态见成员5验收记录.txt。未上传GitHub或合并PR。

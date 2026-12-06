@@ -1,64 +1,14 @@
-{% extends "base.html" %}
-{% block title %}{{ selected.title if selected else ('课程课件' if slides else '章节知识点') }} · 计算机科学导论学习站{% endblock %}
-{% block content %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/learning.css') }}">
-<div class="learning-page">
-  <header class="learning-heading">
-    <div><p class="learning-kicker">计算机科学导论</p><h1>{{ selected.title if selected else ('课程课件' if slides else '章节知识点') }}</h1>
-      <p>{{ '理解概念，辨析易错点，再用练习巩固。' if selected else '从章节出发，找到知识点与课程资料。' }}</p>
-    </div>
-    {% if selected %}<a href="{{ url_for('learning.chapters') }}">← 章节目录</a>{% endif %}
-  </header>
-  {% if missing_pdf is defined and missing_pdf %}
-  <div class="learning-notice" role="status">本章课件 PDF 尚未配置，请联系资料负责人补充文件。</div>
-  {% endif %}
-  {% if selected %}
-    <div class="learning-toolbar">
-      <span>{{ selected.id }} · {{ selected.points|length }} 个知识点</span>
-      {% if selected.id in available_pdfs %}<a href="{{ url_for('learning.pdf', chapter_id=selected.id) }}" target="_blank" rel="noopener">打开本章课件 PDF ↗</a>
-      {% else %}<span class="learning-muted">课件 PDF 待配置</span>{% endif %}
-    </div>
-    <div class="learning-layout">
-      <aside class="learning-card learning-toc" aria-label="本章知识点">
-        <h2>本章目录</h2>
-        {% for point in selected.points %}<a href="#{{ point.id }}">{{ point.title }}</a>{% endfor %}
-        <a href="{{ url_for('quiz', chapter_id=selected.id) }}">本章练习 →</a>
-      </aside>
-      <div class="learning-points">
-        {% for point in selected.points %}
-        <section class="learning-card learning-point" id="{{ point.id }}">
-          <p class="learning-kicker">{{ point.id }}</p><h2>{{ point.title }}</h2>
-          <p>{{ point.concept }}</p>
-          <div class="learning-callout"><h3>易错点</h3><p>{{ point.pitfall }}</p></div>
-          <h3>例子</h3><p>{{ point.example }}</p>
-          <div class="learning-point-footer">
-            <span>参考页 {{ point.pages|join('、') }}（PDF 物理页码）</span>
-            {% if selected.id in available_pdfs and point.pages %}<a href="{{ url_for('learning.pdf', chapter_id=selected.id) }}#page={{ point.pages[0] }}" target="_blank" rel="noopener">查看课件对应页 ↗</a>{% endif %}
-          </div>
-          <a href="{{ url_for('quiz', chapter_id=selected.id, knowledge_id=point.id) }}">练习这个知识点</a>
-        </section>
-        {% else %}<div class="learning-card">本章知识点正在整理，可先浏览其他章节。</div>{% endfor %}
-      </div>
-    </div>
-  {% else %}
-    {% if not slides %}
-    <form class="learning-search" method="get">
-      <label for="learning-query">搜索章节或知识点</label>
-      <div><input id="learning-query" name="q" value="{{ q }}" placeholder="例如：补码、布尔运算"><button type="submit">查询</button></div>
-    </form>
-    {% endif %}
-    <div class="learning-grid">
-      {% for chapter in chapters %}
-      <article class="learning-card learning-chapter">
-        <p class="learning-kicker">{{ chapter.id }}</p><h2>{{ chapter.title }}</h2>
-        <p>{{ chapter.points|length }} 个知识点 · {{ chapter.status }}</p>
-        <div class="learning-links"><a href="{{ url_for('learning.chapter', chapter_id=chapter.id) }}">查看知识点 →</a>
-          {% if chapter.id in available_pdfs %}<a href="{{ url_for('learning.pdf', chapter_id=chapter.id) }}" target="_blank" rel="noopener">打开课件 ↗</a>
-          {% else %}<span class="learning-muted">课件 PDF 待配置</span>{% endif %}
-        </div>
-      </article>
-      {% else %}<p role="status">没有匹配内容，请更换关键词。<a href="{{ url_for('learning.chapters') }}">显示全部章节</a></p>{% endfor %}
-    </div>
-  {% endif %}
-</div>
+{% extends "base.html" %}{% block title %}{{ selected.title if selected else ('课程课件' if slides else '知识点学习') }} · CS Study{% endblock %}{% block content %}
+<link rel="stylesheet" href="{{url_for('static',filename='css/mindmap.css')}}">
+<section class="learn-head"><span>COMPUTER SCIENCE / {{'原始教学资料' if slides else '知识结构与复习'}}</span><h1>{{selected.title if selected else ('课程课件' if slides else '知识点学习')}}</h1><p>{{'按章节打开老师的原始课件。知识结构与练习请进入知识点学习。' if slides else '先理解知识之间的关系，再展开概念、易错点和例子，进入对应练习。'}}</p></section>
+{% if missing_pdf %}<p role="alert">本章课件暂未配置。请从课程平台获取授权资料。</p>{% endif %}
+{% if selected and not slides %}
+<div class="learn-actions"><a href="{{url_for('learning.chapters')}}">章节目录</a><a href="{{url_for('learning.slides')}}#{{selected.id}}">本章课件</a><button id="expand-all">全部展开</button><button id="collapse-all">全部收起</button><button id="fit-map">恢复视图</button><button id="zoom-out" aria-label="缩小">−</button><output id="zoom-label">100%</output><button id="zoom-in" aria-label="放大">＋</button></div>
+<p class="map-hint">点击节点定位讲解；点击分支标题折叠。可滚动浏览，缩放后可拖动空白处平移。</p>
+<div class="map-viewport" tabindex="0" aria-label="章节知识导图"><div class="mind-tree"><div class="map-root">{{selected.title}}</div><div class="map-branches">{% for p in selected.points %}<details class="map-branch" open><summary>主题 {{loop.index}}</summary><a class="map-node" href="#{{p.id}}">{{p.title}}</a></details>{% endfor %}</div></div></div>
+<div class="point-list">{% for p in selected.points %}<section class="point-card" id="{{p.id}}" tabindex="-1"><small>{{p.id}}</small><h2>{{p.title}}</h2><p>{{p.concept}}</p><p><strong>易错点：</strong>{{p.pitfall}}</p><p><strong>例子：</strong>{{p.example}}</p>{% if p.pages %}<p class="source">参考：对应课件 PDF 物理页 {{p.pages|join('、')}}。</p>{% else %}<p class="source">参考：本章对应课件；本条摘要尚未逐页标注。</p>{% endif %}{% if p.practice_mapped %}<a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id,knowledge_id=p.id)}}">练习这个知识点</a>{% else %}<a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id)}}">进入本章练习</a><p class="source">本知识点的题目映射待补充，目前提供整章练习。</p>{% endif %}</section>{% else %}<p>补充题库内容暂未形成知识导图，可先进入本章练习。</p><a href="{{url_for('quiz',chapter_id=selected.id)}}">本章练习</a>{% endfor %}</div>
+<script src="{{url_for('static',filename='js/mindmap.js')}}" defer></script>
+{% else %}
+{% if not slides %}<form class="learn-search"><label for="chapter-search">搜索章节或概念</label><input id="chapter-search" name="q" value="{{q}}" placeholder="例如：补码、网络、数据库"><button>查询</button></form>{% endif %}
+<div class="chapter-grid">{% for c in chapters %}<article class="chapter-card" id="{{c.id}}"><small>{{c.group|default('课程')}} · {{c.id}}</small><h2>{{c.title}}</h2>{% if slides %}<p class="source">{{c.file}}</p>{% if c.id in available_pdfs %}<a href="{{url_for('learning.pdf',chapter_id=c.id)}}" target="_blank" rel="noopener">打开 PDF</a>{% else %}<span>课件待补充</span>{% endif %}<p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">查看知识结构</a></p>{% else %}<p>{{c.points|length}} 个复习主题</p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">进入知识导图</a>{% endif %}</article>{% else %}<p>没有匹配结果，请更换关键词。</p>{% endfor %}</div>{% endif %}
 {% endblock %}
