@@ -45,7 +45,7 @@
       {
         "id": "ch01-k01",
         "title": "位、字节与主存",
-        "concept": "位是0或1；一个字节由8位组成。主存按地址定位存储单元，地址用于定位，内容是该位置保存的位模式。",
+        "concept": "位是0或1；一个字节由8位组成。主存按地址定位存储单元，地址用于定位，内容是该位置保存的位模式。 相关练习还涉及磁盘、磁带、闪存、扇区、缓冲和文件记录的基本概念。",
         "pitfall": "地址和内容不同；同一个位模式需要结合编码规则解释。",
         "example": "8位可表示256种不同位模式，而不是只能表示8个值。",
         "pages": [
@@ -59,7 +59,7 @@
       {
         "id": "ch01-k02",
         "title": "布尔运算",
-        "concept": "AND仅在两输入都为1时为1；OR在至少一个输入为1时为1；XOR在两输入不同时为1；NOT反转输入。",
+        "concept": "AND仅在两输入都为1时为1；OR在至少一个输入为1时为1；XOR在两输入不同时为1；NOT反转输入。 逻辑门可组合成电路，触发器保存状态，VLSI指大规模集成电路。",
         "pitfall": "OR与XOR在输入均为1时结果不同。",
         "example": "输入11：AND=1、OR=1、XOR=0。",
         "pages": [
@@ -98,7 +98,7 @@
       {
         "id": "ch01-k05",
         "title": "浮点数与表示误差",
-        "concept": "浮点表示使用符号、指数和有效数。有限位数无法精确表示所有实数；IEEE单精度由1位符号、8位指数、23位小数组成。",
+        "concept": "浮点表示使用符号、指数和有效数。有限位数无法精确表示所有实数；IEEE单精度由1位符号、8位指数、23位小数组成。 余码（excess / biased notation）把实际指数加偏置后编码；读取题目定义的偏置值。",
         "pitfall": "课件或题库中的教学浮点格式不一定是IEEE格式，计算前先检查题目定义。",
         "example": "0.1在二进制中为无限循环小数，有限精度保存时通常需要舍入。",
         "pages": [
@@ -109,7 +109,7 @@
       {
         "id": "ch01-k06",
         "title": "信息编码与压缩",
-        "concept": "文本、图像与声音最终都可编码为位模式；编码规则决定含义。无损压缩可恢复原数据，有损压缩允许部分信息丢失。",
+        "concept": "文本、图像与声音最终都可编码为位模式；编码规则决定含义。无损压缩可恢复原数据，有损压缩允许部分信息丢失。 对照ASCII、Unicode、MIDI及图像格式；区分游程、相对、哈夫曼和LZW字典编码，以及ISO、ANSI等标准组织。",
         "pitfall": "压缩并非总是无损；字符数量也不能直接等于字节数量。",
         "example": "文本通常要求无损；照片可按用途采用有损压缩。",
         "pages": [
@@ -151,7 +151,7 @@
         "pitfall": "寄存器、主存和磁盘用途及访问层次不同。",
         "example": "程序计数器保存下一条待取指令的位置。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch02-k02",
@@ -160,7 +160,7 @@
         "pitfall": "数据与指令都能以位模式存储，其作用取决于解释方式。",
         "example": "加法指令读取寄存器操作数，再把结果写回寄存器。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch02-k03",
@@ -169,7 +169,37 @@
         "pitfall": "移动位模式与解释其数值是两件事。",
         "example": "从主存加载值后，CPU才对寄存器中的值运算。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch02-k04",
+        "title": "算术、逻辑与移位指令",
+        "concept": "Arithmetic / Logic / Shift。区分加法、按位与或异或、移位和循环移位；结合指令表跟踪寄存器中的位模式。",
+        "pitfall": "机器题先检查字长、操作码和源／目标寄存器；循环移位不同于补零移位。",
+        "example": "8位循环左移3位，可等价为循环右移5位。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch02-k05",
+        "title": "控制流与机器程序",
+        "concept": "Control flow。条件跳转根据比较结果改变程序计数器，顺序执行和循环都可以通过机器指令实现。",
+        "pitfall": "跳转题需要同时跟踪程序计数器、比较寄存器和内存地址。",
+        "example": "比较寄存器0与其自身，条件始终成立，可实现无条件跳转。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch02-k06",
+        "title": "并行、流水线与吞吐量",
+        "concept": "Parallel processing / Pipelining。吞吐量描述单位时间完成的工作；流水线让不同指令的处理阶段重叠，教材还比较不同指令流与数据流的组织。",
+        "pitfall": "提高吞吐量不等于每一条指令的延迟都按相同比例减少。",
+        "example": "区分SISD、SIMD与MIMD，以及流水线和多个处理器。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "基础篇",
@@ -188,7 +218,7 @@
         "pitfall": "图形界面不是操作系统的全部。",
         "example": "应用请求读文件，由系统协调磁盘访问。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch03-k02",
@@ -197,7 +227,7 @@
         "pitfall": "并发不一定意味着多个任务在物理上同时执行。",
         "example": "单核通过时间片交替运行多个进程。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch03-k03",
@@ -206,7 +236,37 @@
         "pitfall": "互斥和死锁不是同一概念。",
         "example": "两个任务分别占有一把锁并等待对方释放，可形成死锁。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch03-k04",
+        "title": "文件、内存与虚拟存储",
+        "concept": "File manager / Virtual memory。文件管理维护文件、目录及访问方式，内存管理分配存储空间并可通过虚拟内存扩展程序可见空间。",
+        "pitfall": "虚拟内存不是增加了物理内存芯片；目录路径也不同于物理内存地址。",
+        "example": "将目录路径、文件访问与内存分页分别归入文件管理和内存管理。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch03-k05",
+        "title": "启动、软件分类与用户界面",
+        "concept": "Bootstrap / Shell / GUI。启动程序将操作系统带入运行状态；系统软件提供基础服务，应用软件完成用户任务，Shell或GUI提供交互入口。",
+        "pitfall": "Shell不是内核；程序是一组指令，进程是执行这些指令的活动。",
+        "example": "区分批处理、交互式处理、应用软件和操作系统启动。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch03-k06",
+        "title": "安全、权限与审计",
+        "concept": "Privilege / Auditing。操作系统通过权限级别、特权指令及审计等机制控制访问和记录系统活动。",
+        "pitfall": "密码并非绝对安全；用户权限与处理器执行特权指令的能力不能混为一谈。",
+        "example": "判断哪些指令只能在特权状态执行，以及审计软件记录哪些活动。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "基础篇",
@@ -225,7 +285,7 @@
         "pitfall": "互联网与万维网不同，Web是互联网上的应用。",
         "example": "浏览器访问网页涉及应用协议及下层传输和网络机制。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch04-k02",
@@ -234,7 +294,7 @@
         "pitfall": "域名、IP地址和完整URL不能互相等同。",
         "example": "URL还包含协议、路径等信息。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch04-k03",
@@ -243,7 +303,37 @@
         "pitfall": "分组可能经过不同路径，可靠性取决于所用机制。",
         "example": "TCP通过序号和重传等机制支持可靠有序传输。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch04-k04",
+        "title": "网络互连与互联网基础设施",
+        "concept": "Repeater / Bridge / Router / ISP。比较中继器、网桥、交换机和路由器，并区分接入ISP与骨干网络服务。",
+        "pitfall": "连接同一网络内部设备与在不同网络之间选路，是不同层次的工作。",
+        "example": "接入ISP连接最终用户，路由器连接网络并转发分组。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch04-k05",
+        "title": "网络应用、HTML与XML",
+        "concept": "Web / HTML / XML。区分Internet与Web、客户端／服务器与P2P；识别URL、邮件地址和HTML链接、图片、段落等标签。",
+        "pitfall": "网页显示规则、网络传输协议和服务器端程序分别属于不同概念。",
+        "example": "阅读HTML时区分页面标题、正文、超链接目标与图片地址。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch04-k06",
+        "title": "网络安全与公钥密码",
+        "concept": "Firewall / Public-key encryption。防火墙根据规则过滤消息，公钥密码使用公开加密信息与相应的秘密解密信息。",
+        "pitfall": "不要把所有网络协议或互连设备都当作专门的安全机制。",
+        "example": "比较防火墙部署位置，识别公钥密码与共享密钥方案的差别。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "基础篇",
@@ -262,7 +352,7 @@
         "pitfall": "算法应讨论终止性和适用输入。",
         "example": "遍历数组寻找最大值，每次更新当前最大值。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch05-k02",
@@ -271,7 +361,7 @@
         "pitfall": "二分搜索要求满足有序等前提。",
         "example": "在有序的16项数组中，二分搜索反复将候选范围减半。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch05-k03",
@@ -280,7 +370,27 @@
         "pitfall": "递归必须有终止条件；大O不是准确运行秒数。",
         "example": "阶乘使用n!=n×(n−1)!，基例0!=1。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch05-k04",
+        "title": "程序正确性与循环不变式",
+        "concept": "Precondition / Postcondition / Loop invariant。利用前置条件、后置条件和循环不变式分析程序性质，同时检查初始化、条件测试和状态更新。",
+        "pitfall": "循环不变式在指定程序位置反复成立，但不能单独保证循环会终止。",
+        "example": "循环步长为2时，需要检查是否可能永远跳过相等终止条件。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch05-k05",
+        "title": "算法表达与问题分解",
+        "concept": "Pseudocode / Primitive / Stepwise refinement。区分算法、程序和进程，使用伪代码或其他表示组织基本操作，并通过逐步求精分解问题。",
+        "pitfall": "一组非确定、不可执行或无法结束的描述，未必满足教材的算法定义。",
+        "example": "同一个算法可以有不同语言的程序表示；逐步求精从总体任务走向细节。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "方法与抽象",
@@ -299,7 +409,7 @@
         "pitfall": "语法正确不能保证程序逻辑正确。",
         "example": "循环条件写反，程序仍可能通过语法检查。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch06-k02",
@@ -308,7 +418,7 @@
         "pitfall": "不能把某语言简单等同于唯一执行策略。",
         "example": "编译目标文件后，链接器解析外部符号并组合代码。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch06-k03",
@@ -317,7 +427,47 @@
         "pitfall": "对象和类不同：类描述共同结构，对象是实例。",
         "example": "学生类可创建多名具有不同姓名的学生对象。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch06-k04",
+        "title": "数据类型、变量与表达式",
+        "concept": "Data type / Variable / Expression。数据类型规定值的表示及可进行的操作；表达式涉及运算符优先级、字面量、常量和类型转换。",
+        "pitfall": "区分变量名、值和类型；表达式的计算顺序需要依据题目语法及优先级。",
+        "example": "数组下标定位元素，字符连接与数值加法的含义不同。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch06-k05",
+        "title": "过程、参数与作用域",
+        "concept": "Procedure / Parameter / Scope。过程和函数封装计算，参数连接调用者与被调用单元，局部和全局作用域决定变量的可见范围。",
+        "pitfall": "值传递与引用传递可能产生不同的外部效果；同名局部变量不一定是同一个存储位置。",
+        "example": "分别跟踪实参、形参，以及调用结束后的变量值。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch06-k06",
+        "title": "面向对象与访问控制",
+        "concept": "Class / Object / Inheritance。类描述对象的结构与行为，构造器初始化实例，方法、继承和访问控制组织对象间协作。",
+        "pitfall": "类与实例不同；private成员并不因为同一类有public方法就可以直接从外部访问。",
+        "example": "根据public、private声明判断哪些方法可以由类外调用。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch06-k07",
+        "title": "逻辑程序与归结推理",
+        "concept": "Prolog / Resolution。逻辑程序通过事实、规则与目标表达问题；归结利用互补文字推导新的子句。",
+        "pitfall": "推导规则中的变量关系必须与事实一致，不能凭自然语言直觉添加缺失事实。",
+        "example": "根据parent事实和sibling规则查询兄弟姐妹，或求两个子句的归结式。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "方法与抽象",
@@ -336,7 +486,7 @@
         "pitfall": "增加功能前应确认需求与验收条件。",
         "example": "学习站需求可写成“答题后能定位对应知识点”。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch07-k02",
@@ -345,7 +495,7 @@
         "pitfall": "分支可以隔离开发，但仍需要审查和集成。",
         "example": "通过Pull Request审查章节模块后再合并。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch07-k03",
@@ -354,7 +504,47 @@
         "pitfall": "测试通过不等于证明不存在所有缺陷。",
         "example": "同时检查正常章节、空章节和未知章节。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch07-k04",
+        "title": "UML、结构图与设计关系",
+        "concept": "UML / Class diagram / Sequence diagram。区分用例图、类图、顺序图、结构图和数据流图，并识别一对一、一对多和多对多关系。",
+        "pitfall": "静态类关系、程序调用依赖和对象通信顺序不应使用同一种图解释。",
+        "example": "用类图表示类关系，用顺序图表示对象之间的消息。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch07-k05",
+        "title": "模块化、耦合与内聚",
+        "concept": "Modularity / Coupling / Cohesion。模块化管理系统复杂性；耦合描述模块之间的联系，内聚描述模块内部职责的集中程度。",
+        "pitfall": "数据耦合、控制耦合与共享全局数据的影响不同；通常希望职责集中并降低不必要依赖。",
+        "example": "从结构图识别数据从哪个模块产生，以及哪些模块直接调用其他模块。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch07-k06",
+        "title": "设计模式与组件复用",
+        "concept": "Design pattern / Component architecture。组件复用利用已有单元构建系统，设计模式描述常见设计问题的可复用方案。",
+        "pitfall": "设计模式不等于可直接复制执行的完整程序；自顶向下和自底向上是不同构建方向。",
+        "example": "比较从已有组件组装系统与将大模块逐层细分。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch07-k07",
+        "title": "软件权属与保护",
+        "concept": "Copyright / Patent。教材比较软件所有权、版权和专利等概念，复习时需要识别它们保护对象的差别。",
+        "pitfall": "题库中的历史或法律表述应按其教材语境辨析，不作为现实项目的法律结论。",
+        "example": "区分开放源代码开发方式与软件的权利、许可安排。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "方法与抽象",
@@ -373,7 +563,7 @@
         "pitfall": "抽象访问规则与底层数组或链表实现不同。",
         "example": "撤销功能可用栈，等待服务任务可用队列。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch08-k02",
@@ -382,7 +572,7 @@
         "pitfall": "二叉树不必是二叉搜索树。",
         "example": "章节目录可形成课程—章节—知识点的树。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch08-k03",
@@ -391,7 +581,27 @@
         "pitfall": "接口相同的实现可能有不同效率。",
         "example": "栈可用数组或链表实现，但push/pop规则保持一致。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch08-k04",
+        "title": "数组与内存地址计算",
+        "concept": "Array / Row-major / Column-major。同构数组可依据元素大小、维数、下标起点及行优先或列优先顺序计算元素地址。",
+        "pitfall": "题目采用从0还是从1开始的下标，直接影响地址公式。",
+        "example": "比较X[0,0]和X[1,1]作为首个元素时的二维数组地址。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch08-k05",
+        "title": "指针、链式结构与寻址",
+        "concept": "Pointer / Linked structure / Addressing。指针保存地址，链式结构使用指针连接元素；立即、直接和间接寻址决定如何取得操作数。",
+        "pitfall": "NIL表示链尾或空链接；地址、地址中存放的指针和最终数据是不同层次。",
+        "example": "沿head及next指针遍历链表，跟踪插入、删除和间接复制操作。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "方法与抽象",
@@ -410,7 +620,7 @@
         "pitfall": "外键不一定唯一，主键不能重复。",
         "example": "题目表通过章节外键关联章节表。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch09-k02",
@@ -419,7 +629,7 @@
         "pitfall": "没有条件的UPDATE或DELETE可能影响全部记录。",
         "example": "按章节条件查询题目，而不是修改题目所属章节。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch09-k03",
@@ -428,7 +638,37 @@
         "pitfall": "数据冗余和备份不是同一概念。",
         "example": "提交作答和更新统计需要考虑失败时的一致性。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch09-k04",
+        "title": "数据库模型、模式与视图",
+        "concept": "Database model / Schema / View。数据库模型规定概念组织方式，模式描述具体数据库结构，视图描述用户可见的部分。",
+        "pitfall": "DBMS、数据库本身和应用程序不同；持久对象的数据可超出一次程序运行而存在。",
+        "example": "比较整个数据库的模式、某位用户的子模式以及对象持久性。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch09-k05",
+        "title": "数据仓库与数据挖掘",
+        "concept": "Data warehouse / Data mining。数据仓库汇集分析数据；数据挖掘包括分类、聚类、关联、时序模式和异常分析等任务。",
+        "pitfall": "查询已明确指定的记录与从数据中发现模式，目标不同；聚类与分类也不相同。",
+        "example": "区分预测是否投票、发现住房群体与识别异常产品等任务。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch09-k06",
+        "title": "文件组织、索引与散列",
+        "concept": "Sequential / Indexed / Hash file。顺序文件适合按既定顺序处理，索引和散列可帮助定位记录；散列还涉及桶、冲突与聚集。",
+        "pitfall": "用于散列的聚集问题与数据挖掘中的聚类分析含义不同。",
+        "example": "比较顺序读取整份文件与随机查找某一条记录的组织方式。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "专题篇",
@@ -447,7 +687,7 @@
         "pitfall": "变换顺序通常影响结果。",
         "example": "先旋转再平移，通常不同于先平移再旋转。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch10-k02",
@@ -456,7 +696,7 @@
         "pitfall": "图形生成与从图像识别物体是不同任务。",
         "example": "透视投影中较远的同尺寸物体通常显得更小。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch10-k03",
@@ -465,7 +705,37 @@
         "pitfall": "像素分辨率和几何复杂度不是同一指标。",
         "example": "深度缓冲比较深度以处理表面遮挡。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch10-k04",
+        "title": "几何建模与场景图",
+        "concept": "Polygonal mesh / Procedural model / Scene graph。多边形网格用平面片逼近形状，过程模型根据规则构造形状，场景图组织对象和相机等信息。",
+        "pitfall": "模型与场景描述并不是最终像素图像；场景图也不同于帧缓冲区。",
+        "example": "用顶点坐标列出立方体表面片，并把各对象加入场景图。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch10-k05",
+        "title": "光照、纹理与着色",
+        "concept": "Lighting / Texture / Shading。区分漫反射、镜面反射、表面法线、局部与全局光照，以及纹理映射和凹凸映射。",
+        "pitfall": "光线追踪与辐射度方法关注的光传输方式不同，着色也不等于几何建模。",
+        "example": "比较平面着色与平滑着色，识别镜面高光和漫反射。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch10-k06",
+        "title": "动画、关键帧与运动",
+        "concept": "Animation / Keyframe / Dynamics / Kinematics。动画由帧序列构成；故事板描述关键情节，插值补间帧，动力学与运动学分别强调力学效果和运动关系。",
+        "pitfall": "运动捕捉、关节运动描述和根据受力计算运动不是同一种技术。",
+        "example": "在关键帧之间生成中间画面，并区分运动学和动力学。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "专题篇",
@@ -484,16 +754,16 @@
         "pitfall": "搜索策略影响效率，不代表所有策略都保证最优。",
         "example": "路径规划从起点状态寻找通向目标的动作序列。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch11-k02",
         "title": "机器学习与泛化",
-        "concept": "机器学习从数据中拟合规律，泛化描述对未见数据的表现。训练和测试数据承担不同作用。",
+        "concept": "机器学习从数据中拟合规律，泛化描述对未见数据的表现。训练和测试数据承担不同作用。 题库还比较机械记忆、遗传算法和遗传程序设计等学习与搜索策略。",
         "pitfall": "训练准确率高不能单独证明泛化能力好。",
         "example": "用未参与训练的样本评估分类器。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
       },
       {
         "id": "ch11-k03",
@@ -502,7 +772,37 @@
         "pitfall": "参数更新不等于记住每条规则；过拟合仍可能发生。",
         "example": "分类训练通过降低损失改善预测。",
         "pages": [],
-        "practice_mapped": false
+        "practice_mapped": true
+      },
+      {
+        "id": "ch11-k04",
+        "title": "智能体、感知与AI目标",
+        "concept": "Agent / Image analysis / Turing test。智能体感知环境并作出响应，图像分析试图理解图像内容；教材区分弱AI、强AI和不同研究目标。",
+        "pitfall": "图像处理和图像分析不同，模板匹配也不等于理解复杂场景。",
+        "example": "区分改善图像质量、识别字符和理解场景中的对象。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch11-k05",
+        "title": "知识表示、推理与专家系统",
+        "concept": "Inference / Expert system / Closed-world assumption。智能系统使用知识库、推理规则和专门领域知识作出推断；封闭世界假设把未记录的信息按特定规则处理。",
+        "pitfall": "没有记录某个事实，不一定能在所有推理体系中推出它为假。",
+        "example": "区分声明性与过程性知识，分析封闭世界数据库能够得到的结论。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "ch11-k06",
+        "title": "自然语言与语义网络",
+        "concept": "Syntax / Semantics / Context。自然语言分析区分句法结构、句义和上下文；语义网络用关系表示知识。",
+        "pitfall": "识别句子主语、判断两句话同义和确定代词所指，需要不同层次的信息。",
+        "example": "用语义网络表示谁执行了动作，以及动作作用于什么对象。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
       }
     ],
     "group": "专题篇",
@@ -549,9 +849,70 @@
     "id": "tb12",
     "title": "计算理论（补充题库）",
     "file": "TheoryOfComputation.pdf",
-    "status": "补充题库：未提供对应课件",
-    "points": [],
+    "status": "题库补充专题",
+    "points": [
+      {
+        "id": "tb12-k01",
+        "title": "函数、可计算性与图灵机",
+        "concept": "Computability / Turing machine。函数把每个输入关联到唯一输出；可计算性讨论能否用算法获得输出，图灵机是形式化计算模型。",
+        "pitfall": "可计算性关心是否存在算法，不等于某台实际机器是否足够快。",
+        "example": "依据状态、当前符号、写入、移动和新状态逐步模拟图灵机。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "tb12-k02",
+        "title": "Bare Bones与通用语言",
+        "concept": "Bare Bones / Universal language。用clear、incr、decr和while等基本语句跟踪计算，并理解通用语言可表达的计算范围。",
+        "pitfall": "嵌套循环和未改变的循环条件可能造成不终止；通用不等于任意程序都能结束。",
+        "example": "逐轮跟踪X、Y、Z的值，再判断程序实现的整体功能。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "tb12-k03",
+        "title": "停机问题与不可判定性",
+        "concept": "Halting problem / Undecidability。停机问题讨论能否有一个算法判断任意程序在任意输入下是否结束，是不可判定性的典型例子。",
+        "pitfall": "能够判断某个具体程序是否结束，不等于能够解决一般停机问题。",
+        "example": "比较具体循环终止性分析与对所有程序作统一判定。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "tb12-k04",
+        "title": "时间、空间与渐近复杂度",
+        "concept": "Time / Space complexity / O / Θ。用输入规模描述资源增长，区分时间和空间复杂度，以及上界O和紧确增长阶Θ。",
+        "pitfall": "算法的复杂度和问题可达到的最佳复杂度不同，O上界也不等于Θ紧确界。",
+        "example": "比较对数、线性、多项式和指数增长，并估算输入翻倍的影响。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "tb12-k05",
+        "title": "P、NP与NP完全",
+        "concept": "P / NP / NP-complete。区分多项式时间可解问题、可在多项式时间验证候选解的问题，以及NP完全问题。",
+        "pitfall": "NP不等于已经证明不能用多项式时间求解；教材中的未解决问题要与已知包含关系分开。",
+        "example": "比较排序、搜索、旅行商与停机问题，检查问题是否可判定。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      },
+      {
+        "id": "tb12-k06",
+        "title": "RSA与模运算",
+        "concept": "RSA / Modular arithmetic。题库用小整数演示公钥、私钥和模幂运算，计算时需要按题目参数核对加密与解密步骤。",
+        "pitfall": "示例中的小素数只用于计算练习，不是现实系统的安全参数。",
+        "example": "给定n、e或d，使用模幂计算消息的加密值或解密值。",
+        "pages": [],
+        "practice_mapped": true,
+        "source_note": "依据题库对应题干与参考答案补充；课件页码待逐页核对。"
+      }
+    ],
     "group": "专题篇",
-    "source_note": "仅保留已有补充题库入口，未提供课程课件。"
+    "source_note": "依据计算理论题库整理；与课程ch12强化学习分开，没有对应课程PDF。"
   }
 ]

@@ -1,14 +1,100 @@
-{% extends "base.html" %}{% block title %}{{ selected.title if selected else ('课程课件' if slides else '知识点学习') }} · CS Study{% endblock %}{% block content %}
+{% extends "base.html" %}
+{% block title %}{{ selected.title if selected else ('课程课件' if slides else '知识点学习') }} · CS Study{% endblock %}
+{% block content %}
 <link rel="stylesheet" href="{{url_for('static',filename='css/mindmap.css')}}">
-<section class="learn-head"><span>COMPUTER SCIENCE / {{'原始教学资料' if slides else '知识结构与复习'}}</span><h1>{{selected.title if selected else ('课程课件' if slides else '知识点学习')}}</h1><p>{{'按章节打开老师的原始课件。知识结构与练习请进入知识点学习。' if slides else '先理解知识之间的关系，再展开概念、易错点和例子，进入对应练习。'}}</p></section>
-{% if missing_pdf %}<p role="alert">本章课件暂未配置。请从课程平台获取授权资料。</p>{% endif %}
-{% if selected and not slides %}
-<div class="learn-actions"><a href="{{url_for('learning.chapters')}}">章节目录</a><a href="{{url_for('learning.slides')}}#{{selected.id}}">本章课件</a><button id="expand-all">全部展开</button><button id="collapse-all">全部收起</button><button id="fit-map">恢复视图</button><button id="zoom-out" aria-label="缩小">−</button><output id="zoom-label">100%</output><button id="zoom-in" aria-label="放大">＋</button></div>
-<p class="map-hint">点击节点定位讲解；点击分支标题折叠。可滚动浏览，缩放后可拖动空白处平移。</p>
-<div class="map-viewport" tabindex="0" aria-label="章节知识导图"><div class="mind-tree"><div class="map-root">{{selected.title}}</div><div class="map-branches">{% for p in selected.points %}<details class="map-branch" open><summary>主题 {{loop.index}}</summary><a class="map-node" href="#{{p.id}}">{{p.title}}</a></details>{% endfor %}</div></div></div>
-<div class="point-list">{% for p in selected.points %}<section class="point-card" id="{{p.id}}" tabindex="-1"><small>{{p.id}}</small><h2>{{p.title}}</h2><p>{{p.concept}}</p><p><strong>易错点：</strong>{{p.pitfall}}</p><p><strong>例子：</strong>{{p.example}}</p>{% if p.pages %}<p class="source">参考：对应课件 PDF 物理页 {{p.pages|join('、')}}。</p>{% else %}<p class="source">参考：本章对应课件；本条摘要尚未逐页标注。</p>{% endif %}{% if p.practice_mapped %}<a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id,knowledge_id=p.id)}}">练习这个知识点</a>{% else %}<a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id)}}">进入本章练习</a><p class="source">本知识点的题目映射待补充，目前提供整章练习。</p>{% endif %}</section>{% else %}<p>补充题库内容暂未形成知识导图，可先进入本章练习。</p><a href="{{url_for('quiz',chapter_id=selected.id)}}">本章练习</a>{% endfor %}</div>
-<script src="{{url_for('static',filename='js/mindmap.js')}}" defer></script>
-{% else %}
-{% if not slides %}<form class="learn-search"><label for="chapter-search">搜索章节或概念</label><input id="chapter-search" name="q" value="{{q}}" placeholder="例如：补码、网络、数据库"><button>查询</button></form>{% endif %}
-<div class="chapter-grid">{% for c in chapters %}<article class="chapter-card" id="{{c.id}}"><small>{{c.group|default('课程')}} · {{c.id}}</small><h2>{{c.title}}</h2>{% if slides %}<p class="source">{{c.file}}</p>{% if c.id in available_pdfs %}<a href="{{url_for('learning.pdf',chapter_id=c.id)}}" target="_blank" rel="noopener">打开 PDF</a>{% else %}<span>课件待补充</span>{% endif %}<p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">查看知识结构</a></p>{% else %}<p>{{c.points|length}} 个复习主题</p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">进入知识导图</a>{% endif %}</article>{% else %}<p>没有匹配结果，请更换关键词。</p>{% endfor %}</div>{% endif %}
+<div class="learning-page">
+  <section class="learn-head">
+    <span>COMPUTER SCIENCE / {{'原始教学资料' if slides else '知识结构与复习'}}</span>
+    <h1>{{selected.title if selected else ('课程课件' if slides else '知识点学习')}}</h1>
+    <p>{{'按章节打开老师的原始课件。知识结构与练习请进入知识点学习。' if slides else '沿导图梳理知识结构，点击节点查看下方说明，再进入对应练习。'}}</p>
+  </section>
+  {% if missing_pdf %}<p role="alert">本章课件暂未配置。请从课程平台获取授权资料。</p>{% endif %}
+  {% if selected and not slides %}
+  <div class="learn-actions">
+    <a href="{{url_for('learning.chapters')}}">← 章节目录</a>
+    <a href="{{url_for('learning.slides')}}#{{selected.id}}">本章课件 ↗</a>
+  </div>
+  {% if selected.question_count %}
+  <p class="source">本章 {{selected.question_count}} 道题。部分题目涉及多个知识点，各知识点题数不可直接相加。</p>
+  {% else %}<p class="source">本章暂无配套题库，可先学习知识导图与课件。</p>{% endif %}
+  {% if selected.unmapped_count %}
+  <p class="source">尚有 {{selected.unmapped_count}} 道题待关联知识点。<a href="{{url_for('quiz',chapter_id=selected.id,type='all')}}">进入整章练习</a></p>
+  {% endif %}
+  <section class="map-surface" aria-label="章节知识导图">
+    <p class="map-hint" id="map-instructions">点击知识节点，定位下方说明；点击分支标题可收起。缩放后可拖动空白处浏览。</p>
+    <div class="map-viewport" tabindex="0" aria-describedby="map-instructions">
+      <svg class="mind-tree" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {{mindmap.width}} {{mindmap.height}}" width="{{mindmap.width}}" height="{{mindmap.height}}" aria-label="{{selected.title}}知识结构" role="group">
+        <g class="map-root" aria-label="{{selected.title}}">
+          <text class="map-number" x="720" y="{{mindmap.center - 37}}" text-anchor="middle">{{mindmap.number}}</text>
+          <text class="map-root-title" x="720" y="{{mindmap.center + 12}}" text-anchor="middle">{% for line in mindmap.title_lines %}<tspan x="720" dy="{{0 if loop.first else 40}}">{{line}}</tspan>{% endfor %}</text>
+        </g>
+        {% for group in mindmap.groups %}
+        <g class="map-branch" data-group="{{group.key}}">
+          <path class="map-connector" d="{{group.path}}"/>
+          <g class="map-group-toggle" role="button" tabindex="0" aria-label="折叠或展开{{group.title}}" aria-expanded="true" aria-controls="{{group.key}}">
+            <rect class="map-group-hit" x="{{group.hit_x}}" y="{{group.y - 42}}" width="{{group.hit_width}}" height="64" rx="6"/>
+            <circle class="map-junction" cx="{{group.dot_x}}" cy="{{group.y}}" r="4"/>
+            <path class="map-group-rule" d="M {{group.line_start}} {{group.y}} H {{group.line_end}}"/>
+            <text class="map-group-title" x="{{group.label_x}}" y="{{group.y - 12}}" text-anchor="{{group.anchor}}">{{group.title}}</text>
+          </g>
+          <g class="map-leaves" id="{{group.key}}">
+            {% for leaf in group.leaves %}
+            <path class="map-connector" d="{{leaf.path}}"/>
+            <circle class="map-leaf-dot" cx="{{leaf.dot_x}}" cy="{{leaf.y}}" r="3.5"/>
+            <a class="map-node" href="#{{leaf.id}}" aria-label="查看{{leaf.title}}的说明" data-point-id="{{leaf.id}}">
+              <text x="{{leaf.x}}" y="{{leaf.text_y}}" text-anchor="{{leaf.anchor}}">{% for line in leaf.lines %}<tspan x="{{leaf.x}}" dy="{{0 if loop.first else 28}}">{{line}}</tspan>{% endfor %}</text>
+            </a>
+            {% endfor %}
+          </g>
+        </g>
+        {% endfor %}
+      </svg>
+    </div>
+    <div class="map-toolbar" aria-label="导图视图控制">
+      <div class="map-collapse-actions"><button type="button" id="expand-all">全部展开</button><button type="button" id="collapse-all">全部收起</button></div>
+      <div class="map-zoom-actions"><button type="button" id="zoom-out" aria-label="缩小导图">−</button><output id="zoom-label" aria-live="polite">100%</output><button type="button" id="zoom-in" aria-label="放大导图">＋</button></div>
+      <button type="button" id="fit-map">适应窗口</button>
+    </div>
+  </section>
+  <div class="point-list">
+    {% for p in selected.points %}
+    <section class="point-card" id="{{p.id}}" tabindex="-1">
+      <header class="point-heading"><span class="point-index" aria-hidden="true">{{'%02d'|format(loop.index)}}</span><h2>{{p.title}}</h2></header>
+      <p class="point-intro">{{p.concept}}</p>
+      <dl class="point-notes">
+        <div><dt>易错点</dt><dd>{{p.pitfall}}</dd></div>
+        <div><dt>例子</dt><dd>{{p.example}}</dd></div>
+      </dl>
+      <footer class="point-footer">
+      {% if p.pages %}
+      <p class="source">参考：<a href="{{url_for('learning.pdf',chapter_id=selected.id)}}#page={{p.pages[0]}}" target="_blank" rel="noopener">对应课件 PDF 物理页 {{p.pages|join('、')}}</a>。</p>
+      {% else %}
+      <p class="source">{{'本章为补充题库，暂无对应课程课件。' if selected.id == 'tb12' else (p.source_note if p.source_note is defined else '参考：本章对应课件；本条摘要尚未逐页标注。')}}</p>
+      {% endif %}
+      {% if p.practice_mapped %}
+      <a class="practice-link" href="{{url_for('quiz',chapter_id=selected.id,knowledge_id=p.id,type='all')}}">练习这个知识点 · {{p.question_count}} 题</a>
+      {% else %}<p class="source">本知识点暂无已关联的练习题。</p>{% endif %}
+      </footer>
+    </section>
+    {% else %}<p>本章知识结构待补充。</p>{% endfor %}
+  </div>
+  <script src="{{url_for('static',filename='js/mindmap.js')}}" defer></script>
+  {% else %}
+  {% if not slides %}
+  <form class="learn-search"><label for="chapter-search">搜索章节或概念</label><input id="chapter-search" name="q" value="{{q}}" placeholder="例如：补码、网络、数据库"><button>查询</button></form>
+  {% endif %}
+  <div class="chapter-grid">
+    {% for c in chapters %}
+    <article class="chapter-card" id="{{c.id}}">
+      <small>{{c.group|default('课程')}} · {{c.id}}</small><h2>{{c.title}}</h2>
+      {% if slides %}
+      <p class="source">{{c.file}}</p>
+      {% if c.id in available_pdfs %}<a href="{{url_for('learning.pdf',chapter_id=c.id)}}" target="_blank" rel="noopener">打开 PDF</a>{% else %}<span>课件待补充</span>{% endif %}
+      <p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">查看知识结构</a></p>
+      {% else %}<p>{{c.points|length}} 个复习主题 · {{c.question_count}} 道题</p><a href="{{url_for('learning.chapter',chapter_id=c.id)}}">进入知识导图</a>{% endif %}
+    </article>
+    {% else %}<p>没有匹配结果，请更换关键词。</p>{% endfor %}
+  </div>
+  {% endif %}
+</div>
 {% endblock %}
