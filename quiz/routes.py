@@ -1,16 +1,13 @@
 """Question bank API using the repository's canonical quiz.db."""
 import json
-from pathlib import Path
 import sqlite3
 
 from flask import jsonify, request, url_for
 from . import quiz_bp
 from .db import get_db
+from knowledge_map import CHAPTERS, POINTS, knowledge_ids_for
 
 TYPES = {"single": "单项选择", "short_answer": "填空／简答", "matching": "术语配对", "essay": "综合应用"}
-LEARNING = json.loads((Path(__file__).resolve().parents[1] / "learning/content.json").read_text(encoding="utf-8"))
-CHAPTERS = {c["id"]: c for c in LEARNING}
-POINTS = {p["id"]: (c["id"], p["title"]) for c in LEARNING for p in c["points"]}
 
 
 def error_response(code, message, status):
@@ -21,9 +18,9 @@ def metadata(row):
     return json.loads(row["metadata_json"] or "{}")
 
 
-def links_for(code, meta):
+def links_for(code, meta, question_id=None):
     links = [{"id": point, "title": POINTS[point][1], "url": f"/chapters/{code}#{point}"}
-             for point in meta.get("knowledge_ids", []) if point in POINTS and POINTS[point][0] == code]
+             for point in knowledge_ids_for(code, question_id, meta)]
     if not links:
         links = [{"id": code, "title": "返回本章学习" if code in CHAPTERS else "返回章节目录",
                   "url": f"/chapters/{code}" if code in CHAPTERS else "/chapters"}]
@@ -43,15 +40,32 @@ def health():
 @quiz_bp.get("/api/chapters")
 def list_chapters():
     db = get_db()
+    point = request.args.get("knowledge_id")
+    if point and point not in POINTS:
+        return error_response("invalid_knowledge", "知识点不存在", 400)
     chapters = []
     totals = {kind: 0 for kind in TYPES}
     for c in db.execute("SELECT id,code,title FROM chapters ORDER BY order_no,id").fetchall():
+        if point and POINTS[point][0] != c["code"]:
+            continue
         counts = {kind: 0 for kind in TYPES}
-        for row in db.execute("SELECT qtype,COUNT(*) AS n FROM questions WHERE chapter_id=? GROUP BY qtype", (c["id"],)):
-            counts[row["qtype"]] = row["n"]
-            totals[row["qtype"]] += row["n"]
+        if point:
+            rows = db.execute(
+                "SELECT q.ext_id,q.qtype,d.metadata_json FROM questions q "
+                "LEFT JOIN question_details d ON d.question_id=q.id WHERE q.chapter_id=?", (c["id"],)
+            ).fetchall()
+            for row in rows:
+                if point in knowledge_ids_for(c["code"], row["ext_id"], metadata(row)):
+                    counts[row["qtype"]] += 1
+        else:
+            for row in db.execute("SELECT qtype,COUNT(*) AS n FROM questions WHERE chapter_id=? GROUP BY qtype", (c["id"],)):
+                counts[row["qtype"]] = row["n"]
+        for kind, count in counts.items():
+            totals[kind] += count
         chapters.append({"code": c["code"], "title": c["title"], "question_count": sum(counts.values()), "type_counts": counts})
-    return jsonify({"chapters": chapters, "types": [{"code": k, "title": v, "question_count": totals[k]} for k, v in TYPES.items()]})
+    return jsonify({"chapters": chapters, "types": [{"code": k, "title": v, "question_count": totals[k]} for k, v in TYPES.items()],
+                    "knowledge_title": POINTS[point][1] if point else None})
+
 
 
 @quiz_bp.get("/api/chapters/<code>/questions")
@@ -66,7 +80,7 @@ def chapter_questions(code):
         return error_response("invalid_type", "题型不存在", 400)
     if point and (point not in POINTS or POINTS[point][0] != code):
         return error_response("invalid_knowledge", "本章不存在该知识点", 400)
-    sql = ("SELECT q.id,q.stem,q.qtype,d.metadata_json FROM questions q "
+    sql = ("SELECT q.id,q.ext_id,q.stem,q.qtype,d.metadata_json FROM questions q "
            "LEFT JOIN question_details d ON d.question_id=q.id WHERE q.chapter_id=?")
     args = [chapter["id"]]
     if kind:
@@ -75,7 +89,7 @@ def chapter_questions(code):
     questions = []
     for q in db.execute(sql + " ORDER BY q.order_no,q.id", args).fetchall():
         meta = metadata(q)
-        if point and point not in meta.get("knowledge_ids", []):
+        if point and point not in knowledge_ids_for(code, q["ext_id"], meta):
             continue
         opts = db.execute("SELECT label,text FROM options WHERE question_id=? ORDER BY order_no,id", (q["id"],)).fetchall()
         questions.append({"id": q["id"], "stem": q["stem"], "qtype": q["qtype"], "type_title": TYPES[q["qtype"]],
@@ -134,7 +148,7 @@ def submit():
                     "correct_option": correct_option, "reference_answer": reference, "explanation": q["explanation"],
                     "review_notes": meta.get("review_notes", ""), "answer_images": asset_urls(meta.get("answer_images", [])),
                     "knowledge_point": {"code": q["kp_code"], "title": q["kp_title"]} if q["kp_code"] else None,
-                    "knowledge_links": links_for(q["chapter_code"], meta), "source_page": q["source_page"]})
+                    "knowledge_links": links_for(q["chapter_code"], meta, q["ext_id"]), "source_page": q["source_page"]})
 
 
 @quiz_bp.post("/api/self-review")

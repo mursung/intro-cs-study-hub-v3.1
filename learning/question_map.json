@@ -1,0 +1,2606 @@
+{
+  "version": 1,
+  "source": "data/full-bank/questions.json",
+  "description": "按稳定question_id维护的学习知识点对应关系；不修改题目、答案或数据库主键。",
+  "question_points": {
+    "q-ch01-001": [
+      "ch01-k02"
+    ],
+    "q-ch01-single-002": [
+      "ch01-k02"
+    ],
+    "q-ch01-single-003": [
+      "ch01-k03"
+    ],
+    "q-ch01-002": [
+      "ch01-k03"
+    ],
+    "q-ch01-single-005": [
+      "ch01-k04"
+    ],
+    "q-ch01-single-006": [
+      "ch01-k04"
+    ],
+    "q-ch01-003": [
+      "ch01-k04"
+    ],
+    "q-ch01-single-008": [
+      "ch01-k04"
+    ],
+    "q-ch01-004": [
+      "ch01-k04"
+    ],
+    "q-ch01-005": [
+      "ch01-k05"
+    ],
+    "q-ch01-single-011": [
+      "ch01-k05"
+    ],
+    "q-ch01-single-121": [
+      "ch01-k05"
+    ],
+    "q-ch01-006": [
+      "ch01-k01"
+    ],
+    "q-ch01-single-014": [
+      "ch01-k01"
+    ],
+    "q-ch01-single-015": [
+      "ch01-k01"
+    ],
+    "q-ch01-007": [
+      "ch01-k07"
+    ],
+    "q-ch01-008": [
+      "ch01-k07"
+    ],
+    "q-ch01-009": [
+      "ch01-k06"
+    ],
+    "q-ch01-single-019": [
+      "ch01-k06"
+    ],
+    "q-ch01-single-020": [
+      "ch01-k04",
+      "ch01-k05",
+      "ch01-k06"
+    ],
+    "q-ch01-010": [
+      "ch01-k06"
+    ],
+    "q-ch01-short_answer-001": [
+      "ch01-k01"
+    ],
+    "q-ch01-short_answer-002": [
+      "ch01-k03"
+    ],
+    "q-ch01-short_answer-003": [
+      "ch01-k03"
+    ],
+    "q-ch01-short_answer-004": [
+      "ch01-k01"
+    ],
+    "q-ch01-short_answer-005": [
+      "ch01-k03"
+    ],
+    "q-ch01-short_answer-006": [
+      "ch01-k03"
+    ],
+    "q-ch01-short_answer-007": [
+      "ch01-k03"
+    ],
+    "q-ch01-short_answer-008": [
+      "ch01-k04"
+    ],
+    "q-ch01-short_answer-009": [
+      "ch01-k04"
+    ],
+    "q-ch01-short_answer-010": [
+      "ch01-k04"
+    ],
+    "q-ch01-short_answer-011": [
+      "ch01-k04"
+    ],
+    "q-ch01-short_answer-012": [
+      "ch01-k04"
+    ],
+    "q-ch01-short_answer-013": [
+      "ch01-k05"
+    ],
+    "q-ch01-short_answer-014": [
+      "ch01-k05"
+    ],
+    "q-ch01-short_answer-015": [
+      "ch01-k05"
+    ],
+    "q-ch01-short_answer-016": [
+      "ch01-k05"
+    ],
+    "q-ch01-short_answer-017": [
+      "ch01-k07"
+    ],
+    "q-ch01-short_answer-018": [
+      "ch01-k07"
+    ],
+    "q-ch01-short_answer-019": [
+      "ch01-k07"
+    ],
+    "q-ch01-short_answer-020": [
+      "ch01-k06"
+    ],
+    "q-ch01-essay-001": [
+      "ch01-k04",
+      "ch01-k05"
+    ],
+    "q-ch01-essay-002": [
+      "ch01-k07"
+    ],
+    "q-ch01-essay-003": [
+      "ch01-k02",
+      "ch01-k07"
+    ],
+    "q-ch01-essay-004": [
+      "ch01-k02",
+      "ch01-k03"
+    ],
+    "q-ch01-essay-005": [
+      "ch01-k01"
+    ],
+    "q-ch01-essay-006": [
+      "ch01-k04"
+    ],
+    "q-ch01-essay-007": [
+      "ch01-k06"
+    ],
+    "q-ch01-essay-008": [
+      "ch01-k06"
+    ],
+    "q-ch01-essay-009": [
+      "ch01-k04"
+    ],
+    "q-ch01-essay-010": [
+      "ch01-k05"
+    ],
+    "q-ch01-essay-011": [
+      "ch01-k06"
+    ],
+    "q-ch01-essay-012": [
+      "ch01-k02"
+    ],
+    "q-ch01-essay-013": [
+      "ch01-k06"
+    ],
+    "q-ch01-essay-014": [
+      "ch01-k01"
+    ],
+    "q-ch01-essay-015": [
+      "ch01-k04"
+    ],
+    "q-ch01-matching-001": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-002": [
+      "ch01-k02"
+    ],
+    "q-ch01-matching-003": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-004": [
+      "ch01-k03"
+    ],
+    "q-ch01-matching-005": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-006": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-007": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-008": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-009": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-010": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-011": [
+      "ch01-k02"
+    ],
+    "q-ch01-matching-012": [
+      "ch01-k04"
+    ],
+    "q-ch01-matching-013": [
+      "ch01-k05"
+    ],
+    "q-ch01-matching-014": [
+      "ch01-k05"
+    ],
+    "q-ch01-matching-015": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-016": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-017": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-018": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-019": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-020": [
+      "ch01-k06"
+    ],
+    "q-ch01-matching-021": [
+      "ch01-k01"
+    ],
+    "q-ch01-matching-022": [
+      "ch01-k02"
+    ],
+    "q-ch02-001": [
+      "ch02-k01"
+    ],
+    "q-ch02-002": [
+      "ch02-k02",
+      "ch02-k03"
+    ],
+    "q-ch02-003": [
+      "ch02-k02",
+      "ch02-k04"
+    ],
+    "q-ch02-single-004": [
+      "ch02-k02",
+      "ch02-k04"
+    ],
+    "q-ch02-004": [
+      "ch02-k02"
+    ],
+    "q-ch02-005": [
+      "ch02-k02",
+      "ch02-k04"
+    ],
+    "q-ch02-single-007": [
+      "ch02-k02",
+      "ch02-k03"
+    ],
+    "q-ch02-006": [
+      "ch02-k06"
+    ],
+    "q-ch02-single-009": [
+      "ch02-k01"
+    ],
+    "q-ch02-007": [
+      "ch02-k01",
+      "ch02-k03"
+    ],
+    "q-ch02-008": [
+      "ch02-k02",
+      "ch02-k04",
+      "ch02-k05"
+    ],
+    "q-ch02-single-012": [
+      "ch02-k02",
+      "ch02-k03"
+    ],
+    "q-ch02-single-013": [
+      "ch02-k02"
+    ],
+    "q-ch02-009": [
+      "ch02-k01",
+      "ch02-k02"
+    ],
+    "q-ch02-single-015": [
+      "ch02-k04"
+    ],
+    "q-ch02-single-016": [
+      "ch02-k04"
+    ],
+    "q-ch02-010": [
+      "ch02-k04"
+    ],
+    "q-ch02-single-018": [
+      "ch02-k04"
+    ],
+    "q-ch02-single-019": [
+      "ch02-k02"
+    ],
+    "q-ch02-single-020": [
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-001": [
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-002": [
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-003": [
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-004": [
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-005": [
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-006": [
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-007": [
+      "ch02-k02",
+      "ch02-k03",
+      "ch02-k04",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-008": [
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-009": [
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-010": [
+      "ch02-k03"
+    ],
+    "q-ch02-short_answer-011": [
+      "ch02-k02",
+      "ch02-k04",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-012": [
+      "ch02-k02",
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-013": [
+      "ch02-k02",
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-short_answer-014": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-015": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-016": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-017": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-018": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-019": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-short_answer-020": [
+      "ch02-k02",
+      "ch02-k05"
+    ],
+    "q-ch02-essay-001": [
+      "ch02-k02"
+    ],
+    "q-ch02-essay-002": [
+      "ch02-k06"
+    ],
+    "q-ch02-essay-003": [
+      "ch02-k05"
+    ],
+    "q-ch02-essay-004": [
+      "ch02-k05"
+    ],
+    "q-ch02-essay-005": [
+      "ch02-k05"
+    ],
+    "q-ch02-essay-006": [
+      "ch02-k05"
+    ],
+    "q-ch02-essay-007": [
+      "ch02-k03"
+    ],
+    "q-ch02-essay-008": [
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-essay-009": [
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-essay-010": [
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-essay-011": [
+      "ch02-k03",
+      "ch02-k04"
+    ],
+    "q-ch02-matching-001": [
+      "ch02-k02"
+    ],
+    "q-ch02-matching-002": [
+      "ch02-k02"
+    ],
+    "q-ch02-matching-003": [
+      "ch02-k02"
+    ],
+    "q-ch02-matching-004": [
+      "ch02-k01"
+    ],
+    "q-ch02-matching-005": [
+      "ch02-k04"
+    ],
+    "q-ch02-matching-006": [
+      "ch02-k01",
+      "ch02-k03"
+    ],
+    "q-ch02-matching-007": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-008": [
+      "ch02-k06"
+    ],
+    "q-ch02-matching-009": [
+      "ch02-k01"
+    ],
+    "q-ch02-matching-010": [
+      "ch02-k01"
+    ],
+    "q-ch02-matching-011": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-012": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-013": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-014": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-015": [
+      "ch02-k01"
+    ],
+    "q-ch02-matching-016": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-017": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-018": [
+      "ch02-k06"
+    ],
+    "q-ch02-matching-019": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-020": [
+      "ch02-k03"
+    ],
+    "q-ch02-matching-021": [
+      "ch02-k03"
+    ],
+    "q-ch03-001": [
+      "ch03-k04"
+    ],
+    "q-ch03-single-002": [
+      "ch03-k01"
+    ],
+    "q-ch03-002": [
+      "ch03-k05"
+    ],
+    "q-ch03-003": [
+      "ch03-k02"
+    ],
+    "q-ch03-004": [
+      "ch03-k05"
+    ],
+    "q-ch03-single-006": [
+      "ch03-k02"
+    ],
+    "q-ch03-005": [
+      "ch03-k03"
+    ],
+    "q-ch03-single-008": [
+      "ch03-k06"
+    ],
+    "q-ch03-006": [
+      "ch03-k02"
+    ],
+    "q-ch03-single-010": [
+      "ch03-k03"
+    ],
+    "q-ch03-007": [
+      "ch03-k03"
+    ],
+    "q-ch03-008": [
+      "ch03-k02"
+    ],
+    "q-ch03-single-013": [
+      "ch03-k03"
+    ],
+    "q-ch03-single-014": [
+      "ch03-k01"
+    ],
+    "q-ch03-009": [
+      "ch03-k01"
+    ],
+    "q-ch03-single-016": [
+      "ch03-k02"
+    ],
+    "q-ch03-010": [
+      "ch03-k02"
+    ],
+    "q-ch03-single-018": [
+      "ch03-k04",
+      "ch03-k06"
+    ],
+    "q-ch03-single-019": [
+      "ch03-k02"
+    ],
+    "q-ch03-single-020": [
+      "ch03-k02",
+      "ch03-k06"
+    ],
+    "q-ch03-short_answer-001": [
+      "ch03-k02"
+    ],
+    "q-ch03-short_answer-002": [
+      "ch03-k02"
+    ],
+    "q-ch03-short_answer-003": [
+      "ch03-k02",
+      "ch03-k05"
+    ],
+    "q-ch03-short_answer-004": [
+      "ch03-k01",
+      "ch03-k02",
+      "ch03-k04"
+    ],
+    "q-ch03-short_answer-005": [
+      "ch03-k01",
+      "ch03-k02",
+      "ch03-k04"
+    ],
+    "q-ch03-short_answer-006": [
+      "ch03-k01",
+      "ch03-k02",
+      "ch03-k04"
+    ],
+    "q-ch03-short_answer-007": [
+      "ch03-k02",
+      "ch03-k05"
+    ],
+    "q-ch03-short_answer-008": [
+      "ch03-k03"
+    ],
+    "q-ch03-short_answer-009": [
+      "ch03-k03"
+    ],
+    "q-ch03-short_answer-010": [
+      "ch03-k01"
+    ],
+    "q-ch03-short_answer-011": [
+      "ch03-k02"
+    ],
+    "q-ch03-short_answer-012": [
+      "ch03-k02"
+    ],
+    "q-ch03-short_answer-013": [
+      "ch03-k02"
+    ],
+    "q-ch03-short_answer-014": [
+      "ch03-k02",
+      "ch03-k06"
+    ],
+    "q-ch03-short_answer-015": [
+      "ch03-k05"
+    ],
+    "q-ch03-essay-001": [
+      "ch03-k05"
+    ],
+    "q-ch03-essay-002": [
+      "ch03-k03"
+    ],
+    "q-ch03-essay-003": [
+      "ch03-k03"
+    ],
+    "q-ch03-essay-004": [
+      "ch03-k06"
+    ],
+    "q-ch03-essay-005": [
+      "ch03-k02"
+    ],
+    "q-ch03-essay-006": [
+      "ch03-k05"
+    ],
+    "q-ch03-essay-007": [
+      "ch03-k03"
+    ],
+    "q-ch03-essay-008": [
+      "ch03-k02"
+    ],
+    "q-ch03-essay-009": [
+      "ch03-k02",
+      "ch03-k04"
+    ],
+    "q-ch03-essay-010": [
+      "ch03-k01",
+      "ch03-k02",
+      "ch03-k03"
+    ],
+    "q-ch03-matching-001": [
+      "ch03-k05"
+    ],
+    "q-ch03-matching-002": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-003": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-004": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-005": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-006": [
+      "ch03-k04"
+    ],
+    "q-ch03-matching-007": [
+      "ch03-k04"
+    ],
+    "q-ch03-matching-008": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-009": [
+      "ch03-k05"
+    ],
+    "q-ch03-matching-010": [
+      "ch03-k03"
+    ],
+    "q-ch03-matching-011": [
+      "ch03-k05"
+    ],
+    "q-ch03-matching-012": [
+      "ch03-k03"
+    ],
+    "q-ch03-matching-013": [
+      "ch03-k05"
+    ],
+    "q-ch03-matching-014": [
+      "ch03-k04"
+    ],
+    "q-ch03-matching-015": [
+      "ch03-k01"
+    ],
+    "q-ch03-matching-016": [
+      "ch03-k02"
+    ],
+    "q-ch03-matching-017": [
+      "ch03-k06"
+    ],
+    "q-ch03-matching-018": [
+      "ch03-k06"
+    ],
+    "q-ch04-single-001": [
+      "ch04-k01"
+    ],
+    "q-ch04-single-002": [
+      "ch04-k01"
+    ],
+    "q-ch04-single-003": [
+      "ch04-k04"
+    ],
+    "q-ch04-single-004": [
+      "ch04-k01"
+    ],
+    "q-ch04-single-005": [
+      "ch04-k05"
+    ],
+    "q-ch04-single-006": [
+      "ch04-k04"
+    ],
+    "q-ch04-single-007": [
+      "ch04-k05"
+    ],
+    "q-ch04-single-008": [
+      "ch04-k06"
+    ],
+    "q-ch04-single-009": [
+      "ch04-k02"
+    ],
+    "q-ch04-single-010": [
+      "ch04-k04"
+    ],
+    "q-ch04-single-011": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-012": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-013": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-014": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-015": [
+      "ch04-k05"
+    ],
+    "q-ch04-single-016": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-017": [
+      "ch04-k02"
+    ],
+    "q-ch04-single-018": [
+      "ch04-k03"
+    ],
+    "q-ch04-single-019": [
+      "ch04-k01"
+    ],
+    "q-ch04-single-020": [
+      "ch04-k05"
+    ],
+    "q-ch04-single-021": [
+      "ch04-k05"
+    ],
+    "q-ch04-single-022": [
+      "ch04-k03"
+    ],
+    "q-ch04-short_answer-001": [
+      "ch04-k01"
+    ],
+    "q-ch04-short_answer-002": [
+      "ch04-k03"
+    ],
+    "q-ch04-short_answer-003": [
+      "ch04-k02",
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-004": [
+      "ch04-k02",
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-005": [
+      "ch04-k02",
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-006": [
+      "ch04-k02"
+    ],
+    "q-ch04-short_answer-007": [
+      "ch04-k02"
+    ],
+    "q-ch04-short_answer-008": [
+      "ch04-k04"
+    ],
+    "q-ch04-short_answer-009": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-010": [
+      "ch04-k02"
+    ],
+    "q-ch04-short_answer-011": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-012": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-013": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-014": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-015": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-016": [
+      "ch04-k01"
+    ],
+    "q-ch04-short_answer-017": [
+      "ch04-k03"
+    ],
+    "q-ch04-short_answer-018": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-019": [
+      "ch04-k05"
+    ],
+    "q-ch04-short_answer-020": [
+      "ch04-k06"
+    ],
+    "q-ch04-short_answer-021": [
+      "ch04-k02",
+      "ch04-k05"
+    ],
+    "q-ch04-essay-001": [
+      "ch04-k04"
+    ],
+    "q-ch04-essay-002": [
+      "ch04-k04"
+    ],
+    "q-ch04-essay-003": [
+      "ch04-k04",
+      "ch04-k05"
+    ],
+    "q-ch04-essay-004": [
+      "ch04-k05"
+    ],
+    "q-ch04-essay-005": [
+      "ch04-k03"
+    ],
+    "q-ch04-essay-006": [
+      "ch04-k06"
+    ],
+    "q-ch04-essay-007": [
+      "ch04-k05"
+    ],
+    "q-ch04-essay-008": [
+      "ch04-k05"
+    ],
+    "q-ch04-essay-009": [
+      "ch04-k05"
+    ],
+    "q-ch04-essay-010": [
+      "ch04-k05"
+    ],
+    "q-ch04-essay-011": [
+      "ch04-k02",
+      "ch04-k05"
+    ],
+    "q-ch04-essay-012": [
+      "ch04-k03"
+    ],
+    "q-ch04-matching-001": [
+      "ch04-k04"
+    ],
+    "q-ch04-matching-002": [
+      "ch04-k04"
+    ],
+    "q-ch04-matching-003": [
+      "ch04-k04"
+    ],
+    "q-ch04-matching-004": [
+      "ch04-k02"
+    ],
+    "q-ch04-matching-005": [
+      "ch04-k01"
+    ],
+    "q-ch04-matching-006": [
+      "ch04-k04"
+    ],
+    "q-ch04-matching-007": [
+      "ch04-k02"
+    ],
+    "q-ch04-matching-008": [
+      "ch04-k05"
+    ],
+    "q-ch04-matching-009": [
+      "ch04-k06"
+    ],
+    "q-ch04-matching-010": [
+      "ch04-k03"
+    ],
+    "q-ch04-matching-011": [
+      "ch04-k05"
+    ],
+    "q-ch04-matching-012": [
+      "ch04-k05"
+    ],
+    "q-ch04-matching-013": [
+      "ch04-k04"
+    ],
+    "q-ch04-matching-014": [
+      "ch04-k02"
+    ],
+    "q-ch04-matching-015": [
+      "ch04-k02"
+    ],
+    "q-ch04-matching-016": [
+      "ch04-k05"
+    ],
+    "q-ch04-matching-017": [
+      "ch04-k01"
+    ],
+    "q-ch04-matching-018": [
+      "ch04-k03"
+    ],
+    "q-ch04-matching-019": [
+      "ch04-k03"
+    ],
+    "q-ch05-single-001": [
+      "ch05-k05"
+    ],
+    "q-ch05-single-002": [
+      "ch05-k05"
+    ],
+    "q-ch05-single-003": [
+      "ch05-k05"
+    ],
+    "q-ch05-single-004": [
+      "ch05-k01"
+    ],
+    "q-ch05-single-005": [
+      "ch05-k02"
+    ],
+    "q-ch05-single-006": [
+      "ch05-k02"
+    ],
+    "q-ch05-single-007": [
+      "ch05-k02"
+    ],
+    "q-ch05-single-008": [
+      "ch05-k03"
+    ],
+    "q-ch05-single-009": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-single-010": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-single-011": [
+      "ch05-k01"
+    ],
+    "q-ch05-single-012": [
+      "ch05-k01"
+    ],
+    "q-ch05-single-013": [
+      "ch05-k03"
+    ],
+    "q-ch05-single-014": [
+      "ch05-k03"
+    ],
+    "q-ch05-single-015": [
+      "ch05-k04"
+    ],
+    "q-ch05-single-016": [
+      "ch05-k04"
+    ],
+    "q-ch05-single-017": [
+      "ch05-k03"
+    ],
+    "q-ch05-single-018": [
+      "ch05-k04"
+    ],
+    "q-ch05-single-019": [
+      "ch05-k01"
+    ],
+    "q-ch05-single-020": [
+      "ch05-k05"
+    ],
+    "q-ch05-short_answer-001": [
+      "ch05-k05"
+    ],
+    "q-ch05-short_answer-002": [
+      "ch05-k05"
+    ],
+    "q-ch05-short_answer-003": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-004": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-005": [
+      "ch05-k01",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-006": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-007": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-008": [
+      "ch05-k02"
+    ],
+    "q-ch05-short_answer-009": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-010": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-011": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-012": [
+      "ch05-k02",
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-013": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-014": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-015": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-016": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-017": [
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-018": [
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-019": [
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-020": [
+      "ch05-k01"
+    ],
+    "q-ch05-short_answer-021": [
+      "ch05-k03"
+    ],
+    "q-ch05-short_answer-022": [
+      "ch05-k04"
+    ],
+    "q-ch05-essay-001": [
+      "ch05-k01"
+    ],
+    "q-ch05-essay-002": [
+      "ch05-k01",
+      "ch05-k04"
+    ],
+    "q-ch05-essay-003": [
+      "ch05-k04"
+    ],
+    "q-ch05-essay-004": [
+      "ch05-k05"
+    ],
+    "q-ch05-essay-005": [
+      "ch05-k01",
+      "ch05-k03"
+    ],
+    "q-ch05-essay-006": [
+      "ch05-k01",
+      "ch05-k03"
+    ],
+    "q-ch05-essay-007": [
+      "ch05-k01"
+    ],
+    "q-ch05-essay-008": [
+      "ch05-k04"
+    ],
+    "q-ch05-essay-009": [
+      "ch05-k01"
+    ],
+    "q-ch05-essay-010": [
+      "ch05-k04"
+    ],
+    "q-ch05-matching-001": [
+      "ch05-k05"
+    ],
+    "q-ch05-matching-002": [
+      "ch05-k05"
+    ],
+    "q-ch05-matching-003": [
+      "ch05-k01"
+    ],
+    "q-ch05-matching-004": [
+      "ch05-k01"
+    ],
+    "q-ch05-matching-005": [
+      "ch05-k05"
+    ],
+    "q-ch05-matching-006": [
+      "ch05-k04"
+    ],
+    "q-ch05-matching-007": [
+      "ch05-k01"
+    ],
+    "q-ch05-matching-008": [
+      "ch05-k03"
+    ],
+    "q-ch05-matching-009": [
+      "ch05-k01"
+    ],
+    "q-ch05-matching-010": [
+      "ch05-k04"
+    ],
+    "q-ch05-matching-011": [
+      "ch05-k02"
+    ],
+    "q-ch05-matching-012": [
+      "ch05-k05"
+    ],
+    "q-ch06-single-001": [
+      "ch06-k03"
+    ],
+    "q-ch06-single-002": [
+      "ch06-k03"
+    ],
+    "q-ch06-single-003": [
+      "ch06-k03"
+    ],
+    "q-ch06-single-004": [
+      "ch06-k03"
+    ],
+    "q-ch06-single-005": [
+      "ch06-k03",
+      "ch06-k04"
+    ],
+    "q-ch06-single-006": [
+      "ch06-k03",
+      "ch06-k04"
+    ],
+    "q-ch06-single-007": [
+      "ch06-k03",
+      "ch06-k04"
+    ],
+    "q-ch06-single-008": [
+      "ch06-k02"
+    ],
+    "q-ch06-single-009": [
+      "ch06-k06"
+    ],
+    "q-ch06-single-010": [
+      "ch06-k04"
+    ],
+    "q-ch06-single-011": [
+      "ch06-k04"
+    ],
+    "q-ch06-single-012": [
+      "ch06-k02"
+    ],
+    "q-ch06-single-013": [
+      "ch06-k01",
+      "ch06-k04"
+    ],
+    "q-ch06-single-014": [
+      "ch06-k04"
+    ],
+    "q-ch06-single-015": [
+      "ch06-k05"
+    ],
+    "q-ch06-single-016": [
+      "ch06-k04"
+    ],
+    "q-ch06-single-017": [
+      "ch06-k02"
+    ],
+    "q-ch06-single-018": [
+      "ch06-k06"
+    ],
+    "q-ch06-single-019": [
+      "ch06-k01"
+    ],
+    "q-ch06-single-020": [
+      "ch06-k07"
+    ],
+    "q-ch06-single-021": [
+      "ch06-k07"
+    ],
+    "q-ch06-short_answer-001": [
+      "ch06-k01"
+    ],
+    "q-ch06-short_answer-002": [
+      "ch06-k03"
+    ],
+    "q-ch06-short_answer-003": [
+      "ch06-k03"
+    ],
+    "q-ch06-short_answer-004": [
+      "ch06-k04"
+    ],
+    "q-ch06-short_answer-005": [
+      "ch06-k04"
+    ],
+    "q-ch06-short_answer-006": [
+      "ch06-k04"
+    ],
+    "q-ch06-short_answer-007": [
+      "ch06-k04"
+    ],
+    "q-ch06-short_answer-008": [
+      "ch06-k03"
+    ],
+    "q-ch06-short_answer-009": [
+      "ch06-k05"
+    ],
+    "q-ch06-short_answer-010": [
+      "ch06-k05"
+    ],
+    "q-ch06-short_answer-011": [
+      "ch06-k01"
+    ],
+    "q-ch06-short_answer-012": [
+      "ch06-k02"
+    ],
+    "q-ch06-short_answer-013": [
+      "ch06-k01"
+    ],
+    "q-ch06-short_answer-014": [
+      "ch06-k05"
+    ],
+    "q-ch06-short_answer-015": [
+      "ch06-k06"
+    ],
+    "q-ch06-short_answer-016": [
+      "ch06-k06"
+    ],
+    "q-ch06-short_answer-017": [
+      "ch06-k06"
+    ],
+    "q-ch06-short_answer-018": [
+      "ch06-k07"
+    ],
+    "q-ch06-short_answer-019": [
+      "ch06-k07"
+    ],
+    "q-ch06-short_answer-020": [
+      "ch06-k07"
+    ],
+    "q-ch06-essay-001": [
+      "ch06-k03"
+    ],
+    "q-ch06-essay-002": [
+      "ch06-k03"
+    ],
+    "q-ch06-essay-003": [
+      "ch06-k03"
+    ],
+    "q-ch06-essay-004": [
+      "ch06-k02"
+    ],
+    "q-ch06-essay-005": [
+      "ch06-k03"
+    ],
+    "q-ch06-essay-006": [
+      "ch06-k05"
+    ],
+    "q-ch06-essay-007": [
+      "ch06-k05"
+    ],
+    "q-ch06-essay-008": [
+      "ch06-k05"
+    ],
+    "q-ch06-essay-009": [
+      "ch06-k01"
+    ],
+    "q-ch06-essay-010": [
+      "ch06-k01"
+    ],
+    "q-ch06-essay-011": [
+      "ch06-k06"
+    ],
+    "q-ch06-essay-012": [
+      "ch06-k02"
+    ],
+    "q-ch06-essay-013": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-001": [
+      "ch06-k03"
+    ],
+    "q-ch06-matching-002": [
+      "ch06-k03"
+    ],
+    "q-ch06-matching-003": [
+      "ch06-k03"
+    ],
+    "q-ch06-matching-004": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-005": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-006": [
+      "ch06-k02"
+    ],
+    "q-ch06-matching-007": [
+      "ch06-k02"
+    ],
+    "q-ch06-matching-008": [
+      "ch06-k03"
+    ],
+    "q-ch06-matching-009": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-010": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-011": [
+      "ch06-k04"
+    ],
+    "q-ch06-matching-012": [
+      "ch06-k04"
+    ],
+    "q-ch06-matching-013": [
+      "ch06-k05"
+    ],
+    "q-ch06-matching-014": [
+      "ch06-k04"
+    ],
+    "q-ch06-matching-015": [
+      "ch06-k01"
+    ],
+    "q-ch06-matching-016": [
+      "ch06-k02"
+    ],
+    "q-ch07-single-001": [
+      "ch07-k02"
+    ],
+    "q-ch07-single-002": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-003": [
+      "ch07-k06"
+    ],
+    "q-ch07-single-004": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-005": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-006": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-007": [
+      "ch07-k06"
+    ],
+    "q-ch07-single-008": [
+      "ch07-k03"
+    ],
+    "q-ch07-single-009": [
+      "ch07-k05"
+    ],
+    "q-ch07-single-010": [
+      "ch07-k03"
+    ],
+    "q-ch07-single-011": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-012": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-013": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-014": [
+      "ch07-k03"
+    ],
+    "q-ch07-single-015": [
+      "ch07-k03"
+    ],
+    "q-ch07-single-016": [
+      "ch07-k02"
+    ],
+    "q-ch07-single-017": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-018": [
+      "ch07-k05"
+    ],
+    "q-ch07-single-019": [
+      "ch07-k05"
+    ],
+    "q-ch07-single-020": [
+      "ch07-k04"
+    ],
+    "q-ch07-single-021": [
+      "ch07-k07"
+    ],
+    "q-ch07-short_answer-001": [
+      "ch07-k01"
+    ],
+    "q-ch07-short_answer-002": [
+      "ch07-k01"
+    ],
+    "q-ch07-short_answer-003": [
+      "ch07-k02"
+    ],
+    "q-ch07-short_answer-004": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-005": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-006": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-007": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-008": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-009": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-010": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-011": [
+      "ch07-k04"
+    ],
+    "q-ch07-short_answer-012": [
+      "ch07-k05"
+    ],
+    "q-ch07-short_answer-013": [
+      "ch07-k05"
+    ],
+    "q-ch07-short_answer-014": [
+      "ch07-k03"
+    ],
+    "q-ch07-short_answer-015": [
+      "ch07-k03"
+    ],
+    "q-ch07-short_answer-016": [
+      "ch07-k03"
+    ],
+    "q-ch07-short_answer-017": [
+      "ch07-k06"
+    ],
+    "q-ch07-short_answer-018": [
+      "ch07-k05"
+    ],
+    "q-ch07-short_answer-019": [
+      "ch07-k02"
+    ],
+    "q-ch07-short_answer-020": [
+      "ch07-k07"
+    ],
+    "q-ch07-essay-001": [
+      "ch07-k02"
+    ],
+    "q-ch07-essay-002": [
+      "ch07-k02"
+    ],
+    "q-ch07-essay-003": [
+      "ch07-k02",
+      "ch07-k03"
+    ],
+    "q-ch07-essay-004": [
+      "ch07-k05"
+    ],
+    "q-ch07-essay-005": [
+      "ch07-k05"
+    ],
+    "q-ch07-essay-006": [
+      "ch07-k03"
+    ],
+    "q-ch07-essay-007": [
+      "ch07-k06"
+    ],
+    "q-ch07-essay-008": [
+      "ch07-k05"
+    ],
+    "q-ch07-essay-009": [
+      "ch07-k04"
+    ],
+    "q-ch07-essay-010": [
+      "ch07-k06"
+    ],
+    "q-ch07-essay-011": [
+      "ch07-k03"
+    ],
+    "q-ch07-essay-012": [
+      "ch07-k06"
+    ],
+    "q-ch07-matching-001": [
+      "ch07-k03"
+    ],
+    "q-ch07-matching-002": [
+      "ch07-k02"
+    ],
+    "q-ch07-matching-003": [
+      "ch07-k02"
+    ],
+    "q-ch07-matching-004": [
+      "ch07-k02"
+    ],
+    "q-ch07-matching-005": [
+      "ch07-k06"
+    ],
+    "q-ch07-matching-006": [
+      "ch07-k04"
+    ],
+    "q-ch07-matching-007": [
+      "ch07-k05"
+    ],
+    "q-ch07-matching-008": [
+      "ch07-k04"
+    ],
+    "q-ch07-matching-009": [
+      "ch07-k04"
+    ],
+    "q-ch07-matching-010": [
+      "ch07-k04"
+    ],
+    "q-ch07-matching-011": [
+      "ch07-k05"
+    ],
+    "q-ch07-matching-012": [
+      "ch07-k05"
+    ],
+    "q-ch07-matching-013": [
+      "ch07-k03"
+    ],
+    "q-ch07-matching-014": [
+      "ch07-k03"
+    ],
+    "q-ch07-matching-015": [
+      "ch07-k03"
+    ],
+    "q-ch07-matching-016": [
+      "ch07-k02"
+    ],
+    "q-ch07-matching-017": [
+      "ch07-k01"
+    ],
+    "q-ch07-matching-018": [
+      "ch07-k01"
+    ],
+    "q-ch07-matching-019": [
+      "ch07-k01"
+    ],
+    "q-ch07-matching-020": [
+      "ch07-k06"
+    ],
+    "q-ch07-matching-021": [
+      "ch07-k04"
+    ],
+    "q-ch08-single-001": [
+      "ch08-k01"
+    ],
+    "q-ch08-single-002": [
+      "ch08-k01"
+    ],
+    "q-ch08-single-003": [
+      "ch08-k04"
+    ],
+    "q-ch08-single-004": [
+      "ch08-k01"
+    ],
+    "q-ch08-single-005": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-006": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-007": [
+      "ch08-k04"
+    ],
+    "q-ch08-single-008": [
+      "ch08-k04"
+    ],
+    "q-ch08-single-009": [
+      "ch08-k05"
+    ],
+    "q-ch08-single-010": [
+      "ch08-k01"
+    ],
+    "q-ch08-single-011": [
+      "ch08-k01"
+    ],
+    "q-ch08-single-012": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-013": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-014": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-015": [
+      "ch08-k02"
+    ],
+    "q-ch08-single-016": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-single-017": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-single-018": [
+      "ch08-k02",
+      "ch08-k04"
+    ],
+    "q-ch08-single-019": [
+      "ch08-k02",
+      "ch08-k04"
+    ],
+    "q-ch08-single-020": [
+      "ch08-k05"
+    ],
+    "q-ch08-single-021": [
+      "ch08-k05"
+    ],
+    "q-ch08-short_answer-001": [
+      "ch08-k02"
+    ],
+    "q-ch08-short_answer-002": [
+      "ch08-k01"
+    ],
+    "q-ch08-short_answer-003": [
+      "ch08-k04"
+    ],
+    "q-ch08-short_answer-004": [
+      "ch08-k04"
+    ],
+    "q-ch08-short_answer-005": [
+      "ch08-k01"
+    ],
+    "q-ch08-short_answer-006": [
+      "ch08-k01"
+    ],
+    "q-ch08-short_answer-007": [
+      "ch08-k01"
+    ],
+    "q-ch08-short_answer-008": [
+      "ch08-k05"
+    ],
+    "q-ch08-short_answer-009": [
+      "ch08-k02"
+    ],
+    "q-ch08-short_answer-010": [
+      "ch08-k01",
+      "ch08-k02"
+    ],
+    "q-ch08-short_answer-011": [
+      "ch08-k01",
+      "ch08-k02"
+    ],
+    "q-ch08-short_answer-012": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-short_answer-013": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-short_answer-014": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-short_answer-015": [
+      "ch08-k02",
+      "ch08-k04"
+    ],
+    "q-ch08-short_answer-016": [
+      "ch08-k02"
+    ],
+    "q-ch08-short_answer-017": [
+      "ch08-k03"
+    ],
+    "q-ch08-short_answer-018": [
+      "ch08-k03"
+    ],
+    "q-ch08-short_answer-019": [
+      "ch08-k01",
+      "ch08-k03"
+    ],
+    "q-ch08-short_answer-020": [
+      "ch08-k01",
+      "ch08-k03"
+    ],
+    "q-ch08-short_answer-021": [
+      "ch08-k05"
+    ],
+    "q-ch08-essay-001": [
+      "ch08-k05"
+    ],
+    "q-ch08-essay-002": [
+      "ch08-k05"
+    ],
+    "q-ch08-essay-003": [
+      "ch08-k05"
+    ],
+    "q-ch08-essay-004": [
+      "ch08-k02",
+      "ch08-k05"
+    ],
+    "q-ch08-essay-005": [
+      "ch08-k01"
+    ],
+    "q-ch08-essay-006": [
+      "ch08-k03"
+    ],
+    "q-ch08-essay-007": [
+      "ch08-k03"
+    ],
+    "q-ch08-essay-008": [
+      "ch08-k03"
+    ],
+    "q-ch08-essay-009": [
+      "ch08-k05"
+    ],
+    "q-ch08-essay-010": [
+      "ch08-k02",
+      "ch08-k04"
+    ],
+    "q-ch08-essay-011": [
+      "ch08-k05"
+    ],
+    "q-ch08-matching-001": [
+      "ch08-k05"
+    ],
+    "q-ch08-matching-002": [
+      "ch08-k04"
+    ],
+    "q-ch08-matching-003": [
+      "ch08-k03"
+    ],
+    "q-ch08-matching-004": [
+      "ch08-k01"
+    ],
+    "q-ch08-matching-005": [
+      "ch08-k01"
+    ],
+    "q-ch08-matching-006": [
+      "ch08-k01"
+    ],
+    "q-ch08-matching-007": [
+      "ch08-k04"
+    ],
+    "q-ch08-matching-008": [
+      "ch08-k02"
+    ],
+    "q-ch08-matching-009": [
+      "ch08-k03"
+    ],
+    "q-ch08-matching-010": [
+      "ch08-k03"
+    ],
+    "q-ch08-matching-011": [
+      "ch08-k03"
+    ],
+    "q-ch08-matching-012": [
+      "ch08-k03"
+    ],
+    "q-ch08-matching-013": [
+      "ch08-k05"
+    ],
+    "q-ch08-matching-014": [
+      "ch08-k01"
+    ],
+    "q-ch08-matching-015": [
+      "ch08-k02"
+    ],
+    "q-ch08-matching-016": [
+      "ch08-k05"
+    ],
+    "q-ch09-single-001": [
+      "ch09-k04"
+    ],
+    "q-ch09-single-002": [
+      "ch09-k04"
+    ],
+    "q-ch09-single-003": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-004": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-005": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-006": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-007": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-008": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-009": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-010": [
+      "ch09-k02"
+    ],
+    "q-ch09-single-011": [
+      "ch09-k03"
+    ],
+    "q-ch09-single-012": [
+      "ch09-k03"
+    ],
+    "q-ch09-single-013": [
+      "ch09-k05"
+    ],
+    "q-ch09-single-014": [
+      "ch09-k05"
+    ],
+    "q-ch09-single-015": [
+      "ch09-k05"
+    ],
+    "q-ch09-single-016": [
+      "ch09-k05"
+    ],
+    "q-ch09-single-017": [
+      "ch09-k06"
+    ],
+    "q-ch09-single-018": [
+      "ch09-k06"
+    ],
+    "q-ch09-single-019": [
+      "ch09-k06"
+    ],
+    "q-ch09-single-020": [
+      "ch09-k06"
+    ],
+    "q-ch09-short_answer-001": [
+      "ch09-k01"
+    ],
+    "q-ch09-short_answer-002": [
+      "ch09-k04"
+    ],
+    "q-ch09-short_answer-003": [
+      "ch09-k01",
+      "ch09-k03"
+    ],
+    "q-ch09-short_answer-004": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-005": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-006": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-007": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-008": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-009": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-010": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-011": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-012": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-013": [
+      "ch09-k02"
+    ],
+    "q-ch09-short_answer-014": [
+      "ch09-k05"
+    ],
+    "q-ch09-short_answer-015": [
+      "ch09-k03",
+      "ch09-k05"
+    ],
+    "q-ch09-short_answer-016": [
+      "ch09-k05"
+    ],
+    "q-ch09-short_answer-017": [
+      "ch09-k05"
+    ],
+    "q-ch09-short_answer-018": [
+      "ch09-k06"
+    ],
+    "q-ch09-short_answer-019": [
+      "ch09-k06"
+    ],
+    "q-ch09-short_answer-020": [
+      "ch09-k05"
+    ],
+    "q-ch09-essay-001": [
+      "ch09-k01",
+      "ch09-k03"
+    ],
+    "q-ch09-essay-002": [
+      "ch09-k02"
+    ],
+    "q-ch09-essay-003": [
+      "ch09-k02"
+    ],
+    "q-ch09-essay-004": [
+      "ch09-k02"
+    ],
+    "q-ch09-essay-005": [
+      "ch09-k02"
+    ],
+    "q-ch09-essay-006": [
+      "ch09-k02"
+    ],
+    "q-ch09-essay-007": [
+      "ch09-k01"
+    ],
+    "q-ch09-essay-008": [
+      "ch09-k03"
+    ],
+    "q-ch09-essay-009": [
+      "ch09-k03"
+    ],
+    "q-ch09-essay-010": [
+      "ch09-k05"
+    ],
+    "q-ch09-essay-011": [
+      "ch09-k05"
+    ],
+    "q-ch09-essay-012": [
+      "ch09-k04"
+    ],
+    "q-ch09-matching-001": [
+      "ch09-k04"
+    ],
+    "q-ch09-matching-002": [
+      "ch09-k04"
+    ],
+    "q-ch09-matching-003": [
+      "ch09-k04"
+    ],
+    "q-ch09-matching-004": [
+      "ch09-k02"
+    ],
+    "q-ch09-matching-005": [
+      "ch09-k01"
+    ],
+    "q-ch09-matching-006": [
+      "ch09-k02"
+    ],
+    "q-ch09-matching-007": [
+      "ch09-k03"
+    ],
+    "q-ch09-matching-008": [
+      "ch09-k03"
+    ],
+    "q-ch09-matching-009": [
+      "ch09-k03"
+    ],
+    "q-ch09-matching-010": [
+      "ch09-k05"
+    ],
+    "q-ch09-matching-011": [
+      "ch09-k05"
+    ],
+    "q-ch09-matching-012": [
+      "ch09-k06"
+    ],
+    "q-ch09-matching-013": [
+      "ch09-k06"
+    ],
+    "q-ch09-matching-014": [
+      "ch09-k06"
+    ],
+    "q-ch09-matching-015": [
+      "ch09-k06"
+    ],
+    "q-ch09-matching-016": [
+      "ch09-k01"
+    ],
+    "q-ch10-single-001": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-002": [
+      "ch10-k02",
+      "ch10-k03"
+    ],
+    "q-ch10-single-003": [
+      "ch10-k04"
+    ],
+    "q-ch10-single-004": [
+      "ch10-k04"
+    ],
+    "q-ch10-single-005": [
+      "ch10-k04"
+    ],
+    "q-ch10-single-006": [
+      "ch10-k04"
+    ],
+    "q-ch10-single-007": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-008": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-009": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-010": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-011": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-012": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-013": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-014": [
+      "ch10-k03"
+    ],
+    "q-ch10-single-015": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-016": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-017": [
+      "ch10-k05"
+    ],
+    "q-ch10-single-018": [
+      "ch10-k02"
+    ],
+    "q-ch10-single-019": [
+      "ch10-k06"
+    ],
+    "q-ch10-single-020": [
+      "ch10-k06"
+    ],
+    "q-ch10-single-021": [
+      "ch10-k06"
+    ],
+    "q-ch10-short_answer-001": [
+      "ch10-k02"
+    ],
+    "q-ch10-short_answer-002": [
+      "ch10-k04"
+    ],
+    "q-ch10-short_answer-003": [
+      "ch10-k04"
+    ],
+    "q-ch10-short_answer-004": [
+      "ch10-k01",
+      "ch10-k04"
+    ],
+    "q-ch10-short_answer-005": [
+      "ch10-k04"
+    ],
+    "q-ch10-short_answer-006": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-007": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-008": [
+      "ch10-k02"
+    ],
+    "q-ch10-short_answer-009": [
+      "ch10-k02"
+    ],
+    "q-ch10-short_answer-010": [
+      "ch10-k02",
+      "ch10-k03"
+    ],
+    "q-ch10-short_answer-011": [
+      "ch10-k03"
+    ],
+    "q-ch10-short_answer-012": [
+      "ch10-k03"
+    ],
+    "q-ch10-short_answer-013": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-014": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-015": [
+      "ch10-k02"
+    ],
+    "q-ch10-short_answer-016": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-017": [
+      "ch10-k05"
+    ],
+    "q-ch10-short_answer-018": [
+      "ch10-k06"
+    ],
+    "q-ch10-short_answer-019": [
+      "ch10-k06"
+    ],
+    "q-ch10-short_answer-020": [
+      "ch10-k06"
+    ],
+    "q-ch10-short_answer-021": [
+      "ch10-k06"
+    ],
+    "q-ch10-essay-001": [
+      "ch10-k01",
+      "ch10-k04"
+    ],
+    "q-ch10-essay-002": [
+      "ch10-k06"
+    ],
+    "q-ch10-essay-003": [
+      "ch10-k05"
+    ],
+    "q-ch10-essay-004": [
+      "ch10-k02"
+    ],
+    "q-ch10-essay-005": [
+      "ch10-k02",
+      "ch10-k04"
+    ],
+    "q-ch10-matching-001": [
+      "ch10-k02"
+    ],
+    "q-ch10-matching-002": [
+      "ch10-k03"
+    ],
+    "q-ch10-matching-003": [
+      "ch10-k04"
+    ],
+    "q-ch10-matching-004": [
+      "ch10-k04"
+    ],
+    "q-ch10-matching-005": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-006": [
+      "ch10-k04"
+    ],
+    "q-ch10-matching-007": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-008": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-009": [
+      "ch10-k02"
+    ],
+    "q-ch10-matching-010": [
+      "ch10-k02"
+    ],
+    "q-ch10-matching-011": [
+      "ch10-k02"
+    ],
+    "q-ch10-matching-012": [
+      "ch10-k03"
+    ],
+    "q-ch10-matching-013": [
+      "ch10-k03"
+    ],
+    "q-ch10-matching-014": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-015": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-016": [
+      "ch10-k05"
+    ],
+    "q-ch10-matching-017": [
+      "ch10-k06"
+    ],
+    "q-ch10-matching-018": [
+      "ch10-k06"
+    ],
+    "q-ch11-single-001": [
+      "ch11-k05"
+    ],
+    "q-ch11-single-002": [
+      "ch11-k01"
+    ],
+    "q-ch11-single-003": [
+      "ch11-k01"
+    ],
+    "q-ch11-single-004": [
+      "ch11-k01"
+    ],
+    "q-ch11-single-005": [
+      "ch11-k01"
+    ],
+    "q-ch11-single-006": [
+      "ch11-k01"
+    ],
+    "q-ch11-single-007": [
+      "ch11-k02"
+    ],
+    "q-ch11-single-008": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-009": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-010": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-011": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-012": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-013": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-014": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-015": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-016": [
+      "ch11-k03"
+    ],
+    "q-ch11-single-017": [
+      "ch11-k02"
+    ],
+    "q-ch11-single-018": [
+      "ch11-k06"
+    ],
+    "q-ch11-single-019": [
+      "ch11-k06"
+    ],
+    "q-ch11-single-020": [
+      "ch11-k06"
+    ],
+    "q-ch11-single-021": [
+      "ch11-k05"
+    ],
+    "q-ch11-short_answer-001": [
+      "ch11-k04"
+    ],
+    "q-ch11-short_answer-002": [
+      "ch11-k04"
+    ],
+    "q-ch11-short_answer-003": [
+      "ch11-k04"
+    ],
+    "q-ch11-short_answer-004": [
+      "ch11-k01"
+    ],
+    "q-ch11-short_answer-005": [
+      "ch11-k01"
+    ],
+    "q-ch11-short_answer-006": [
+      "ch11-k01"
+    ],
+    "q-ch11-short_answer-007": [
+      "ch11-k01"
+    ],
+    "q-ch11-short_answer-008": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-009": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-010": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-011": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-012": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-013": [
+      "ch11-k03"
+    ],
+    "q-ch11-short_answer-014": [
+      "ch11-k02"
+    ],
+    "q-ch11-short_answer-015": [
+      "ch11-k06"
+    ],
+    "q-ch11-short_answer-016": [
+      "ch11-k06"
+    ],
+    "q-ch11-short_answer-017": [
+      "ch11-k05"
+    ],
+    "q-ch11-short_answer-018": [
+      "ch11-k05"
+    ],
+    "q-ch11-essay-001": [
+      "ch11-k05"
+    ],
+    "q-ch11-essay-002": [
+      "ch11-k04"
+    ],
+    "q-ch11-essay-003": [
+      "ch11-k01"
+    ],
+    "q-ch11-essay-004": [
+      "ch11-k01"
+    ],
+    "q-ch11-essay-005": [
+      "ch11-k01"
+    ],
+    "q-ch11-essay-006": [
+      "ch11-k04"
+    ],
+    "q-ch11-essay-007": [
+      "ch11-k01"
+    ],
+    "q-ch11-essay-008": [
+      "ch11-k01"
+    ],
+    "q-ch11-essay-009": [
+      "ch11-k03"
+    ],
+    "q-ch11-essay-010": [
+      "ch11-k06"
+    ],
+    "q-ch11-essay-011": [
+      "ch11-k04"
+    ],
+    "q-ch11-essay-012": [
+      "ch11-k05"
+    ],
+    "q-ch11-matching-001": [
+      "ch11-k04"
+    ],
+    "q-ch11-matching-002": [
+      "ch11-k04"
+    ],
+    "q-ch11-matching-003": [
+      "ch11-k04"
+    ],
+    "q-ch11-matching-004": [
+      "ch11-k04"
+    ],
+    "q-ch11-matching-005": [
+      "ch11-k01"
+    ],
+    "q-ch11-matching-006": [
+      "ch11-k01"
+    ],
+    "q-ch11-matching-007": [
+      "ch11-k01"
+    ],
+    "q-ch11-matching-008": [
+      "ch11-k01"
+    ],
+    "q-ch11-matching-009": [
+      "ch11-k05"
+    ],
+    "q-ch11-matching-010": [
+      "ch11-k05"
+    ],
+    "q-ch11-matching-011": [
+      "ch11-k03"
+    ],
+    "q-ch11-matching-012": [
+      "ch11-k02"
+    ],
+    "q-ch11-matching-013": [
+      "ch11-k03"
+    ],
+    "q-ch11-matching-014": [
+      "ch11-k05"
+    ],
+    "q-ch11-matching-015": [
+      "ch11-k06"
+    ],
+    "q-ch11-matching-016": [
+      "ch11-k06"
+    ],
+    "q-ch11-matching-017": [
+      "ch11-k06"
+    ],
+    "q-ch12-single-001": [
+      "tb12-k02"
+    ],
+    "q-ch12-single-002": [
+      "tb12-k03"
+    ],
+    "q-ch12-single-003": [
+      "tb12-k01"
+    ],
+    "q-ch12-single-004": [
+      "tb12-k01"
+    ],
+    "q-ch12-single-005": [
+      "tb12-k01"
+    ],
+    "q-ch12-single-006": [
+      "tb12-k02"
+    ],
+    "q-ch12-single-007": [
+      "tb12-k02"
+    ],
+    "q-ch12-single-008": [
+      "tb12-k01",
+      "tb12-k02",
+      "tb12-k03"
+    ],
+    "q-ch12-single-009": [
+      "tb12-k01",
+      "tb12-k02",
+      "tb12-k03"
+    ],
+    "q-ch12-single-010": [
+      "tb12-k01",
+      "tb12-k02"
+    ],
+    "q-ch12-single-011": [
+      "tb12-k04"
+    ],
+    "q-ch12-single-012": [
+      "tb12-k04"
+    ],
+    "q-ch12-single-013": [
+      "tb12-k05"
+    ],
+    "q-ch12-single-014": [
+      "tb12-k05"
+    ],
+    "q-ch12-single-015": [
+      "tb12-k04"
+    ],
+    "q-ch12-single-016": [
+      "tb12-k04"
+    ],
+    "q-ch12-single-017": [
+      "tb12-k05"
+    ],
+    "q-ch12-single-018": [
+      "tb12-k05"
+    ],
+    "q-ch12-single-019": [
+      "tb12-k06"
+    ],
+    "q-ch12-single-020": [
+      "tb12-k06"
+    ],
+    "q-ch12-short_answer-001": [
+      "tb12-k01"
+    ],
+    "q-ch12-short_answer-002": [
+      "tb12-k03"
+    ],
+    "q-ch12-short_answer-003": [
+      "tb12-k02"
+    ],
+    "q-ch12-short_answer-004": [
+      "tb12-k02"
+    ],
+    "q-ch12-short_answer-005": [
+      "tb12-k02"
+    ],
+    "q-ch12-short_answer-006": [
+      "tb12-k02"
+    ],
+    "q-ch12-short_answer-007": [
+      "tb12-k02"
+    ],
+    "q-ch12-short_answer-008": [
+      "tb12-k01",
+      "tb12-k02",
+      "tb12-k03"
+    ],
+    "q-ch12-short_answer-009": [
+      "tb12-k01"
+    ],
+    "q-ch12-short_answer-010": [
+      "tb12-k05"
+    ],
+    "q-ch12-short_answer-011": [
+      "tb12-k04"
+    ],
+    "q-ch12-short_answer-012": [
+      "tb12-k05"
+    ],
+    "q-ch12-short_answer-013": [
+      "tb12-k04"
+    ],
+    "q-ch12-short_answer-014": [
+      "tb12-k04"
+    ],
+    "q-ch12-short_answer-015": [
+      "tb12-k03",
+      "tb12-k04"
+    ],
+    "q-ch12-short_answer-016": [
+      "tb12-k05"
+    ],
+    "q-ch12-short_answer-017": [
+      "tb12-k05"
+    ],
+    "q-ch12-short_answer-018": [
+      "tb12-k06"
+    ],
+    "q-ch12-short_answer-019": [
+      "tb12-k06"
+    ],
+    "q-ch12-short_answer-020": [
+      "tb12-k06"
+    ],
+    "q-ch12-essay-001": [
+      "tb12-k01"
+    ],
+    "q-ch12-essay-002": [
+      "tb12-k01"
+    ],
+    "q-ch12-essay-003": [
+      "tb12-k02"
+    ],
+    "q-ch12-essay-004": [
+      "tb12-k02"
+    ],
+    "q-ch12-essay-005": [
+      "tb12-k02"
+    ],
+    "q-ch12-essay-006": [
+      "tb12-k02"
+    ],
+    "q-ch12-essay-007": [
+      "tb12-k02"
+    ],
+    "q-ch12-essay-008": [
+      "tb12-k04"
+    ],
+    "q-ch12-essay-009": [
+      "tb12-k04"
+    ],
+    "q-ch12-essay-010": [
+      "tb12-k05"
+    ],
+    "q-ch12-essay-011": [
+      "tb12-k06"
+    ],
+    "q-ch12-matching-001": [
+      "tb12-k01"
+    ],
+    "q-ch12-matching-002": [
+      "tb12-k01"
+    ],
+    "q-ch12-matching-003": [
+      "tb12-k01"
+    ],
+    "q-ch12-matching-004": [
+      "tb12-k01"
+    ],
+    "q-ch12-matching-005": [
+      "tb12-k03"
+    ],
+    "q-ch12-matching-006": [
+      "tb12-k02"
+    ],
+    "q-ch12-matching-007": [
+      "tb12-k03"
+    ],
+    "q-ch12-matching-008": [
+      "tb12-k05"
+    ],
+    "q-ch12-matching-009": [
+      "tb12-k05"
+    ],
+    "q-ch12-matching-010": [
+      "tb12-k04"
+    ],
+    "q-ch12-matching-011": [
+      "tb12-k05"
+    ],
+    "q-ch12-matching-012": [
+      "tb12-k04"
+    ],
+    "q-ch12-matching-013": [
+      "tb12-k05"
+    ],
+    "q-ch12-matching-014": [
+      "tb12-k06"
+    ],
+    "q-ch12-matching-015": [
+      "tb12-k06"
+    ],
+    "q-ch12-matching-016": [
+      "tb12-k06"
+    ]
+  }
+}

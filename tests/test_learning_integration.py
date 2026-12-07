@@ -18,7 +18,7 @@ def test_learning_pages_use_shared_navigation():
         html = response.get_data(as_text=True)
         assert 'aria-label="CS Study 首页"' in html
         assert 'aria-current="page">' + active in html
-        assert "/static/css/learning.css" in html
+        assert "/static/css/mindmap.css" in html
     html = client.get("/chapters/ch01").get_data(as_text=True)
     for index in range(1, 8):
         assert f'id="ch01-k{index:02}"' in html
@@ -29,11 +29,11 @@ def test_pdf_missing_and_available(tmp_path, monkeypatch):
     monkeypatch.setattr(learning, "ROOT", tmp_path)
     client = app.test_client()
     html = client.get("/slides").get_data(as_text=True)
-    assert "课件 PDF 待配置" in html
+    assert "课件待补充" in html
     assert "/slides/ch01/pdf" not in html
     missing = client.get("/slides/ch01/pdf")
     assert missing.status_code == 404
-    assert "尚未配置" in missing.get_data(as_text=True)
+    assert "暂未配置" in missing.get_data(as_text=True)
     assert client.get("/slides/unknown/pdf").status_code == 404
     slides = tmp_path / "slides"
     slides.mkdir()

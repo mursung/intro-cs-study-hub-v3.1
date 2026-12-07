@@ -98,13 +98,13 @@ def test_matching_and_errata(client, app):
     assert flagged["correct"] is None and flagged["review_notes"]
 
 
-def test_chapter_fallback_and_supplement_links(client):
+def test_precise_supplement_and_network_links(client):
     question = client.get("/quiz/api/chapters/tb12/questions?type=short_answer").json["questions"][0]
     result = client.post("/quiz/api/submit", json={"question_id": question["id"], "answer": "my proof"}).json
-    assert result["knowledge_links"][0]["url"] == "/chapters/tb12"
+    assert result["knowledge_links"][0]["url"] == "/chapters/tb12#tb12-k01"
     question = client.get("/quiz/api/chapters/ch04/questions?type=short_answer").json["questions"][0]
     result = client.post("/quiz/api/submit", json={"question_id": question["id"], "answer": "my answer"}).json
-    assert result["knowledge_links"][0]["url"] == "/chapters/ch04"
+    assert result["knowledge_links"][0]["url"] == "/chapters/ch04#ch04-k01"
 
 
 def test_import_preserves_ids_and_submission_history(tmp_path):
