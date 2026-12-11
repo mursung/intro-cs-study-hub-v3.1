@@ -1,0 +1,240 @@
+{% extends "base.html" %}
+{% block title %}首页 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+{# ---------- 课程入口与学习进度 ---------- #}
+<section class="home-hero" data-reveal>
+  <div class="home-hero__copy">
+    <p class="page-head__eyebrow">计算机科学导论 · 课程学习</p>
+    <h1>计算机科学导论</h1>
+    <p class="home-hero__lead">{% if user %}欢迎回来，{{ user.display_name or user.username }}。{% else %}选择章节继续学习，或从课程总览开始。{% endif %}</p>
+    <div class="home-hero__actions">
+      {% if data.next_step %}
+      <a class="btn btn--primary" href="{{ url_for('learning.chapter', chapter_id=data.next_step.chapter) }}">继续学习：{{ data.next_step.title }}</a>
+      {% else %}
+      <a class="btn btn--primary" href="{{ url_for('learning.chapters') }}">浏览课程章节</a>
+      {% endif %}
+      <a class="btn" href="{{ url_for('site.overview') }}">学习总览</a>
+    </div>
+  </div>
+  <div class="home-hero__panel" aria-label="课程学习进度">
+    <div class="hero-progress__top">
+      <span>课程掌握度</span>
+      <strong class="num">{{ data.mastery }}%</strong>
+    </div>
+    <div class="meter"><span style="width: {{ data.mastery }}%"></span></div>
+    <div class="hero-progress__legend">
+      <span>已掌握 {{ data.point_mastered }}</span>
+      <span>学习中 {{ data.point_learning }}</span>
+      <span>未开始 {{ data.point_untouched }}</span>
+    </div>
+    <div class="home-course-facts">
+      <span>{{ data.chapters|length }} 章</span>
+      <span title="其中 {{ data.point_covered }} 个已有配套练习">{{ data.point_total }} 个知识点</span>
+      <span>{{ data.question_total }} 道题</span>
+    </div>
+  </div>
+</section>
+
+{# ---------- 校园影像带 ---------- #}
+<section class="campus-band" aria-label="校园影像">
+  <figure class="campus-band__item">
+    <img src="{{ url_for('static', filename='img/hero/band-river.jpg') }}" alt="嘉定校区沿河绿廊与步道" loading="lazy">
+    <figcaption><span class="campus-band__tag">校园</span>嘉定校区 · 沿河绿廊</figcaption>
+  </figure>
+  <figure class="campus-band__item">
+    <img src="{{ url_for('static', filename='img/hero/band-plaza.jpg') }}" alt="嘉定校区教学楼与草坪" loading="lazy">
+    <figcaption><span class="campus-band__tag">校园</span>嘉定校区 · 教学楼与草坪</figcaption>
+  </figure>
+  <figure class="campus-band__item">
+    <img src="{{ url_for('static', filename='img/hero/band-garden.jpg') }}" alt="艺嘉楼前的花园" loading="lazy">
+    <figcaption><span class="campus-band__tag">校园</span>艺嘉楼 · 花园</figcaption>
+  </figure>
+</section>
+
+{# ---------- 主体：章节学习主栏与课程辅助信息 ---------- #}
+<div class="home-grid">
+  <div class="home-main">
+    <section class="card card--pad" aria-labelledby="chapters-title">
+      <div class="section-head">
+        <div>
+          <h2 id="chapters-title">从章节开始</h2>
+          <p>每章都包含知识结构、逐点精讲与配套练习。</p>
+        </div>
+        <a class="section-head__link" href="{{ url_for('learning.chapters') }}">全部 {{ data.chapters|length }} 章 →</a>
+      </div>
+      <div class="chapter-strip">
+        {% for chapter in data.chapters[:6] %}
+        <a class="chapter-tile" href="{{ url_for('learning.chapter', chapter_id=chapter.id) }}">
+          <span class="chapter-tile__no num">{% if chapter.number == '补充' %}补充{% else %}第 {{ chapter.number }} 章{% endif %}</span>
+          <strong class="chapter-tile__title">{{ chapter.title }}</strong>
+          <span class="chapter-tile__meta">{{ chapter.point_total }} 个知识点 · {{ chapter.question_total }} 题</span>
+          <span class="chapter-tile__bar"><i style="width: {{ chapter.progress }}%"></i></span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="card card--pad" aria-labelledby="community-title">
+      <div class="section-head">
+        <div>
+          <h2 id="community-title">交流区</h2>
+          <p>公共大区讨论课程问题，也可以自己开一个小区。</p>
+        </div>
+        <a class="section-head__link" href="{{ url_for('community.index') }}">进入交流区 →</a>
+      </div>
+      <ul class="mini-posts">
+        {% for post in recent_posts %}
+        <li>
+          <a href="{{ url_for('community.post', post_id=post.id) }}">
+            {% if post.pinned %}<span class="tag tag--amber">置顶</span>{% endif %}
+            <span class="mini-posts__title">{{ post.title }}</span>
+          </a>
+          <span class="tiny muted">{{ post.author or '匿名' }} · {{ post.reply_count }} 回复</span>
+        </li>
+        {% else %}
+        <li class="empty">还没有帖子，来发第一条吧。</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="card card--pad home-recent" aria-labelledby="recent-title">
+      <div class="section-head">
+        <div>
+          <h2 id="recent-title">近期学习</h2>
+          <p>从最近的作答记录继续回顾。</p>
+        </div>
+        <a class="section-head__link" href="{{ url_for('quiz') }}">题库刷题 →</a>
+      </div>
+      {% if data.recent %}
+      <ul class="recent-list">
+        {% for item in data.recent %}
+        <li class="recent-item">
+          <span class="recent-item__state {{ 'is-ok' if item.correct == 1 else ('is-pending' if item.correct == -1 else 'is-bad') }}"></span>
+          <div class="recent-item__body">
+            <strong>{{ item.stem or item.point_title or item.chapter_title }}</strong>
+            <span class="tiny muted">{{ item.chapter_title }}{% if item.point_title %} · {{ item.point_title }}{% endif %} · {{ item.at[:16] }}</span>
+          </div>
+          {% if item.point %}
+          <a class="tag tag--brand" href="{{ url_for('learning.chapter', chapter_id=item.chapter) }}#{{ item.point }}">回顾</a>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="empty">还没有作答记录，去题库挑一章开始吧。</p>
+      {% endif %}
+    </section>
+  </div>
+
+  <aside class="home-side">
+    <section class="home-notice card" aria-labelledby="notice-title">
+      <div class="home-notice__head">
+        <h2 id="notice-title">课程公告</h2>
+        <span class="tag tag--brand">{{ announcements|length }} 条</span>
+      </div>
+      <ul class="notice-list">
+        {% for item in announcements %}
+        <li class="notice-item notice-item--{{ item.level }}">
+          <div class="notice-item__meta">
+            {% if item.pinned %}<span class="tag tag--amber">置顶</span>{% endif %}
+            {% if item.level == 'important' %}<span class="tag tag--rose">重要</span>{% endif %}
+            {% if item.level == 'event' %}<span class="tag tag--teal">活动</span>{% endif %}
+            <time class="tiny muted" datetime="{{ item.created_at }}">{{ item.created_at[:10] }}</time>
+          </div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.body }}</p>
+        </li>
+        {% else %}
+        <li class="empty">暂无课程公告。</li>
+        {% endfor %}
+      </ul>
+      {% if is_admin %}
+      <a class="btn btn--ghost btn--block" href="{{ url_for('admin.announcements') }}">管理公告</a>
+      {% endif %}
+    </section>
+    <section class="card card--pad side-block" aria-labelledby="calendar-title">
+      <div class="side-block__head">
+        <h2 id="calendar-title">日历进度</h2>
+        <a class="tiny" href="{{ url_for('site.calendar') }}">全部节点 →</a>
+      </div>
+      <div class="calendar-mini">
+        <div class="calendar-mini__head">
+          <span class="num">{{ calendar.label }}</span>
+          <span class="tiny muted">本周学习 {{ data.daily|sum(attribute='count') }} 题</span>
+        </div>
+        <div class="calendar-mini__weekdays" aria-hidden="true">
+          {% for day in ['一','二','三','四','五','六','日'] %}<span>{{ day }}</span>{% endfor %}
+        </div>
+        <div class="calendar-mini__grid">
+          {% for week in calendar.weeks %}
+            {% for cell in week %}
+              {% if cell %}
+              <span class="calendar-mini__day{% if cell.today %} is-today{% endif %}{% if cell.events %} has-event{% endif %}"
+                    {% if cell.events %}title="{{ cell.events|map(attribute='title')|join('、') }}"{% endif %}>
+                {{ cell.day }}
+                {% if cell.events %}<i class="calendar-mini__pip"></i>{% endif %}
+              </span>
+              {% else %}<span class="calendar-mini__day is-blank"></span>{% endif %}
+            {% endfor %}
+          {% endfor %}
+        </div>
+        <div class="streak-row">
+          <div class="streak">
+            <span class="streak__icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-flame"></use></svg>
+            </span>
+            <div><strong class="num">{{ data.streak }}</strong><span class="tiny muted"> 天连击</span></div>
+          </div>
+          <div class="streak">
+            <span class="streak__icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-target"></use></svg>
+            </span>
+            <div><strong class="num">{{ data.accuracy }}%</strong><span class="tiny muted"> 正确率</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card card--pad side-block" aria-labelledby="events-title">
+      <div class="side-block__head">
+        <h2 id="events-title">考试与节点</h2>
+        <a class="tiny" href="{{ url_for('site.calendar') }}">日历 →</a>
+      </div>
+      <ul class="event-list">
+        {% for event in upcoming %}
+        <li class="event-item event-item--{{ event.kind }}">
+          <div class="event-item__date">
+            <strong class="num">{{ event.event_date[8:10] }}</strong>
+            <span>{{ event.event_date[5:7] }} 月</span>
+          </div>
+          <div class="event-item__body">
+            <strong>{{ event.title }}</strong>
+            <span class="tiny muted">{{ event.event_time }} · 周{{ event.weekday }} ·
+              {% if event.days_left == 0 %}就是今天{% else %}还有 {{ event.days_left }} 天{% endif %}
+            </span>
+          </div>
+        </li>
+        {% else %}
+        <li class="empty">近期没有考试节点。</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="card card--pad side-block side-block--accent" aria-labelledby="wrong-title">
+      <div class="side-block__head">
+        <h2 id="wrong-title">错题本</h2>
+        <a class="tiny" href="{{ url_for('site.wrongbook') }}">去复习 →</a>
+      </div>
+      <div class="wrong-summary">
+        <strong class="num">{{ data.wrong_count }}</strong>
+        <span>道待复习</span>
+      </div>
+      <p class="tiny muted">最近一次作答未通过的题目会自动收进错题本。</p>
+    </section>
+  </aside>
+</div>
+{% endblock %}

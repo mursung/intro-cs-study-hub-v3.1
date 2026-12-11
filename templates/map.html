@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}图谱浏览 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/map.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('图谱浏览',
+       eyebrow='计算机科学导论 · 课程结构',
+       lead='整门课的知识结构：章为节点，知识点为叶片。点击任意节点进入该章精讲。',
+       image='map.jpg') %}
+  <span class="tag tag--brand">预览版</span>
+  <a class="btn btn--sm" href="{{ url_for('learning.chapters') }}">按列表浏览</a>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+
+{# 预留区：后续接入完整可缩放知识图谱 #}
+<section class="map-stage card" aria-labelledby="stage-title" data-reveal>
+  <div class="map-stage__head">
+    <div>
+      <h2 id="stage-title">知识图谱预览</h2>
+      <p class="tiny muted">当前为结构化预览；完整可缩放图谱（节点拖拽 / 力导向布局）将在此处替换。</p>
+    </div>
+    <div class="map-legend">
+      <span><i class="dot dot--teal"></i>已掌握</span>
+      <span><i class="dot dot--brand"></i>学习中</span>
+      <span><i class="dot dot--grey"></i>未开始</span>
+    </div>
+  </div>
+
+  <div class="graph" role="list" aria-label="课程知识图谱">
+    <div class="graph__core" aria-hidden="true">
+      <span class="graph__core-dot"></span>
+      <strong>计算机科学导论</strong>
+      <span class="tiny">{{ data.point_total }} 个知识点</span>
+    </div>
+    <div class="graph__trunk" aria-hidden="true"></div>
+    <div class="graph__columns">
+      {% for group, cards in groups.items() %}
+      <div class="graph__group">
+        <h3 class="graph__group-title">{{ group }}</h3>
+        <ul class="graph__branches">
+          {% for card in cards %}
+          <li class="graph__branch" role="listitem">
+            <a class="graph__chapter" href="{{ url_for('learning.chapter', chapter_id=card.id) }}">
+              <span class="graph__chapter-no">{% if card.number == '补充' %}补充{% else %}{{ card.number }}{% endif %}</span>
+              <span class="graph__chapter-title">{{ card.title }}</span>
+              <span class="graph__chapter-meta tiny">{{ card.points }} 点 · {{ card.progress }}%</span>
+              <span class="graph__chapter-bar"><i style="width: {{ card.progress }}%"></i></span>
+            </a>
+            {% if card.preview %}
+            <ul class="graph__leaves">
+              {% for point in card.preview %}<li>{{ point }}</li>{% endfor %}
+            </ul>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="card card--pad map-note" data-reveal>
+  <h2>接下来会加入</h2>
+  <ul class="map-note__list">
+    <li><strong>可缩放画布</strong>：滚轮缩放、拖拽平移，节点密度自适应。</li>
+    <li><strong>依赖连线</strong>：先修知识点 → 后续知识点的箭头关系。</li>
+    <li><strong>掌握度着色</strong>：节点颜色直接反映你的作答结果。</li>
+  </ul>
+</section>
+{% endblock %}

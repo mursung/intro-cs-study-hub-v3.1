@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}考试节点 · 管理后台{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner("考试节点", eyebrow="Admin · 日程", lead="考试、截止、测验与讲座，会显示在首页与学习日历。",
+     image="campus-band.jpg", compact=True) }}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('site.home') }}">首页</a><span aria-hidden="true">/</span>
+  <a href="{{ url_for('admin.dashboard') }}">管理后台</a><span aria-hidden="true">/</span><span>考试节点</span>
+</nav>
+<nav class="admin-tabs" aria-label="后台导航">
+  <a href="{{ url_for('admin.dashboard') }}">总览</a>
+  <a href="{{ url_for('admin.announcements') }}">公告</a>
+  <a href="{{ url_for('admin.events') }}" aria-current="page">考试节点</a>
+  <a href="{{ url_for('admin.boards') }}">交流区</a>
+  </nav>
+
+
+
+<div class="admin-grid admin-grid--form">
+  <section class="card card--pad" data-reveal>
+    <h2 class="side-title">添加节点</h2>
+    <form class="stack-form" method="post" action="{{ url_for('admin.events') }}">
+      <label class="field">
+        <span class="field__label">标题</span>
+        <input class="field__input" type="text" name="title" required maxlength="80" placeholder="例如：期中考试">
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span class="field__label">日期</span>
+          <input class="field__input" type="date" name="event_date" required>
+        </label>
+        <label class="field">
+          <span class="field__label">时间</span>
+          <input class="field__input" type="time" name="event_time" value="09:00">
+        </label>
+      </div>
+      <label class="field">
+        <span class="field__label">类型</span>
+        <select class="field__input" name="kind">
+          <option value="exam">考试</option>
+          <option value="quiz">测验</option>
+          <option value="deadline">截止</option>
+          <option value="lecture">讲座</option>
+        </select>
+      </label>
+      <label class="field">
+        <span class="field__label">备注<span class="field__hint">选填</span></span>
+        <input class="field__input" type="text" name="note" maxlength="400" placeholder="地点、范围等">
+      </label>
+      <button class="btn btn--primary btn--block" type="submit">添加</button>
+    </form>
+  </section>
+
+  <section class="card card--pad" data-reveal>
+    <div class="section-head"><h2>全部节点 <span class="tiny muted">{{ rows|length }}</span></h2></div>
+    {% if rows %}
+    <ul class="admin-rows">
+      {% for row in rows %}
+      <li class="admin-row">
+        <div class="admin-row__main">
+          <strong>{{ row.title }}</strong>
+          <span class="tiny muted">{{ row.event_date }} {{ row.event_time }} · {{ row.kind }}{% if row.note %} · {{ row.note }}{% endif %}</span>
+        </div>
+        <div class="admin-row__actions">
+          <form method="post" action="{{ url_for('admin.delete_event', event_id=row.id) }}"
+                data-confirm="确定删除这个节点？">
+            <button class="btn btn--sm btn--danger" type="submit">删除</button>
+          </form>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="empty">还没有节点。</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}学习总览 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/overview.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('学习总览',
+       eyebrow='计算机科学导论 · 学习记录',
+       lead='课程掌握度、章节进度与近期练习记录，都汇总在这一页。',
+       image='overview.jpg') %}
+  <span class="tag tag--brand">已答 {{ data.answered }} 题</span>
+  <span class="tag tag--teal">正确率 {{ data.accuracy }}%</span>
+  <a class="btn btn--sm" href="{{ url_for('site.map_view') }}">图谱浏览</a>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+
+{# 四张统计卡 #}
+<section class="stat-grid">
+  <article class="stat-card stat-card--ring" data-reveal>
+    <div class="ring" style="--value: {{ data.mastery }}">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" class="ring__track"/>
+        <circle cx="60" cy="60" r="52" class="ring__bar"
+                style="stroke-dasharray: {{ (data.mastery / 100 * 326.7)|round(1) }} 326.7"/>
+      </svg>
+      <div class="ring__label"><strong class="num">{{ data.mastery }}%</strong><span>综合掌握度</span></div>
+    </div>
+    <p class="stat-card__foot">共 <strong class="num">{{ data.point_total }}</strong> 个知识点{% if data.point_covered < data.point_total %}<span class="tiny"> · {{ data.point_covered }} 个有练习</span>{% endif %}</p>
+  </article>
+
+  <article class="stat-card" data-reveal>
+    <span class="stat-card__label"><i class="dot dot--teal"></i>已掌握</span>
+    <strong class="stat-card__value num" data-count-to="{{ data.point_mastered }}">0</strong>
+    <p class="stat-card__foot">知识点全部答对</p>
+    <div class="stat-card__spark">
+      {% for item in data.daily %}<i style="height: {{ 12 + item.count * 6 }}%" title="{{ item.label }} · {{ item.count }} 题"></i>{% endfor %}
+    </div>
+  </article>
+
+  <article class="stat-card" data-reveal>
+    <span class="stat-card__label"><i class="dot dot--brand"></i>学习中</span>
+    <strong class="stat-card__value num" data-count-to="{{ data.point_learning }}">0</strong>
+    <p class="stat-card__foot">做过题但还没全对</p>
+    <div class="stat-card__bar"><i style="width: {{ (data.point_learning / (data.point_total or 1) * 100)|round }}%"></i></div>
+  </article>
+
+  <article class="stat-card" data-reveal>
+    <span class="stat-card__label"><i class="dot dot--grey"></i>未开始</span>
+    <strong class="stat-card__value num" data-count-to="{{ data.point_untouched }}">0</strong>
+    <p class="stat-card__foot">还没有作答记录{% if data.point_covered < data.point_total %}（{{ data.point_total - data.point_covered }} 个暂无题目）{% endif %}</p>
+    <div class="stat-card__bar stat-card__bar--grey"><i style="width: {{ (data.point_untouched / (data.point_total or 1) * 100)|round }}%"></i></div>
+  </article>
+</section>
+
+<div class="overview-grid">
+  {# 分章节掌握度 #}
+  <section class="card card--pad" data-reveal>
+    <div class="section-head">
+      <div>
+        <h2>分章节掌握度</h2>
+        <p>按题目的最近一次作答统计，全部答对才算掌握。</p>
+      </div>
+      <a class="section-head__link" href="{{ url_for('learning.chapters') }}">章节列表 →</a>
+    </div>
+    <ul class="chapter-progress">
+      {% for chapter in chapters %}
+      <li class="chapter-progress__row">
+        <a class="chapter-progress__name" href="{{ url_for('learning.chapter', chapter_id=chapter.id) }}">
+          <span class="chapter-progress__no">
+            {% if chapter.number == '补充' %}补充{% else %}第 {{ chapter.number }} 章{% endif %}
+          </span>
+          <strong>{{ chapter.title }}</strong>
+          <span class="tiny muted">{{ chapter.points }} 个知识点 · {{ chapter.question_total }} 题</span>
+        </a>
+        <div class="chapter-progress__meter" role="img"
+             aria-label="已掌握 {{ chapter.mastered }} 题，学习中 {{ chapter.learning }} 题，未开始 {{ chapter.untouched }} 题">
+          <span class="seg seg--done" style="width: {{ (chapter.mastered / (chapter.question_total or 1) * 100)|round(1) }}%"></span>
+          <span class="seg seg--doing" style="width: {{ (chapter.learning / (chapter.question_total or 1) * 100)|round(1) }}%"></span>
+        </div>
+        <span class="chapter-progress__pct num">{{ chapter.progress }}%</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  {# 右栏：推荐下一步 + 错题统计 + 连击 #}
+  <aside class="overview-side">
+    {% if data.next_step %}
+    <section class="card card--pad next-card" data-reveal>
+      <span class="tag tag--teal">{{ data.next_step.state }}</span>
+      <h2>推荐下一步</h2>
+      <p class="next-card__title">第 {{ data.next_step.number }} 章 · {{ data.next_step.title }}</p>
+      {% if data.next_step.point_title %}
+      <p class="tiny muted">从「{{ data.next_step.point_title }}」开始</p>
+      {% endif %}
+      <a class="btn btn--primary btn--block"
+         href="{{ url_for('learning.chapter', chapter_id=data.next_step.chapter) }}{% if data.next_step.point %}#{{ data.next_step.point }}{% endif %}">
+        继续学习
+      </a>
+    </section>
+    {% endif %}
+
+    <section class="card card--pad" data-reveal>
+      <div class="section-head">
+        <h2>错题统计</h2>
+        <a class="section-head__link" href="{{ url_for('site.wrongbook') }}">错题本 →</a>
+      </div>
+      <div class="wrong-grid">
+        <div><strong class="num">{{ data.wrong_count }}</strong><span>待复习</span></div>
+        <div><strong class="num">{{ data.answered - data.wrong_count if data.answered > data.wrong_count else 0 }}</strong><span>已通过</span></div>
+        <div><strong class="num">{{ data.graded - data.correct }}</strong><span>累计做错</span></div>
+      </div>
+    </section>
+
+    <section class="card card--pad" data-reveal>
+      <div class="section-head"><h2>近 7 天</h2><span class="tiny muted">连击 {{ data.streak }} 天</span></div>
+      <ul class="week-bars">
+        {% for item in data.daily %}
+        <li class="{% if item.today %}is-today{% endif %}">
+          {% if item.count %}<span class="week-bars__bar" style="height: {{ [6 + item.count * 8, 84]|min }}%"></span>{% endif %}
+          <span class="week-bars__count num">{{ item.count }}</span>
+          <span class="week-bars__label">周{{ item.weekday }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </aside>
+</div>
+
+{# 近期学习 #}
+<section class="card card--pad" data-reveal>
+  <div class="section-head">
+    <div><h2>近期学习</h2><p>最近 8 次作答。</p></div>
+    <a class="section-head__link" href="{{ url_for('quiz') }}">去刷题 →</a>
+  </div>
+  {% if data.recent %}
+  <ul class="recent-list">
+    {% for item in data.recent %}
+    <li class="recent-item">
+      <span class="recent-item__state {{ 'is-ok' if item.correct == 1 else ('is-pending' if item.correct == -1 else 'is-bad') }}"></span>
+      <div class="recent-item__body">
+        <strong>{{ item.stem or item.point_title or item.chapter_title }}</strong>
+        <span class="tiny muted">{{ item.chapter_title }}{% if item.point_title %} · {{ item.point_title }}{% endif %} · {{ item.at[:16] }}</span>
+      </div>
+      {% if item.point %}
+      <a class="tag tag--brand" href="{{ url_for('learning.chapter', chapter_id=item.chapter) }}#{{ item.point }}">回顾</a>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}<p class="empty">还没有作答记录。</p>{% endif %}
+</section>
+{% endblock %}

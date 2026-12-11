@@ -1,0 +1,311 @@
+/* ============================================================
+   学习总览 —— 数据看板
+   ============================================================ */
+
+/* ---------- 四张统计卡 ---------- */
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.stat-card {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 20px 22px;
+  border-radius: var(--r-sm);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  min-height: 176px;
+  overflow: hidden;
+  transition: border-color var(--t-fast), transform var(--t-fast) var(--ease);
+}
+.stat-card:hover { border-color: var(--brand-line); transform: translateY(-2px); }
+/* 顶部一条细色带，区分四张卡 */
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: var(--line);
+}
+.stat-card:nth-child(1)::before { background: var(--brand); }
+.stat-card:nth-child(2)::before { background: var(--teal); }
+.stat-card:nth-child(3)::before { background: var(--gold-bright); }
+.stat-card:nth-child(4)::before { background: var(--muted-2); }
+
+.stat-card__label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.stat-card__value {
+  font-family: var(--font-serif);
+  font-size: 2.3rem;
+  font-weight: 900;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+.stat-card__foot { font-size: .76rem; color: var(--muted); margin-top: auto; }
+.stat-card__foot strong { color: var(--ink-2); }
+
+.stat-card__bar {
+  height: 5px;
+  border-radius: var(--r-pill);
+  background: var(--canvas-2);
+  overflow: hidden;
+  margin-top: 6px;
+}
+.stat-card__bar i {
+  display: block;
+  height: 100%;
+  background: var(--gold-bright);
+  border-radius: inherit;
+}
+.stat-card__bar--grey i { background: var(--muted-2); }
+
+.stat-card__spark {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 34px;
+  margin-top: 8px;
+}
+.stat-card__spark i {
+  flex: 1;
+  min-height: 3px;
+  max-height: 100%;
+  border-radius: 1px 1px 0 0;
+  background: var(--teal);
+  opacity: .55;
+  transition: opacity var(--t-fast);
+}
+.stat-card__spark i:hover { opacity: 1; }
+
+/* 圆环卡 */
+.stat-card--ring {
+  justify-items: center;
+  align-content: center;
+  gap: 12px;
+  background: linear-gradient(165deg, var(--brand-deep) 0%, var(--brand) 100%);
+  border-color: var(--brand-deep);
+}
+.stat-card--ring::before { display: none; }
+.ring { position: relative; width: 120px; height: 120px; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring__track { fill: none; stroke: rgba(255, 255, 255, .18); stroke-width: 8; }
+.ring__bar {
+  fill: none;
+  stroke: var(--gold-bright);
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1.1s var(--ease);
+  filter: drop-shadow(0 0 6px rgba(232, 179, 61, .45));
+}
+.ring__label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #fff;
+}
+.ring__label strong {
+  font-family: var(--font-serif);
+  font-size: 1.62rem;
+  letter-spacing: -.02em;
+  line-height: 1.1;
+}
+.ring__label span { font-size: .7rem; color: rgba(255, 255, 255, .7); }
+.stat-card--ring .stat-card__foot { color: rgba(255, 255, 255, .68); margin-top: 0; }
+.stat-card--ring .stat-card__foot strong { color: #fff; }
+
+/* 状态点 */
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--muted-2);
+  display: inline-block;
+}
+.dot--teal { background: var(--teal); }
+.dot--brand { background: var(--gold-bright); }
+.dot--grey { background: var(--muted-2); }
+.dot--rose { background: var(--rose); }
+.dot--amber { background: var(--gold); }
+
+/* ---------- 主栏栅 ---------- */
+.overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 22px;
+}
+.overview-side { display: grid; gap: 22px; }
+
+/* ---------- 章节掌握度 ---------- */
+.chapter-progress { display: grid; gap: 2px; }
+.chapter-progress__row {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.5fr) minmax(120px, 1fr) 54px;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 12px;
+  border-radius: var(--r-xs);
+  border-bottom: 1px solid transparent;
+  transition: background var(--t-fast);
+}
+.chapter-progress__row:hover { background: var(--canvas); }
+.chapter-progress__name { display: grid; gap: 1px; min-width: 0; }
+.chapter-progress__no {
+  font-size: .68rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.chapter-progress__name strong {
+  font-size: .89rem;
+  font-weight: 650;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chapter-progress__name:hover strong { color: var(--brand); }
+.chapter-progress__meter {
+  display: flex;
+  height: 7px;
+  border-radius: var(--r-pill);
+  background: var(--canvas-2);
+  overflow: hidden;
+}
+.seg { display: block; height: 100%; }
+.seg--done { background: var(--teal); }
+.seg--doing { background: var(--gold-bright); }
+.chapter-progress__pct {
+  text-align: right;
+  font-size: .84rem;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+/* ---------- 推荐下一步 ---------- */
+.next-card {
+  display: grid;
+  gap: 9px;
+  border-left: 3px solid var(--gold-bright);
+}
+.next-card h2 { font-size: 1rem; }
+.next-card__title { font-size: .9rem; font-weight: 650; line-height: 1.5; }
+.next-card .btn { margin-top: 4px; }
+
+/* ---------- 错题统计 ---------- */
+.wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.wrong-grid div {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 14px 6px;
+  border-radius: var(--r-sm);
+  background: var(--canvas);
+  border: 1px solid var(--line);
+}
+.wrong-grid strong {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 900;
+  line-height: 1;
+}
+.wrong-grid div:first-child strong { color: var(--rose); }
+.wrong-grid div:nth-child(2) strong { color: var(--teal); }
+.wrong-grid span { font-size: .72rem; color: var(--muted); }
+
+/* ---------- 近 7 天 ---------- */
+.week-bars {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  height: 132px;
+  align-items: end;
+  padding-top: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.week-bars li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 3px;
+  height: 100%;
+  padding-bottom: 2px;
+}
+/* 每列的浅色轨道，让 0 次的那天也能看出「有这一天」 */
+.week-bars li::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 44px;
+  border-radius: 2px;
+  background: rgba(0, 88, 155, .035);
+  border-radius: 2px 2px 0 0;
+  pointer-events: none;
+}
+.week-bars li.is-today::before { background: rgba(0, 88, 155, .07); }
+.week-bars__bar {
+  position: absolute;
+  left: 50%;
+  bottom: 44px;
+  transform: translateX(-50%);
+  z-index: 1;
+  width: min(100%, 30px);
+  min-height: 3px;
+  border-radius: 2px 2px 0 0;
+  background: var(--brand-line);
+  transition: background var(--t), height var(--t-slow) var(--ease);
+}
+.week-bars li.is-today .week-bars__bar { background: var(--brand); }
+.week-bars li:hover .week-bars__bar { background: var(--brand-bright); }
+.week-bars__count {
+  position: relative;
+  z-index: 1;
+  font-size: .7rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.week-bars li.is-today .week-bars__count { color: var(--brand); }
+.week-bars__label { position: relative; z-index: 1; font-size: .66rem; color: var(--muted-2); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+  .overview-grid { grid-template-columns: 1fr; }
+  .overview-side { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+}
+@media (max-width: 720px) {
+  .stat-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat-card { min-height: 0; padding: 16px 15px; gap: 4px; }
+  .stat-card--ring { grid-column: 1 / -1; }
+  .stat-card__value { font-size: 1.9rem; }
+  .stat-card__spark { height: 26px; margin-top: 6px; }
+  .ring { width: 128px; height: 128px; }
+}
+@media (max-width: 460px) {
+  .stat-grid { grid-template-columns: 1fr; }
+  .stat-card--ring { grid-column: auto; }
+}
+@media (max-width: 640px) {
+  .chapter-progress__row { grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .chapter-progress__name { grid-area: 1 / 1; }
+  .chapter-progress__pct { grid-area: 1 / 2; align-self: center; }
+  .chapter-progress__meter { grid-area: 2 / 1 / 3 / -1; }
+}

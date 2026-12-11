@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}学习日历 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/calendar.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('学习日历',
+       eyebrow='计算机科学导论 · 日程',
+       lead='考试、作业截止与课堂安排都在这里。点月份箭头翻页。',
+       image='calendar.jpg') %}
+  <span class="tag tag--brand">{{ events|length }} 个节点</span>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+
+<div class="calendar-grid">
+  <section class="card card--pad" data-reveal>
+    <div class="calendar-head">
+      <a class="calendar-head__nav" href="{{ url_for('site.calendar', month=calendar.prev) }}" aria-label="上个月">
+        <svg class="icon"><use href="#i-chevron-left"></use></svg>
+      </a>
+      <h2>{{ calendar.label }}</h2>
+      <a class="calendar-head__nav" href="{{ url_for('site.calendar', month=calendar.next) }}" aria-label="下个月">
+        <svg class="icon"><use href="#i-chevron-right"></use></svg>
+      </a>
+    </div>
+    <div class="calendar-weekdays" aria-hidden="true">
+      {% for name in ['一','二','三','四','五','六','日'] %}<span>周{{ name }}</span>{% endfor %}
+    </div>
+    <div class="calendar-weeks">
+      {% for week in calendar.weeks %}
+      <div class="calendar-week">
+        {% for day in week %}
+          {% if day %}
+          <div class="calendar-day {% if day.today %}is-today{% endif %} {% if day.events %}has-event{% endif %}">
+            <span class="calendar-day__num">{{ day.day }}</span>
+            {% for event in day.events %}
+            <span class="calendar-day__event calendar-day__event--{{ event.kind }}" title="{{ event.title }}">
+              {{ event.title }}
+            </span>
+            {% endfor %}
+          </div>
+          {% else %}
+          <div class="calendar-day calendar-day--empty" aria-hidden="true"></div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    <ul class="calendar-legend">
+      <li><i class="dot dot--rose"></i>考试</li>
+      <li><i class="dot dot--amber"></i>截止</li>
+      <li><i class="dot dot--brand"></i>测验</li>
+      <li><i class="dot dot--teal"></i>讲座</li>
+    </ul>
+  </section>
+
+  <aside class="card card--pad" data-reveal>
+    <h2 class="side-title">即将到来</h2>
+    {% if upcoming %}
+    <ul class="event-list">
+      {% for event in upcoming %}
+      <li class="event-item event-item--{{ event.kind }}">
+        <span class="event-item__date">
+          <strong class="num">{{ event.event_date[8:10] }}</strong>
+          <span class="tiny muted">{{ event.event_date[5:7] }} 月</span>
+        </span>
+        <span class="event-item__body">
+          <span class="event-item__top">
+            <strong>{{ event.title }}</strong>
+            <span class="tag {% if event.days_left == 0 %}tag--rose{% else %}tag--teal{% endif %}">
+              {% if event.days_left == 0 %}今天{% else %}{{ event.days_left }} 天后{% endif %}
+            </span>
+          </span>
+          <span class="event-item__meta">周{{ event.weekday }} {{ event.event_time }}</span>
+          {% if event.note %}<span class="event-item__note">{{ event.note }}</span>{% endif %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">暂无安排。</p>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}

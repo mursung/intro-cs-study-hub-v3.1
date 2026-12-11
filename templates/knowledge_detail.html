@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}{{ point.title }} · 知识浏览{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/knowledge.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner(point.title, eyebrow=chapter.title,
+     lead='知识点编号 ' ~ point.id ~ (' · 教材第 ' ~ point.pages|join('、') ~ ' 页' if point.pages else ''),
+     image='knowledge.jpg', compact=True) %}
+  <a class="btn btn--sm" href="{{ url_for('quiz', chapter_id=chapter.id, type='all') }}">本章练习 →</a>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('site.knowledge') }}">知识浏览</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ url_for('learning.chapter', chapter_id=chapter.id) }}">{{ chapter.title }}</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ point.title }}</span>
+</nav>
+
+<div class="detail-grid">
+  <article class="card card--pad knowledge-detail" data-reveal>
+    {% if point.concept %}
+    <section class="knowledge-block">
+      <h2>核心概念</h2>
+      <p>{{ point.concept }}</p>
+    </section>
+    {% endif %}
+
+    {% if point.example %}
+    <section class="knowledge-block knowledge-block--example">
+      <h2>示例</h2>
+      <p>{{ point.example }}</p>
+    </section>
+    {% endif %}
+
+    {% if point.pitfall %}
+    <section class="knowledge-block knowledge-block--pitfall">
+      <h2>易错点</h2>
+      <p>{{ point.pitfall }}</p>
+    </section>
+    {% endif %}
+
+    <section class="knowledge-block knowledge-block--stats">
+      <h2>我的作答</h2>
+      {% if bucket and bucket.total %}
+      <div class="bucket-row">
+        <div><strong class="num">{{ bucket.total }}</strong><span>相关题</span></div>
+        <div><strong class="num">{{ bucket.mastered }}</strong><span>已答对</span></div>
+        <div><strong class="num">{{ bucket.learning }}</strong><span>待巩固</span></div>
+        <div><strong class="num">{{ bucket.untouched }}</strong><span>未作答</span></div>
+      </div>
+      {% else %}
+      <p class="tiny muted">这个知识点还没有关联题目。</p>
+      {% endif %}
+      <div class="knowledge-block__actions">
+        <a class="btn btn--primary btn--sm" href="{{ url_for('quiz', chapter_id=chapter.id, knowledge_id=point.id, type='all') }}">练习这个知识点 →</a>
+        <a class="btn btn--sm" href="{{ url_for('quiz') }}">进入题库</a>
+      </div>
+    </section>
+
+    <nav class="point-nav">
+      {% if prev_point %}
+      <a class="point-nav__item" href="{{ url_for('site.knowledge_detail', point_id=prev_point.id) }}">
+        <span class="tiny muted">上一个</span><strong>{{ prev_point.title }}</strong>
+      </a>
+      {% else %}<span></span>{% endif %}
+      {% if next_point %}
+      <a class="point-nav__item point-nav__item--next" href="{{ url_for('site.knowledge_detail', point_id=next_point.id) }}">
+        <span class="tiny muted">下一个</span><strong>{{ next_point.title }}</strong>
+      </a>
+      {% endif %}
+    </nav>
+  </article>
+
+  <aside class="detail-side">
+    <section class="card card--pad" data-reveal>
+      <h2 class="side-title">{{ chapter.title }}</h2>
+      <ol class="chapter-points">
+        {% for item in chapter.points %}
+        <li class="{% if item.id == point.id %}is-current{% endif %}">
+          <a href="{{ url_for('site.knowledge_detail', point_id=item.id) }}">{{ item.title }}</a>
+        </li>
+        {% endfor %}
+      </ol>
+      <a class="btn btn--block btn--sm" href="{{ url_for('learning.chapter', chapter_id=chapter.id) }}">进入本章精讲</a>
+    </section>
+  </aside>
+</div>
+{% endblock %}

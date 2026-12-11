@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}错题本 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/knowledge.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('错题本',
+       eyebrow='计算机科学导论 · 复盘',
+       lead='最近一次作答未答对、或自评「需要再练」的题目都会出现在这里。',
+       image='wrongbook.jpg') %}
+  <span class="tag tag--rose">{{ data.wrong_count }} 题待复习</span>
+  <a class="btn btn--sm btn--primary" href="{{ url_for('quiz') }}">去重做</a>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+{% from "_empty.html" import empty %}
+
+{% if data.wrong %}
+<div class="wrongbook-grid">
+  {% for item in data.wrong %}
+  <article class="card card--pad wrong-card" data-reveal>
+    <header class="wrong-card__head">
+      <span class="tag tag--brand">{% if item.number == '补充' %}补充{% else %}第 {{ item.number }} 章{% endif %}</span>
+      <span class="tiny muted">{{ item.ext_id }}</span>
+    </header>
+    <h2 class="wrong-card__title">{{ item.point_title or '未映射知识点' }}</h2>
+    <p class="tiny muted">{{ item.chapter_title }} · 最近作答 {{ item.answered_at[:16] }}</p>
+    <div class="wrong-card__actions">
+      {% if item.point %}
+      <a class="btn btn--sm" href="{{ url_for('site.knowledge_detail', point_id=item.point) }}">看知识点</a>
+      <a class="btn btn--sm" href="{{ url_for('learning.chapter', chapter_id=item.chapter) }}#{{ item.point }}">回精讲</a>
+      {% endif %}
+      <a class="btn btn--sm btn--primary" href="{{ url_for('quiz') }}">重做</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<section class="card card--pad" data-reveal>
+  {{ empty('reading-notes_dg9z', '错题本是空的 —— 继续保持。做错的题会自动收进来，重做通过后自动移出。') }}
+</section>
+{% endif %}
+{% endblock %}

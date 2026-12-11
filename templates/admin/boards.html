@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}交流区管理 · 管理后台{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner("交流区管理", eyebrow="Admin · 交流区", lead="锁定、归档或删除板块与帖子。",
+     image="campus-band.jpg", compact=True) }}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('site.home') }}">首页</a><span aria-hidden="true">/</span>
+  <a href="{{ url_for('admin.dashboard') }}">管理后台</a><span aria-hidden="true">/</span><span>交流区</span>
+</nav>
+<nav class="admin-tabs" aria-label="后台导航">
+  <a href="{{ url_for('admin.dashboard') }}">总览</a>
+  <a href="{{ url_for('admin.announcements') }}">公告</a>
+  <a href="{{ url_for('admin.events') }}">考试节点</a>
+  <a href="{{ url_for('admin.boards') }}" aria-current="page">交流区</a>
+  </nav>
+
+
+
+<section class="card card--pad" data-reveal>
+  <div class="section-head"><h2>板块 <span class="tiny muted">{{ rows|length }}</span></h2></div>
+  {% if rows %}
+  <ul class="admin-rows">
+    {% for row in rows %}
+    <li class="admin-row">
+      <div class="admin-row__main">
+        <strong>{{ row.name }}
+          {% if row.kind == 'lobby' %}<span class="tag tag--brand">大区</span>{% endif %}
+          {% if row.is_locked %}<span class="tag">已锁定</span>{% endif %}
+          {% if row.is_archived %}<span class="tag">已归档</span>{% endif %}
+        </strong>
+        <span class="tiny muted">{{ row.post_count }} 帖 · /{{ row.slug }}</span>
+        {% if row.description %}<p class="tiny">{{ row.description }}</p>{% endif %}
+      </div>
+      <div class="admin-row__actions">
+        <a class="btn btn--sm" href="{{ url_for('community.board', slug=row.slug) }}">查看</a>
+        <form method="post" action="{{ url_for('admin.board_action', board_id=row.id, action='lock') }}">
+          <button class="btn btn--sm" type="submit">{{ '解锁' if row.is_locked else '锁定' }}</button>
+        </form>
+        <form method="post" action="{{ url_for('admin.board_action', board_id=row.id, action='archive') }}">
+          <button class="btn btn--sm" type="submit">{{ '恢复' if row.is_archived else '归档' }}</button>
+        </form>
+        {% if row.kind != 'lobby' %}
+        <form method="post" action="{{ url_for('admin.board_action', board_id=row.id, action='delete') }}"
+              data-confirm="删除板块会连同其下所有帖子一起删除，确定？">
+          <button class="btn btn--sm btn--danger" type="submit">删除</button>
+        </form>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}<p class="empty">还没有板块。</p>{% endif %}
+</section>
+{% endblock %}

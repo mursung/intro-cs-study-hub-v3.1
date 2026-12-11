@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}知识浏览 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/knowledge.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('知识浏览',
+       eyebrow='计算机科学导论 · 知识目录',
+       lead='按知识点检索全课程概念、易错点与示例。点开任意一条查看完整讲解与相关题目。',
+       image='knowledge.jpg') %}
+  <span class="tag tag--brand">{{ total }} 个知识点</span>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+{% from "_empty.html" import empty %}
+
+<section class="card card--pad" data-reveal>
+  <form class="knowledge-search" method="get" action="{{ url_for('site.knowledge') }}">
+    <label class="search-box">
+      <span class="search-box__icon" aria-hidden="true">
+        <svg class="icon"><use href="#i-search"></use></svg>
+      </span>
+      <input class="search-box__input" type="search" name="q" value="{{ q }}"
+             placeholder="搜索概念、术语或章节名，例如「递归」「二进制」「栈」" autocomplete="off">
+    </label>
+    <label class="select-box">
+      <span class="visually-hidden">限定章节</span>
+      <select name="chapter" onchange="this.form.submit()">
+        <option value="">全部章节</option>
+        {% for chapter in chapters %}
+        <option value="{{ chapter.id }}" {% if chapter_filter == chapter.id %}selected{% endif %}>{{ chapter.title }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button class="btn btn--primary" type="submit">搜索</button>
+    {% if q or chapter_filter %}
+    <a class="btn btn--ghost" href="{{ url_for('site.knowledge') }}">清除</a>
+    {% endif %}
+  </form>
+  {% if q %}
+  <p class="tiny muted knowledge-search__hint">「{{ q }}」匹配到 {{ total }} 个知识点。</p>
+  {% endif %}
+</section>
+
+{% if rows %}
+<section class="knowledge-grid">
+  {% for row in rows %}
+  <a class="knowledge-card" href="{{ url_for('site.knowledge_detail', point_id=row.id) }}" data-reveal>
+    <span class="knowledge-card__head">
+      <span class="knowledge-card__chapter">{% if row.number == '补充' %}补充{% else %}第 {{ row.number }} 章{% endif %}</span>
+      <span class="knowledge-card__title">{{ row.title }}</span>
+    </span>
+    <span class="knowledge-card__concept">{{ row.concept }}</span>
+    <span class="knowledge-card__foot tiny muted">{{ row.chapter_title }}</span>
+  </a>
+  {% endfor %}
+</section>
+{% else %}
+<section class="card card--pad" data-reveal>
+  {{ empty('web-research_y3ef', '没有匹配的知识点。换个关键词，或者清空筛选看全部。') }}
+</section>
+{% endif %}
+{% endblock %}

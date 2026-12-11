@@ -225,3 +225,9 @@ __marimo__/
 # Local database backups
 .backups/
 node_modules/
+
+# Local design/verification artifacts
+.shots/
+.tools/
+.preview/
+.workbuddy/

@@ -1,0 +1,31 @@
+{# ============================================================
+   页面题头带（深色）
+   用法：
+     {% from "_banner.html" import page_banner %}
+     {% call page_banner('学习总览', eyebrow='计算机科学导论 · 学习记录',
+                         lead='...', image='overview.jpg') %}
+       <span class="tag tag--brand">已答 21 题</span>
+       <a class="btn btn--sm" href="...">去重做</a>
+     {% endcall %}
+   图片来自 static/img/hero/，改图只改这里的文件名。
+   ============================================================ #}
+
+{% macro page_banner(title, eyebrow='', lead='', image='', tone='brand', compact=False) %}
+<section class="page-banner page-banner--{{ tone }}{% if compact %} page-banner--compact{% endif %}"
+         {%- if image %} style="--banner-image: url('{{ url_for('static', filename='img/hero/' ~ image) }}')"{% endif %}
+         data-reveal>
+  <div class="page-banner__media" aria-hidden="true"></div>
+  <div class="page-banner__veil" aria-hidden="true"></div>
+  <div class="page-banner__grain" aria-hidden="true"></div>
+  <div class="page-banner__inner">
+    <div class="page-banner__copy">
+      {% if eyebrow %}<p class="page-banner__eyebrow">{{ eyebrow }}</p>{% endif %}
+      <h1 class="page-banner__title">{{ title }}</h1>
+      {% if lead %}<p class="page-banner__lead">{{ lead }}</p>{% endif %}
+    </div>
+    {% if caller is defined %}
+    <div class="page-banner__aside">{{ caller() }}</div>
+    {% endif %}
+  </div>
+</section>
+{% endmacro %}

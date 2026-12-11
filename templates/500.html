@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}服务出错了 · 计算机科学导论学习站{% endblock %}
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner('这一页暂时打不开', eyebrow='500 · Server Error',
+     lead='服务在处理这次请求时出错了。刷新一次通常能恢复；如果一直这样，请联系课程管理员。',
+     image='campus-band.jpg', compact=True) }}
+{% endblock %}
+
+{% block content %}
+<section class="lost">
+  <div class="lost__copy">
+    <div class="lost__actions">
+      <a class="btn btn--primary" href="{{ url_for('site.home') }}">回到首页</a>
+      <a class="btn" href="{{ url_for('site.overview') }}">学习总览</a>
+    </div>
+  </div>
+  <figure class="lost__art">
+    <img src="{{ url_for('static', filename='img/illus/documents_gl1i.svg') }}" alt="" loading="lazy">
+  </figure>
+</section>
+{% endblock %}

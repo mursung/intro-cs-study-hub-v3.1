@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}页面不存在 · 计算机科学导论学习站{% endblock %}
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner('这一页不在课程里', eyebrow='404 · Not Found',
+     lead='链接可能已经失效，或者知识点编号写错了。回到下面任意一处，都能继续往下学。',
+     image='campus-band.jpg', compact=True) }}
+{% endblock %}
+
+{% block content %}
+<section class="lost">
+  <div class="lost__copy">
+    <div class="lost__actions">
+      <a class="btn btn--primary" href="{{ url_for('site.home') }}">回到首页</a>
+      <a class="btn" href="{{ url_for('learning.chapters') }}">知识点学习</a>
+      <a class="btn" href="{{ url_for('site.map_view') }}">图谱浏览</a>
+    </div>
+    <ul class="lost__hint">
+      <li><strong>找知识点</strong><a href="{{ url_for('site.knowledge') }}">知识浏览 · 按术语检索</a></li>
+      <li><strong>找题目</strong><a href="{{ url_for('quiz') }}">题库刷题 · 按章节或知识点</a></li>
+      <li><strong>找同学</strong><a href="{{ url_for('community.index') }}">交流区 · 公共大区与小区</a></li>
+    </ul>
+  </div>
+  <figure class="lost__art">
+    <img src="{{ url_for('static', filename='img/illus/thinking-mode_7czd.svg') }}" alt="" loading="lazy">
+  </figure>
+</section>
+{% endblock %}

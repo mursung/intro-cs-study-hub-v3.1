@@ -1,8 +1,14 @@
-from flask import Flask, render_template, redirect, url_for
-from quiz import quiz_bp
+import os
+
+from flask import Flask, redirect, render_template, url_for
+
 from learning import learning
+from portal import init_app as init_portal
+from quiz import quiz_bp
 
 app = Flask(__name__)
+app.config.setdefault("ADMIN_PASSWORD", os.environ.get("ADMIN_PASSWORD", "admin12345"))
+app.secret_key = os.environ.get("SECRET_KEY", "cs-study-local-dev-secret")
 
 # 刷题后端
 app.register_blueprint(quiz_bp)
@@ -10,10 +16,8 @@ app.register_blueprint(quiz_bp)
 # 章节知识点与课件模块
 app.register_blueprint(learning)
 
-
-@app.get("/")
-def home():
-    return render_template("index.html")
+# 站点页面、交流区、公告与考试节点、管理后台
+init_portal(app)
 
 
 # 保留原有端点名称，兼容首页已有链接
@@ -33,4 +37,4 @@ def quiz():
 
 
 if __name__ == "__main__":
-    app.run(port=5000)
+    app.run(port=5000, debug=True)

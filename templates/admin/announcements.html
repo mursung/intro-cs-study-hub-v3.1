@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}公告管理 · 管理后台{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner("公告管理", eyebrow="Admin · 公告", lead="公告会显示在首页公告栏，可置顶。",
+     image="campus-band.jpg", compact=True) }}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('site.home') }}">首页</a><span aria-hidden="true">/</span>
+  <a href="{{ url_for('admin.dashboard') }}">管理后台</a><span aria-hidden="true">/</span><span>公告</span>
+</nav>
+<nav class="admin-tabs" aria-label="后台导航">
+  <a href="{{ url_for('admin.dashboard') }}">总览</a>
+  <a href="{{ url_for('admin.announcements') }}" aria-current="page">公告</a>
+  <a href="{{ url_for('admin.events') }}">考试节点</a>
+  <a href="{{ url_for('admin.boards') }}">交流区</a>
+  </nav>
+
+
+
+<div class="admin-grid admin-grid--form">
+  <section class="card card--pad" data-reveal>
+    <h2 class="side-title">发布公告</h2>
+    <form class="stack-form" method="post" action="{{ url_for('admin.announcements') }}">
+      <label class="field">
+        <span class="field__label">标题</span>
+        <input class="field__input" type="text" name="title" required maxlength="80" placeholder="公告标题">
+      </label>
+      <label class="field">
+        <span class="field__label">正文</span>
+        <textarea class="field__input field__input--area" name="body" rows="5" maxlength="4000" placeholder="公告内容"></textarea>
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span class="field__label">类型</span>
+          <select class="field__input" name="level">
+            <option value="normal">普通</option>
+            <option value="important">重要</option>
+            <option value="event">活动</option>
+          </select>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="pinned" value="1"><span>置顶</span>
+        </label>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">发布</button>
+    </form>
+  </section>
+
+  <section class="card card--pad" data-reveal>
+    <div class="section-head"><h2>现有公告 <span class="tiny muted">{{ rows|length }}</span></h2></div>
+    {% if rows %}
+    <ul class="admin-rows">
+      {% for row in rows %}
+      <li class="admin-row">
+        <div class="admin-row__main">
+          <strong>{{ row.title }} {% if row.pinned %}<span class="tag tag--amber">置顶</span>{% endif %}</strong>
+          <span class="tiny muted">{{ row.level }} · {{ row.created_at[:16] }}</span>
+          {% if row.body %}<p class="tiny">{{ row.body }}</p>{% endif %}
+        </div>
+        <div class="admin-row__actions">
+          <form method="post" action="{{ url_for('admin.pin_announcement', ann_id=row.id) }}">
+            <button class="btn btn--sm" type="submit">{{ '取消置顶' if row.pinned else '置顶' }}</button>
+          </form>
+          <form method="post" action="{{ url_for('admin.delete_announcement', ann_id=row.id) }}"
+                data-confirm="确定删除这条公告？">
+            <button class="btn btn--sm btn--danger" type="submit">删除</button>
+          </form>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="empty">还没有公告。</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

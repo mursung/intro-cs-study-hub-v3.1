@@ -16,7 +16,7 @@ def test_learning_pages_use_shared_navigation():
         response = client.get(path)
         assert response.status_code == 200
         html = response.get_data(as_text=True)
-        assert 'aria-label="CS Study 首页"' in html
+        assert 'aria-label="计算机科学导论课程首页"' in html
         assert 'aria-current="page">' + active in html
         assert "/static/css/mindmap.css" in html
     html = client.get("/chapters/ch01").get_data(as_text=True)

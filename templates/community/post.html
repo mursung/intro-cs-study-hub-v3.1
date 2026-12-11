@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} · 交流区{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/community.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner(post.title, eyebrow=post.board_name,
+     lead=(post.author or '匿名') ~ ' · ' ~ post.created_at[:16] ~ ' · 浏览 ' ~ post.views,
+     image='community.jpg', compact=True) }}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('community.index') }}">交流区</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ url_for('community.board', slug=post.slug) }}">{{ post.board_name }}</a>
+  <span aria-hidden="true">/</span>
+  <span>帖子</span>
+</nav>
+
+<article class="card card--pad post-detail" data-reveal>
+  {% if post.author_role == 'admin' or post.locked %}
+  <p class="post-detail__meta tiny muted">
+    {% if post.author_role == 'admin' %}<span class="tag tag--violet">管理员</span>{% endif %}
+    {% if post.locked %}<span class="tag">已锁定</span>{% endif %}
+  </p>
+  {% endif %}
+  <div class="post-detail__body">{{ body_html }}</div>
+</article>
+
+<section class="card card--pad" data-reveal>
+  <div class="section-head">
+    <h2>回复 <span class="tiny muted">{{ replies|length }}</span></h2>
+  </div>
+  {% if replies %}
+  <ul class="reply-list">
+    {% for item in replies %}
+    <li class="reply-item" id="reply-{{ item.id }}">
+      <div class="reply-item__head">
+        <strong>{{ item.author or '匿名' }}</strong>
+        {% if item.author_role == 'admin' %}<span class="tag tag--violet">管理员</span>{% endif %}
+        <span class="tiny muted">{{ item.created_at[:16] }}</span>
+      </div>
+      <p class="reply-item__body">{{ item.body }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">还没有回复。</p>
+  {% endif %}
+
+  {% if post.locked %}
+  <p class="empty">该帖子已锁定，无法回复。</p>
+  {% elif current_user %}
+  <form class="stack-form reply-form" method="post" action="{{ url_for('community.reply', post_id=post.id) }}">
+    <label class="field">
+      <span class="field__label">写回复</span>
+      <textarea class="field__input field__input--area" name="body" rows="4" required maxlength="4000" placeholder="补充思路、指出问题或给出线索"></textarea>
+    </label>
+    <button class="btn btn--primary" type="submit">提交回复</button>
+  </form>
+  {% else %}
+  <a class="btn btn--block" href="{{ url_for('auth.login', next=url_for('community.post', post_id=post.id)) }}">登录后回复</a>
+  {% endif %}
+</section>
+{% endblock %}

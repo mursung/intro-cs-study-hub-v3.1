@@ -3,27 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="计算机科学导论课程学习站，汇集知识点学习、课程课件与题库刷题入口。">
-  <title>{% block title %}计算机科学导论学习站{% endblock %}</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-  <script src="{{ url_for('static', filename='js/site.js') }}" defer></script>
+  <meta name="description" content="同济大学计算机科学导论课程学习站：知识图谱、章节精讲、题库刷题与同学交流。">
+  <meta name="theme-color" content="#00589b">
+  <title>{% block title %}计算机科学导论 · 学习站{% endblock %}</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo-tongji-64.png') }}">
+  <link rel="preload" as="image" href="{{ url_for('static', filename='img/logo-tongji-256.png') }}">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+        href="{{ url_for('static', filename='fonts/noto-serif-sc-subset.woff2') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  {% block head_extra %}{% endblock %}
 </head>
-<body>
-  <div class="site-shell" data-light-background>
-    <header class="site-header">
-      <a class="site-brand" href="{{ url_for('home') }}" aria-label="CS Study 首页">CS Study<span>.</span></a>
-      <nav class="site-navigation" aria-label="学习功能导航">
-        <a href="{{ url_for('chapters') }}"{% if request.endpoint in ('chapters', 'learning.chapters', 'learning.chapter') %} aria-current="page"{% endif %}>知识点学习</a>
-        <a href="{{ url_for('slides') }}"{% if request.endpoint in ('slides', 'learning.slides', 'learning.pdf') %} aria-current="page"{% endif %}>课程课件</a>
-        <a href="{{ url_for('quiz') }}"{% if request.endpoint == 'quiz' %} aria-current="page"{% endif %}>题库刷题</a>
-      </nav>
+<body class="{% block body_class %}{% endblock %}">
+  {# 图标精灵：Tabler Icons（MIT），由 .tools/build_sprite.py 生成 #}
+  {% include "_icons.html" %}
+
+  <div class="app-shell">
+    <div class="app-backdrop" aria-hidden="true">
+      <div class="app-backdrop__grid"></div>
+      <div class="app-backdrop__glow app-backdrop__glow--a"></div>
+      <div class="app-backdrop__glow app-backdrop__glow--b"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="{{ url_for('site.home') }}" aria-label="计算机科学导论课程首页">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__text">计算机科学导论</span>
+        </a>
+
+        <nav class="nav" aria-label="学习功能导航">
+          {% set endpoint = request.endpoint or '' %}
+          <a href="{{ url_for('site.home') }}"{% if endpoint == 'site.home' %} aria-current="page"{% endif %}>首页</a>
+          <a href="{{ url_for('community.index') }}"{% if endpoint.startswith('community.') %} aria-current="page"{% endif %}>交流区</a>
+          <a href="{{ url_for('site.map_view') }}"{% if endpoint == 'site.map_view' %} aria-current="page"{% endif %}>图谱浏览</a>
+          <a href="{{ url_for('site.overview') }}"{% if endpoint == 'site.overview' %} aria-current="page"{% endif %}>学习总览</a>
+          <a href="{{ url_for('chapters') }}"{% if endpoint in ('chapters', 'learning.chapters', 'learning.chapter') %} aria-current="page"{% endif %}>知识点学习</a>
+          <a href="{{ url_for('slides') }}"{% if endpoint in ('slides', 'learning.slides', 'learning.pdf') %} aria-current="page"{% endif %}>课程课件</a>
+          <a href="{{ url_for('quiz') }}"{% if endpoint == 'quiz' %} aria-current="page"{% endif %}>题库刷题</a>
+          <a href="{{ url_for('site.wrongbook') }}"{% if endpoint == 'site.wrongbook' %} aria-current="page"{% endif %}>错题本</a>
+        </nav>
+
+        <div class="topbar__actions">
+          {% if current_user %}
+            <a class="chip chip--ghost" href="{{ url_for('site.overview') }}">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-user"></use></svg>
+              {{ current_user.display_name or current_user.username }}
+            </a>
+            {% if is_admin %}
+            <a class="chip chip--accent" href="{{ url_for('admin.dashboard') }}">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-settings"></use></svg>后台
+            </a>
+            {% endif %}
+            <form method="post" action="{{ url_for('auth.logout') }}" class="inline-form">
+              <button type="submit" class="chip chip--ghost">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-logout"></use></svg>退出
+              </button>
+            </form>
+          {% else %}
+            <a class="chip chip--ghost" href="{{ url_for('auth.login') }}">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-login"></use></svg>登录
+            </a>
+            <a class="chip chip--solid" href="{{ url_for('auth.register') }}">注册</a>
+          {% endif %}
+        </div>
+      </div>
     </header>
 
-    <main id="main-content" class="{% block main_class %}module-content{% endblock %}">
+    {# 深色题头带：各页用 _banner.html 的 page_banner 宏填 #}
+    {% block banner %}{% endblock %}
+
+    <main id="main-content" class="page">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          <div class="flash-stack">
+            {% for category, message in messages %}
+              <p class="flash flash--{{ category }}">
+                <svg class="icon" aria-hidden="true"><use href="#i-{{ 'alert-triangle' if category == 'error' else 'check' }}"></use></svg>
+                {{ message }}
+              </p>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endwith %}
       {% block content %}{% endblock %}
     </main>
 
-    <div class="light-sweep" aria-hidden="true"></div>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>计算机科学导论 · 课程学习站</p>
+        <p class="site-footer__meta">同济大学 · 知识图谱 {{ NAV|length }} 个入口 · 数据来自本地题库与内容库</p>
+      </div>
+    </footer>
   </div>
+
+  {# 看板娘占位：把 --site-mascot-image 设成图片地址即可显示，位置/大小在 app.css 调 #}
+  <aside class="mascot" aria-hidden="true" id="mascot-slot">
+    <span class="mascot__bubble">慢慢来，一章一章就通了。</span>
+  </aside>
+  <div class="loader-veil" id="page-loader" aria-hidden="true">
+    <div class="loader-veil__card">
+      <p class="loader-veil__text" role="status">正在加载</p>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
 </body>
 </html>

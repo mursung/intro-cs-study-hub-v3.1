@@ -1,0 +1,7 @@
+{# 空状态：插画 + 一句说明。用法：{% from "_empty.html" import empty %} {{ empty('reading-notes_dg9z', '错题本是空的 —— 继续保持。') }} #}
+{% macro empty(art, text, extra='') -%}
+<div class="empty empty--art {{ extra }}">
+  <img class="empty__art" src="{{ url_for('static', filename='img/illus/' ~ art ~ '.svg') }}" alt="" loading="lazy" aria-hidden="true">
+  <p>{{ text }}</p>
+</div>
+{%- endmacro %}

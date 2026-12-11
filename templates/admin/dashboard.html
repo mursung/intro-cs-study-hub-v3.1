@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}管理后台 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner("管理后台", eyebrow="Admin", lead="站点数据、公告、考试节点与交流区管理。",
+     image="campus-band.jpg", compact=True) }}
+{% endblock %}
+
+{% block content %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('site.home') }}">首页</a><span aria-hidden="true">/</span><span>管理后台</span>
+</nav>
+<nav class="admin-tabs" aria-label="后台导航">
+  <a href="{{ url_for('admin.dashboard') }}" aria-current="page">总览</a>
+  <a href="{{ url_for('admin.announcements') }}">公告</a>
+  <a href="{{ url_for('admin.events') }}">考试节点</a>
+  <a href="{{ url_for('admin.boards') }}">交流区</a>
+  </nav>
+
+
+
+<section class="stat-grid admin-stats">
+  {% for key, label in [('users','注册用户'), ('posts','帖子'), ('replies','回复'), ('boards','板块'), ('announcements','公告'), ('events','考试节点')] %}
+  <article class="admin-stat" data-reveal>
+    <strong class="num">{{ counters[key] }}</strong>
+    <span>{{ label }}</span>
+  </article>
+  {% endfor %}
+</section>
+
+<div class="admin-grid">
+  <section class="card card--pad" data-reveal>
+    <div class="section-head"><div><h2>学习数据</h2><p>来自题库作答记录。</p></div></div>
+    <div class="admin-kv">
+      <div><span>题目总数</span><strong class="num">{{ data.question_total }}</strong></div>
+      <div><span>已作答</span><strong class="num">{{ data.answered }}</strong></div>
+      <div><span>正确率</span><strong class="num">{{ data.accuracy }}%</strong></div>
+      <div><span>综合掌握度</span><strong class="num">{{ data.mastery }}%</strong></div>
+      <div><span>错题待复习</span><strong class="num">{{ data.wrong_count }}</strong></div>
+      <div><span>连续学习</span><strong class="num">{{ data.streak }} 天</strong></div>
+    </div>
+  </section>
+
+  <section class="card card--pad" data-reveal>
+    <div class="section-head"><div><h2>最新帖子</h2></div></div>
+    {% if recent_posts %}
+    <ul class="admin-list">
+      {% for post in recent_posts %}
+      <li>
+        <a href="{{ url_for('community.post', post_id=post.id) }}">{{ post.title }}</a>
+        <span class="tiny muted">{{ post.board_name }} · {{ post.author or '匿名' }} · {{ post.created_at[:16] }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="empty">还没有帖子。</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

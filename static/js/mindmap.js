@@ -22,10 +22,13 @@
   }
   function fit(initial = false) {
     const fitted = Math.min(1, (view.clientWidth || width) / width);
-    // On phones preserve readable labels; users can pan, or explicitly fit the full map.
-    zoom(initial && view.clientWidth < 700 ? Math.max(.8, fitted) : fitted, false);
+    const narrow = view.clientWidth < 700;
+    /* 窄屏：整张 1440 宽的图塞进 300px 会让字小到不可读，保留一个下限，
+       让用户横向拖动看分支；配合下方知识卡片也能读完内容。 */
+    zoom(initial && narrow ? Math.max(.5, fitted) : fitted, false);
     view.scrollLeft = Math.max(0, (width * scale - view.clientWidth) / 2);
-    view.scrollTop = 0;
+    /* 树比视口高时滚到顶部只剩空白，改为纵向居中到根节点 */
+    view.scrollTop = narrow ? Math.max(0, (height * scale - view.clientHeight) / 2) : 0;
   }
   branches.forEach((branch) => {
     const toggle = branch.querySelector('.map-group-toggle');

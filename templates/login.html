@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% block title %}{{ '注册' if mode == 'register' else '登录' }} · 计算机科学导论学习站{% endblock %}
+{% block body_class %}page-auth{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{{ page_banner('登录' if mode != 'register' else '注册',
+     eyebrow='计算机科学导论 · 课程学习站',
+     lead='知识点导图、章节题库、错题本与交流区，都在同一个账号下串起来。',
+     image='auth.jpg', compact=True) }}
+{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+  <aside class="auth-showcase" data-reveal>
+    <div class="auth-showcase__head">
+      <span class="auth-showcase__badge">CS STUDY</span>
+      <h1>{{ '创建账号，开始你的第一章' if mode == 'register' else '欢迎回来，继续上次的进度' }}</h1>
+      <p class="auth-showcase__lead">
+        知识点导图、章节题库、错题本与交流区，都在同一个账号下串起来。
+      </p>
+    </div>
+
+    <div class="auth-features">
+      <div class="auth-feature">
+        <span class="auth-feature__icon" aria-hidden="true">
+          <svg class="icon"><use href="#i-trending-up"></use></svg>
+        </span>
+        <span class="auth-feature__body">
+          <strong>进度与掌握度</strong>
+          <span>做题记录、章节掌握度、正确率自动累计。</span>
+        </span>
+      </div>
+      <div class="auth-feature">
+        <span class="auth-feature__icon" aria-hidden="true">
+          <svg class="icon"><use href="#i-sitemap"></use></svg>
+        </span>
+        <span class="auth-feature__body">
+          <strong>知识导图</strong>
+          <span>按章节梳理知识点，点节点直达对应练习。</span>
+        </span>
+      </div>
+      <div class="auth-feature">
+        <span class="auth-feature__icon" aria-hidden="true">
+          <svg class="icon"><use href="#i-message-circle"></use></svg>
+        </span>
+        <span class="auth-feature__body">
+          <strong>交流区发言</strong>
+          <span>在公共大区讨论，也可以自己开一个「小区」。</span>
+        </span>
+      </div>
+    </div>
+
+    <p class="auth-showcase__foot">
+      <span>计算机科学导论 · 课程学习站</span>
+      <span>本地开发环境 · 数据保存在本机 SQLite</span>
+    </p>
+  </aside>
+
+  <div class="auth-card card" data-reveal>
+    <header class="auth-card__head">
+      <span class="auth-card__badge">{{ '注册' if mode == 'register' else '登录' }}</span>
+      <h2>{{ '创建学习账号' if mode == 'register' else '登录你的账号' }}</h2>
+      <p>{{ '记录学习进度，参与交流区讨论。' if mode == 'register' else '登录后可保存进度、发帖与查看错题本。' }}</p>
+    </header>
+
+    {% if error %}<div class="flash flash--error" role="alert">{{ error }}</div>{% endif %}
+
+    <form class="auth-form" method="post" action="{{ url_for('auth.register') if mode == 'register' else url_for('auth.login') }}">
+      <input type="hidden" name="next" value="{{ next or '' }}">
+      <label class="field">
+        <span class="field__label">用户名</span>
+        <input class="field__input" type="text" name="username" value="{{ username or '' }}"
+               autocomplete="username" required minlength="2" maxlength="20" placeholder="中文、字母、数字或下划线">
+      </label>
+
+      {% if mode == 'register' %}
+      <label class="field">
+        <span class="field__label">昵称<span class="field__hint">选填，展示在交流区</span></span>
+        <input class="field__input" type="text" name="display_name" value="{{ display_name or '' }}"
+               autocomplete="nickname" maxlength="24" placeholder="留空则使用用户名">
+      </label>
+      {% endif %}
+
+      <label class="field">
+        <span class="field__label">密码</span>
+        <input class="field__input" type="password" name="password"
+               autocomplete="{{ 'new-password' if mode == 'register' else 'current-password' }}"
+               required {% if mode == 'register' %}minlength="8"{% endif %} placeholder="{% if mode == 'register' %}至少 8 位{% else %}请输入密码{% endif %}">
+      </label>
+
+      {% if mode == 'register' %}
+      <label class="field">
+        <span class="field__label">确认密码</span>
+        <input class="field__input" type="password" name="confirm" autocomplete="new-password"
+               required minlength="8" placeholder="再输入一次">
+      </label>
+      {% endif %}
+
+      <button class="btn btn--primary btn--block" type="submit">
+        {{ '注册并开始学习' if mode == 'register' else '登录' }}
+      </button>
+    </form>
+
+    <p class="auth-card__switch">
+      {% if mode == 'register' %}
+      已经有账号了？<a href="{{ url_for('auth.login', next=next or None) }}">直接登录</a>
+      {% else %}
+      还没有账号？<a href="{{ url_for('auth.register', next=next or None) }}">注册一个</a>
+      {% endif %}
+    </p>
+    <p class="auth-card__note">登录即表示同意课程交流区的使用规范。</p>
+  </div>
+</section>
+{% endblock %}

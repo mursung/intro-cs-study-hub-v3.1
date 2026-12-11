@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}交流区 · 计算机科学导论学习站{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/community.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner('交流区',
+       eyebrow='计算机科学导论 · 社区',
+       lead='公共大区讨论任何问题，小区按方向细分。每个人都可以自建小区。',
+       image='community.jpg') %}
+  <span class="tag tag--brand">{{ boards|length }} 个板块</span>
+  <span class="tag tag--teal">{{ total_posts }} 帖 · {{ total_replies }} 回复</span>
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+
+<div class="community-grid">
+  <div class="community-main">
+    {% if lobby %}
+    <section class="card card--pad lobby-card" data-reveal>
+      <div class="section-head">
+        <div>
+          <h2>{{ lobby.name }}</h2>
+          <p>{{ lobby.description }}</p>
+        </div>
+        <a class="btn btn--sm" href="{{ url_for('community.board', slug=lobby.slug) }}">进入大区</a>
+      </div>
+      {% if posts %}
+      <ul class="post-list">
+        {% for post in posts %}
+        <li class="post-row">
+          <a class="post-row__main" href="{{ url_for('community.post', post_id=post.id) }}">
+            <span class="post-row__title">
+              {% if post.pinned %}<span class="tag tag--amber">置顶</span>{% endif %}
+              {{ post.title }}
+            </span>
+            <span class="post-row__meta tiny muted">
+              {{ post.author or '匿名' }} · {{ post.created_at[:16] }} · {{ post.reply_count }} 回复
+            </span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="empty">大区还没有帖子，来发第一帖吧。</p>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <section class="card card--pad" data-reveal>
+      <div class="section-head"><div><h2>小区</h2><p>按兴趣方向划分的讨论区。</p></div></div>
+      <div class="board-grid">
+        {% for board in zones %}
+        <a class="board-card" href="{{ url_for('community.board', slug=board.slug) }}">
+          <span class="board-card__head">
+            <strong>{{ board.name }}</strong>
+            {% if board.is_locked %}<span class="tag">已锁定</span>{% endif %}
+          </span>
+          <span class="board-card__desc">{{ board.description }}</span>
+          <span class="board-card__meta tiny muted">{{ board.post_count }} 帖{% if board.last_post %} · 最近 {{ board.last_post[:10] }}{% endif %}</span>
+        </a>
+        {% else %}
+        <p class="empty">还没有小区。</p>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+
+  <aside class="community-side">
+    <section class="card card--pad" data-reveal>
+      <h2 class="side-title">自建小区</h2>
+      {% if current_user %}
+      <form class="stack-form" method="post" action="{{ url_for('community.create_board') }}">
+        <label class="field">
+          <span class="field__label">名称</span>
+          <input class="field__input" type="text" name="name" required minlength="2" maxlength="20" placeholder="例如：算法竞赛">
+        </label>
+        <label class="field">
+          <span class="field__label">简介<span class="field__hint">选填</span></span>
+          <input class="field__input" type="text" name="description" maxlength="120" placeholder="一句话说明这个小区讨论什么">
+        </label>
+        <button class="btn btn--primary btn--block" type="submit">创建小区</button>
+      </form>
+      {% else %}
+      <p class="empty">登录后可以创建自己的小区。</p>
+      <a class="btn btn--block" href="{{ url_for('auth.login', next=url_for('community.index')) }}">去登录</a>
+      {% endif %}
+    </section>
+
+    <section class="card card--pad" data-reveal>
+      <h2 class="side-title">交流守则</h2>
+      <ul class="rule-list">
+        <li>提问时写清题目与自己的思路。</li>
+        <li>不粘贴整份作业，先讲卡在哪一步。</li>
+        <li>不同观点可以争论，不攻击个人。</li>
+      </ul>
+    </section>
+  </aside>
+</div>
+{% endblock %}

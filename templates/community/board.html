@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}{{ board.name }} · 交流区{% endblock %}
+{% block head_extra %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/community.css') }}">
+{% endblock %}
+
+{% from "_banner.html" import page_banner %}
+{% block banner %}
+{% call page_banner(board.name,
+       eyebrow='交流区 · 板块',
+       lead=board.description,
+       image='community.jpg', compact=True) %}
+  <span class="tag tag--brand">{{ posts|length }} 帖</span>
+  {% if board.is_locked %}<span class="tag tag--rose">已锁定</span>{% endif %}
+{% endcall %}
+{% endblock %}
+
+{% block content %}
+{% from "_empty.html" import empty %}
+<nav class="crumb" aria-label="面包屑">
+  <a href="{{ url_for('community.index') }}">交流区</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ board.name }}</span>
+</nav>
+
+<div class="community-grid">
+  <div class="community-main">
+    <section class="card" data-reveal>
+      {% if posts %}
+      <ul class="post-list post-list--board">
+        {% for post in posts %}
+        <li class="post-row">
+          <a class="post-row__main" href="{{ url_for('community.post', post_id=post.id) }}">
+            <span class="post-row__title">
+              {% if post.pinned %}<span class="tag tag--amber">置顶</span>{% endif %}
+              {% if post.locked %}<span class="tag">已锁定</span>{% endif %}
+              {{ post.title }}
+            </span>
+            <span class="post-row__meta tiny muted">
+              {{ post.author or '匿名' }} · {{ post.created_at[:16] }} · 浏览 {{ post.views }} · {{ post.reply_count }} 回复
+            </span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      {{ empty('documents_gl1i', '这个板块还没有帖子。第一条由你来写。', 'pad') }}
+      {% endif %}
+    </section>
+  </div>
+
+  <aside class="community-side">
+    <section class="card card--pad" data-reveal>
+      <h2 class="side-title">发新帖</h2>
+      {% if current_user and not board.is_locked %}
+      <form class="stack-form" method="post" action="{{ url_for('community.create_post', slug=board.slug) }}">
+        <label class="field">
+          <span class="field__label">标题</span>
+          <input class="field__input" type="text" name="title" required minlength="4" maxlength="80" placeholder="4–80 个字">
+        </label>
+        <label class="field">
+          <span class="field__label">正文</span>
+          <textarea class="field__input field__input--area" name="body" rows="6" maxlength="8000" placeholder="写清背景、你的思路、卡住的地方"></textarea>
+        </label>
+        <button class="btn btn--primary btn--block" type="submit">发布</button>
+      </form>
+      {% elif board.is_locked %}
+      <p class="empty">该板块已被锁定，暂时不能发帖。</p>
+      {% else %}
+      <p class="empty">登录后可以发帖。</p>
+      <a class="btn btn--block" href="{{ url_for('auth.login', next=url_for('community.board', slug=board.slug)) }}">去登录</a>
+      {% endif %}
+    </section>
+
+    <section class="card card--pad" data-reveal>
+      <h2 class="side-title">其他板块</h2>
+      <ul class="board-mini">
+        {% for item in boards if item.id != board.id %}
+        <li><a href="{{ url_for('community.board', slug=item.slug) }}">{{ item.name }}<span class="tiny muted">{{ item.post_count }}</span></a></li>
+        {% endfor %}
+      </ul>
+    </section>
+  </aside>
+</div>
+{% endblock %}
